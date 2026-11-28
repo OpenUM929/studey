@@ -1,0 +1,17 @@
+[
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 147,
+    "text": "- EX-science-20241M·20241F·20251M·20251F·20242F·20252F 185/185문항: Astra 문항별 분석(261008_05·_08~_12)을 사용자 결정 D1로 수용, Opus가 output/261011/261011_02로 재통합 → 사용자 승인(E1~E4 권고대로) → science.md append 172줄(삭제 0)."
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 6,
+    "text": "260825\tEX-science-20241M\t-\t-\t-\t-\t〃"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 97,
+    "text": "261011\tEX-science-20241M\t-\tscience:UN-01(관측 서술1);나머지 27문항 기존 출제 빈도 기재와 일치\t-\tpending_ID_curriculum_Tier\tcatalog_apply:261011_02 §1;item_level_confirm;accepted_astra_analysis(D1 261011);opus_reconsolidated;not_independent_audit;ID_unissued"
+  }
+]

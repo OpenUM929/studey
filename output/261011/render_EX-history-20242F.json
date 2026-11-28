@@ -1,0 +1,72 @@
+{
+ "source": "C:\\dev\\study\\origin_data\\2024_2학기_1학년_기말\\2024_2학기_기말_1학년_한국사_고사원안.hwp",
+ "page_count": 8,
+ "dpi": 160,
+ "tool": "HWP CreatePageImage + Pillow PNG",
+ "pages": [
+  {
+   "path": "C:/dev/study/corpus/_images/EX-history-20242F/p01.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "323519f2e9a01ae22da6cde4f60cd82e9cf51ee4bcea3df61e9b545b2985e92b"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-history-20242F/p02.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "3ce09c3dbcc037197a4ebe9b10b5830dbee1196e5cd39efb199c2d4071db3edf"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-history-20242F/p03.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "c189c94af00d8f24d9564123c226e5583b1665b7925982f0a53abc170fa74939"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-history-20242F/p04.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "3574cf8c7d5a510a24dcf585b642306d32913d3ba501e705715b7ecad4aab549"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-history-20242F/p05.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "50fff7e93a91e6d3bf7b6ee90fed4ac0d5e0aa109171311706bdab54246b0247"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-history-20242F/p06.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "066eb1002682b38b3ccc5a57bea41278e1c4c09b9be0f13bd144e5c0b250e893"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-history-20242F/p07.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "99cc065e83a02a6f552da2e662dd5b9c0a48f995a84cb054bd112e2c11734c42"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-history-20242F/p08.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "ed026b936e5b65d383c5260b9a0b3e5a7c4b49daaec68908f724743b0f8c7ad2"
+  }
+ ]
+}

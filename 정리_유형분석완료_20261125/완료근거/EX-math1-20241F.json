@@ -1,0 +1,17 @@
+[
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 176,
+    "text": "- EX-math1-20241M 22 · EX-math1-20241F 23 · EX-math1-20251M 22 · EX-math1-20251F 23 = 90/90문항: 문항별 분석(261011_20~23) → 갱신안 output/261011/261011_36 → 사용자 승인 261012(E-MA4·5) → math1.md +35줄(빈도 27·축 6·조합 가이드 2), math2.md +14줄(2024-1F 도형의 방정식 SM2 † 근거). 2024-1M 공식 키 미확보 — 작성자 계산값 명시, 17번 대표 예시 제외. 신규 ID 0, 독립 감사 0."
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 10,
+    "text": "260825\tEX-math1-20241F\t-\t-\t-\t-\t〃 (⚠ HWP 수식 개체 소실)"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 119,
+    "text": "261011\tEX-math1-20241F\t-\tmath1:1학기 문항별 빈도 기재(23)\t-\tpending_ID_curriculum_Tier\tcatalog_apply:261011_36;E-MA4·5;opus_analysis(D2 direct refine 261011);user_approved_261012;not_independent_audit;ID_unissued"
+  }
+]

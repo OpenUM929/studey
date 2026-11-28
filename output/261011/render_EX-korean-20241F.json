@@ -1,0 +1,112 @@
+{
+ "source": "C:\\dev\\study\\origin_data\\2024_1학기_1학년_기말\\2024_1학기_기말_1학년_국어_고사원안.hwp",
+ "page_count": 13,
+ "dpi": 160,
+ "tool": "HWP CreatePageImage + Pillow PNG",
+ "pages": [
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20241F/p01.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "0056c5925ff6ede60efcaa1ca9834b84190afce68fe46162e1916e8e24116eca"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20241F/p02.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "572bd992d46c9b7e3126e5d7d283bf0f9f9af8fc470f09089ac3ee32ba4895e6"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20241F/p03.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "07cfe62aff1b3209836f896fab01bd22f133e3ce7901f7458b6349f4b4eb9b07"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20241F/p04.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "e40dcfc1b4767863c77ebc4f321007ef328c82044356c3b0ec048a1108c74c10"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20241F/p05.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "6169c74e30bfb33f8e269e9fd6fea7c7cf9d02619dde46f07f9ee53691918d63"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20241F/p06.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "46cd9dae702d1f22d38b4a94d8ef4877d3f654ae2fe1b8f29b0a9cbed72f6cff"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20241F/p07.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "ee9f7a7f6085f3e759b0fa3c33115f25dabf88eaac2fac5962867eee29124aab"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20241F/p08.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "b1901370041228c923e1b146d41d826cd8bd0e083ba6a2016b6ffbba8766fec1"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20241F/p09.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "94771958a46351c8d92b92671277a5b49e91005f52173301f5cc45e44d0cdc02"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20241F/p10.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "41787e28601e6a3499349841d1b35abddc3623647363f69b18d0d4e53a1f28b1"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20241F/p11.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "e57d6cafc112657e15f1be488649ceef769a014c8600f8d225555b78a1cd0271"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20241F/p12.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "5d7952fe20ddd8b6cb92857cc487223abe6e5a34150c56eeb3afc68bf3ddc4a3"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20241F/p13.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "aa5aeb5ddb9ed309aa2ffa1c09033549fd7976d4d5d17880b41bc37aa581cd94"
+  }
+ ]
+}

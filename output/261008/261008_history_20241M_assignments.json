@@ -1,0 +1,591 @@
+[
+  {
+    "id": "선택1",
+    "lines": [
+      62,
+      71
+    ],
+    "stem": "다음 중 ‘㈎ 시대 ’ 에 관한 설명으로 가장 옳은 것은? [2.2 점 ]",
+    "score": 2.2,
+    "page": "p02.png",
+    "shared_lines": [],
+    "type": "한국사:F-04×E-1",
+    "given": "전곡리 주먹도끼 사진·용도 설명",
+    "action": "유물로 시대를 특정하고 생활상 선택",
+    "solution": "뗀석기→구석기→채집·사냥①",
+    "trap": "농경·정착을 앞당김",
+    "thought": "유물 식별이 시대 판별의 입력",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p02.png"
+  },
+  {
+    "id": "선택2",
+    "lines": [
+      72,
+      78
+    ],
+    "stem": "다음 ㈎ 시대와 관련된 내용으로 옳은 것만을 <보기>에서 모 두 고른 것은? [2.2 점 ]",
+    "score": 2.2,
+    "page": "p02.png",
+    "shared_lines": [],
+    "type": "한국사:F-04×E-1",
+    "given": "반달돌칼 체험 안내·시대 ㄱㄴㄷㄹ",
+    "action": "시대를 찾고 두 진술 결합",
+    "solution": "반달돌칼·계급→청동기→고인돌ㄱ·기원전1500ㄹ→③",
+    "trap": "슴베찌르개·농경 시작을 청동기에 귀속",
+    "thought": "유물 단서가 프로그램 안내 안에 숨음",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p02.png"
+  },
+  {
+    "id": "선택3",
+    "lines": [
+      79,
+      87
+    ],
+    "stem": "다음 ㈎ 국가에서 아래와 같은 사건 이후에 발생한 사실로 가장 옳은 것은? [2.3 점 ]",
+    "score": 2.3,
+    "page": "p02.png",
+    "shared_lines": [],
+    "type": "한국사:F-02×E-1",
+    "given": "위만 망명 사료·이후 조건",
+    "action": "한쪽 시간 경계를 세워 사실 선별",
+    "solution": "고조선·위만망명 이후→한 무제 침입⑤",
+    "trap": "같은 고조선의 앞선 사실을 정답 처리",
+    "thought": "F-02의 편측 이후형; 인과를 요구하지 않아 NEW-HI-2 아님",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p02.png"
+  },
+  {
+    "id": "선택4",
+    "lines": [
+      88,
+      94
+    ],
+    "stem": "다음 교사의 질문에 대한 학생의 대답으로 가장 옳은 것 은? [2.3 점 ]",
+    "score": 2.3,
+    "page": "p02.png",
+    "shared_lines": [],
+    "type": "한국사:F-01×E-1",
+    "given": "지도+교사 발언의 마가·우가·저가·구가",
+    "action": "지배자 명칭으로 국가 특정",
+    "solution": "가축 이름 여러 가→부여→왕과 가의 연맹①",
+    "trap": "삼한 붓·고구려 오녀산성 교차",
+    "thought": "지도보다 제도 언어가 결정 단서",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p02.png"
+  },
+  {
+    "id": "선택5",
+    "lines": [
+      95,
+      103
+    ],
+    "stem": "다음 국가에 대한 설명으로 가장 옳은 것은? [2.3 점 ]",
+    "score": 2.3,
+    "page": "p02.png",
+    "shared_lines": [],
+    "type": "한국사:F-01×E-1",
+    "given": "소도·별읍·도망자 미송환 사료",
+    "action": "종교 영역으로 국가를 특정",
+    "solution": "소도→삼한→목지국 지배자④",
+    "trap": "부여 사출도·옥저 동예 읍군삼로 혼입",
+    "thought": "제정분리 단서에서 정치구조로 이동",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p02.png"
+  },
+  {
+    "id": "선택6",
+    "lines": [
+      104,
+      114
+    ],
+    "stem": "다음 중 ㈎ 국가에 대한 설명으로 가장 옳은 것은? [2.4 점 ]",
+    "score": 2.4,
+    "page": "p03.png",
+    "shared_lines": [],
+    "type": "한국사:F-04×E-2",
+    "given": "토성 사진·첫 수도 설명",
+    "action": "유적으로 국가를 특정하고 제도 연결",
+    "solution": "풍납토성·한성→백제→고이왕 6좌평16관등①",
+    "trap": "국가 성장 단계·다른 왕조 교차",
+    "thought": "유적→국가→초기 통치체제의 2단 판별",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p03.png"
+  },
+  {
+    "id": "선택7",
+    "lines": [
+      115,
+      120
+    ],
+    "stem": "다음 ㈎, ㈏ 시기 사이에 있었던 사실로 옳은 것은? [2.5 점 ]",
+    "score": 2.5,
+    "page": "p03.png",
+    "shared_lines": [
+      111,
+      114
+    ],
+    "type": "한국사:F-02×E-2",
+    "given": "공통자료 한성함락·관산성전투",
+    "action": "양측 사건 사이 업적 찾기",
+    "solution": "475~554→무령왕 22담로⑤",
+    "trap": "사건 주체와 사이의 왕을 같은 사람으로",
+    "thought": "공유 사료를 시간 경계로 사용하는 문항",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p03.png"
+  },
+  {
+    "id": "선택8",
+    "lines": [
+      121,
+      126
+    ],
+    "stem": "‘㉠ 왕 ’ 시기의 사실로 옳은 것은? [2.5 점 ]",
+    "score": 2.5,
+    "page": "p03.png",
+    "shared_lines": [
+      111,
+      114
+    ],
+    "type": "한국사:F-01×E-2",
+    "given": "같은 공통자료 ㉠ 왕",
+    "action": "주체를 특정하고 재위 사실 선택",
+    "solution": "한성함락→장수왕→독자 천하관③",
+    "trap": "호우명 광개토왕·대동강 미천왕 교차",
+    "thought": "선택7과 자극은 같아도 시간구간이 아닌 인물속성 판정",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p03.png"
+  },
+  {
+    "id": "선택9",
+    "lines": [
+      127,
+      132
+    ],
+    "stem": "‘㉡ 왕 ’ 시기의 사실로 옳은 것은? [2.5 점 ]",
+    "score": 2.5,
+    "page": "p03.png",
+    "shared_lines": [
+      111,
+      114
+    ],
+    "type": "한국사:F-01×E-2",
+    "given": "같은 공통자료 ㉡ 왕",
+    "action": "전투에서 왕을 역추론",
+    "solution": "관산성 전사→성왕→22부①",
+    "trap": "웅진천도 문주왕·동성왕 동맹 업적 교차",
+    "thought": "패배 사건에서 통치 제도로 연결",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p03.png"
+  },
+  {
+    "id": "선택10",
+    "lines": [
+      133,
+      141
+    ],
+    "stem": "다음 중 ㉠ 과 같은 칭호가 사용되면서 ㈎ 에서 나타난 변화 로 옳은 것은? [2.3 점 ]",
+    "score": 2.3,
+    "page": "p03.png",
+    "shared_lines": [],
+    "type": "한국사:F-01×E-2",
+    "given": "영락10년 구원 사료·밑줄 마립간",
+    "action": "밑줄 대상 시기의 변화를 선택",
+    "solution": "구원받는 신라·마립간→김씨 세습②",
+    "trap": "비문 주체 고구려의 업적을 답함",
+    "thought": "자료 작성 주체와 질문 대상을 분리",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p03.png"
+  },
+  {
+    "id": "선택11",
+    "lines": [
+      142,
+      150
+    ],
+    "stem": "다음 중 ㈎ 국가에 대한 설명으로 가장 옳은 것은? [2.2 점 ]",
+    "score": 2.2,
+    "page": "p03.png",
+    "shared_lines": [],
+    "type": "한국사:F-01×E-2",
+    "given": "김구해와 세 아들의 항복 사료",
+    "action": "멸망 국가의 이전 특징 선택",
+    "solution": "김구해→금관가야→낙랑·왜 중계무역①",
+    "trap": "항복받은 신라의 골품·부 체제 혼입",
+    "thought": "승자/패자 주체 전환 함정",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p03.png"
+  },
+  {
+    "id": "선택12",
+    "lines": [
+      151,
+      156
+    ],
+    "stem": "다음 사건이 일어난 시기를 연표에서 옳게 고른 것은? [2.3 점 ]",
+    "score": 2.3,
+    "page": "p03.png",
+    "shared_lines": [],
+    "type": "한국사:F-03×E-2",
+    "given": "안시성 사료+여섯 경계 사건 연표",
+    "action": "사건을 연표 구간에 배치",
+    "solution": "645→살수612 뒤·나당연합648 앞→(나)②",
+    "trap": "살수·안시성 항전을 동일 사건 취급",
+    "thought": "연표 구간 자체가 응답 대상",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p03.png"
+  },
+  {
+    "id": "선택13",
+    "lines": [
+      157,
+      165
+    ],
+    "stem": "다음 ㈎, ㈏ 시기 사이에 있었던 사실로 옳은 것은? [2.3 점 ]",
+    "score": 2.3,
+    "page": "p04.png",
+    "shared_lines": [],
+    "type": "한국사:F-02×E-2",
+    "given": "김춘추 나당동맹·기벌포 승리 삽화",
+    "action": "양측 시기 사이 사건 선택",
+    "solution": "648~676→고구려 평양성 함락668③",
+    "trap": "삼국통일 이후로 고구려 멸망을 밀어냄",
+    "thought": "삽화 장식보다 두 사건 연대가 골격",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p04.png"
+  },
+  {
+    "id": "선택14",
+    "lines": [
+      166,
+      172
+    ],
+    "stem": "다음과 같은 문화유산이 만들어진 시기의 ㈎ 에 관한 설명으 로 옳은 것만을 <보기>에서 모두 고른 것은? [2.5 점 ]",
+    "score": 2.5,
+    "page": "p04.png",
+    "shared_lines": [],
+    "type": "한국사:F-04×E-3",
+    "given": "석굴암 SNS·건축 구조·국가 빈칸",
+    "action": "문화재 시기와 통치체제 결합",
+    "solution": "석굴암→통일신라→집사부ㄴ·9주5소경ㄷ→③",
+    "trap": "진흥왕 대가야·화랑을 통일 뒤에 배치",
+    "thought": "시대 구분이 같은 신라 내부에서 작동",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p04.png"
+  },
+  {
+    "id": "선택15",
+    "lines": [
+      173,
+      179
+    ],
+    "stem": "다음 지도는 가야의 세력 범위를 나타낸 것이다. A, B 두 나라에 대한 설명으로 옳은 것은? [2.4 점 ]",
+    "score": 2.4,
+    "page": "p04.png",
+    "shared_lines": [],
+    "type": "한국사:F-05×E-2",
+    "given": "가야 지도 A고령·B김해",
+    "action": "위치별 세력을 대응시켜 사실 판정",
+    "solution": "A대가야/B금관가야→A섬진강 교역③",
+    "trap": "중심 이동·법흥왕/진흥왕 멸망 대상을 반대로",
+    "thought": "이름 없는 두 지점을 먼저 복원해야 함",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p04.png"
+  },
+  {
+    "id": "선택16",
+    "lines": [
+      180,
+      188
+    ],
+    "stem": "다음 ㈎, ㈏ 에 공통적으로 드러난 사상에 대한 내용으로 가 장 옳은 것은? [2.5 점 ]",
+    "score": 2.5,
+    "page": "p04.png",
+    "shared_lines": [],
+    "type": "한국사:F-06×E-2",
+    "given": "경당 학습·국왕의 덕과 민생 두 사료",
+    "action": "공통 사상을 추출",
+    "solution": "교육과 덕치→유교→충성·민생⑤",
+    "trap": "경당 활쏘기 하나만 보거나 불교 윤회 혼입",
+    "thought": "두 자료의 교집합 사상; 단일 인물 판별 아님",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p04.png"
+  },
+  {
+    "id": "선택17",
+    "lines": [
+      189,
+      197
+    ],
+    "stem": "다음 ㈎ 의 업적으로 가장 옳은 것은? [2.4 점 ]",
+    "score": 2.4,
+    "page": "p05.png",
+    "shared_lines": [],
+    "type": "한국사:F-01×E-3",
+    "given": "무애행·나무아미타불 대중교화",
+    "action": "인물을 찾아 다른 사상 업적 연결",
+    "solution": "대중교화→원효→일심 통합④",
+    "trap": "의상 관음·호족 선종·왕즉불 교차",
+    "thought": "인물별 업적 판정이 주행동; 종교는 내용축 F-06 보조",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p05.png"
+  },
+  {
+    "id": "선택18",
+    "lines": [
+      198,
+      206
+    ],
+    "stem": "다음 ㈎ 국가의 경제 상황을 추론한 것으로 가장 옳은 것 은? [2.6 점 ]",
+    "score": 2.6,
+    "page": "p05.png",
+    "shared_lines": [],
+    "type": "한국사:F-04×E-3",
+    "given": "신라 촌락문서 사진·서원경4촌 설명",
+    "action": "문서의 국가를 찾아 경제정책 선택",
+    "solution": "서원경·촌락문서→통일신라→관료전·녹읍폐지②",
+    "trap": "삼국 신라의 우경·고려 과거음서 혼입",
+    "thought": "문서 통계값 계산이 아니라 귀속 판별",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p05.png"
+  },
+  {
+    "id": "선택19",
+    "lines": [
+      207,
+      215
+    ],
+    "stem": "다음 중 ㉠ 의 인물에 관한 내용으로 가장 옳은 것은? [2.4 점 ]",
+    "score": 2.4,
+    "page": "p05.png",
+    "shared_lines": [],
+    "type": "한국사:F-01×E-3",
+    "given": "정효공주 묘지의 대흥56년·황상",
+    "action": "지칭하는 왕을 특정",
+    "solution": "정효공주·대흥→문왕→당 친선·3성6부④",
+    "trap": "무왕 장문휴·선왕 지방제도 교차",
+    "thought": "문화재 자료지만 표적은 특정 왕의 업적",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p05.png"
+  },
+  {
+    "id": "선택20",
+    "lines": [
+      216,
+      222
+    ],
+    "stem": "다음 표를 통해 알 수 있는 고려시대 관리 선발 제도의 특징 으로 가장 옳은 것은? [2.4 점 ]",
+    "score": 2.4,
+    "page": "p05.png",
+    "shared_lines": [],
+    "type": "한국사:F-07×E-4",
+    "given": "과거합격자821명의 승진 품계 분포",
+    "action": "자료가 직접 뒷받침하는 제도 특징 선택",
+    "solution": "2품이상47.3%가 최대→고위 진출과 과거의 연관④(학교키)",
+    "trap": "참인 일반 사실을 도표에서 도출한 결론으로",
+    "thought": "F-07의 통계 근거형; 대상·정책을 가리는 NEW-HI-4와 다름",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p05.png"
+  },
+  {
+    "id": "선택21",
+    "lines": [
+      223,
+      231
+    ],
+    "stem": "다음 ㈎, ㈏ 시기 사이에 있었던 사실로 옳은 것은? [2.3 점 ]",
+    "score": 2.3,
+    "page": "p05.png",
+    "shared_lines": [],
+    "type": "한국사:F-02×E-4",
+    "given": "소배압 침입·윤관9성 사료",
+    "action": "고려 대외관계의 두 경계 사이 선택",
+    "solution": "1018~1107→천리장성1033~1044②",
+    "trap": "서희993·금사대1126을 안에 넣음",
+    "thought": "같은 대외 방어 사실의 선후 판단",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p05.png"
+  },
+  {
+    "id": "선택22",
+    "lines": [
+      232,
+      238
+    ],
+    "stem": "다음 지도는 고려 시대의 지방 행정 구열을 나타낸 것이다. ㈎, ㈏ 지역에 대한 설명으로 가장 옳지 않은 것은? [2.4 점 ]",
+    "score": 2.4,
+    "page": "p06.png",
+    "shared_lines": [],
+    "type": "한국사:F-05×E-4",
+    "given": "고려 지도 북계(가)·전라도(나)",
+    "action": "지역별 행정 성격의 틀린 진술 선택",
+    "solution": "양계와 5도 구별→학교키⑤; 군사 담당 경계 설명은 별도 유보",
+    "trap": "양계 병마사와 일반 행정구역 수령의 직무를 무비판적으로 동일시",
+    "thought": "정오 방향 반전·지방제도 대응; 정답 이유의 역사적 엄밀성은 미결",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p06.png"
+  },
+  {
+    "id": "선택23",
+    "lines": [
+      239,
+      247
+    ],
+    "stem": "다음 ㈎ 종교에 대한 탐구 활동으로 옳은 것을 두 개 고르 면? [2.8 점 ]",
+    "score": 2.8,
+    "page": "p06.png",
+    "shared_lines": [],
+    "type": "한국사:F-06×E-2",
+    "given": "금동대향로·봉황/삼신산 설명",
+    "action": "종교와 탐구 활동 두 개 연결",
+    "solution": "불로장생→도교→사신도③·연개소문 도교장려⑤",
+    "trap": "예언적 도참을 곧 도교로 대체",
+    "thought": "문화유산은 단서, 종교 탐구활동이 응답",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p06.png"
+  },
+  {
+    "id": "선택24",
+    "lines": [
+      248,
+      255
+    ],
+    "stem": "다음 밑줄 친 ‘ 이 나라 ’ 의 문화유산으로 옳은 것은? [2.4 점 ]",
+    "score": 2.4,
+    "page": "p06.png",
+    "shared_lines": [],
+    "type": "한국사:F-04×E-3",
+    "given": "발해3성 설명+문화재 사진 다섯 개",
+    "action": "제도에서 국가를 찾아 유물 선택",
+    "solution": "선조성·중대성·정당성→발해→이불병좌상⑤",
+    "trap": "①백제 석수·②고구려 벽화와 혼동",
+    "thought": "기존 F-04 방향을 뒤집은 국가→유물 하위형",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p06.png"
+  },
+  {
+    "id": "선택25",
+    "lines": [
+      256,
+      268
+    ],
+    "stem": "다음 밑줄 친 ㈎ ~ ㈑ 에 대한 설명으로 옳은 것을 <보기>에서 모두 고른 것은? [2.6 점 ]",
+    "score": 2.6,
+    "page": "p06.png",
+    "shared_lines": [],
+    "type": "NEW-HI-3×E-4",
+    "given": "묘청 난 사료의 왕·인물·장소·관직 네 밑줄",
+    "action": "각 지시대상을 복원해 개별 판정",
+    "solution": "인종/묘청/서경/승선→금정벌ㄴ·3경ㄷ→③",
+    "trap": "최승로 성종·감찰기관 기능을 승선에 배정",
+    "thought": "왕 한 명 식별로 네 대상을 통합할 수 없음",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p06.png"
+  },
+  {
+    "id": "서술1",
+    "lines": [
+      269,
+      272
+    ],
+    "stem": "[ 서술형1 ] 다음 자료를 읽고 밑줄 친 ‘ 이 종파 ’ 의 정확한 명칭을 포함하여(2점) 밑줄 친 ㈎ 에 들어갈 적절한 내용(3점)을 서술하 시오. [ 총 5점 ]",
+    "score": 5.0,
+    "page": "p07.png",
+    "shared_lines": [],
+    "type": "한국사:F-08×E-3",
+    "given": "승탑·교종과 종파 비교·2+3점",
+    "action": "명칭과 수행 원리 서술",
+    "solution": "선종→경전 이해보다 참선으로 깨달음; 모든 사람 성불 가능",
+    "trap": "선종 명칭만 쓰고 교종 대비 누락",
+    "thought": "명칭+내용 두 채점요소, F-06 보조",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p07.png"
+  },
+  {
+    "id": "서술2",
+    "lines": [
+      273,
+      276
+    ],
+    "stem": "[ 서술형2 ] 밑줄 친 ‘ 이 사상 ’ 의 명칭을 밝히고(2점) 그 내용(3점)에 대해 서술하시오. [ 총 5점 ]",
+    "score": 5.0,
+    "page": "p07.png",
+    "shared_lines": [],
+    "type": "한국사:F-08×E-3",
+    "given": "의상 법계도·하나가 전체·2+3점",
+    "action": "사상명과 핵심 명제 서술",
+    "solution": "화엄사상→하나와 전체의 상호 관계·조화",
+    "trap": "원효 일심과 의상 화엄을 교체",
+    "thought": "같은 불교 내용형이나 수행법이 아닌 세계관",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p07.png"
+  },
+  {
+    "id": "서술3",
+    "lines": [
+      277,
+      285
+    ],
+    "stem": "[ 서술형3 ] 다음은 어느 사서에서 신라의 시대구분에 따른 내용이 다. ㈎, ㈏, ㈐ 에 들어갈 알맞은 명칭과 밑줄 친 시기의 명칭을 포함하여 서술하시오. [ 10점 ]",
+    "score": 10.0,
+    "page": "p07.png",
+    "shared_lines": [],
+    "type": "한국사:F-08×E-3",
+    "given": "왕위계승 기간·사서 기준·다섯 빈칸",
+    "action": "기준에 맞게 시대구분 명칭 완성",
+    "solution": "무열왕/삼국사기/중대/상대/하대,각2점",
+    "trap": "삼국유사 상고·중고·하고 구분 혼입",
+    "thought": "같은 서술형 외형 안의 명칭망 완성 하위형",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p07.png"
+  },
+  {
+    "id": "서술4",
+    "lines": [
+      286,
+      291
+    ],
+    "stem": "[ 서술형4 ] 다음 자료를 보고 물음에 답하시오. [ 총 20점 ]",
+    "score": 20.0,
+    "page": "p07.png",
+    "shared_lines": [],
+    "type": "한국사:F-08×E-4",
+    "given": "고려 조직도·국방 단서·16+4점",
+    "action": "네 기구/직위명과 운영·업무 서술",
+    "solution": "가도병마사/나식목도감/다재신/라추밀→재신·추밀 합의 운영→식목도감 법제·격식 제정",
+    "trap": "도병마사 국방을 식목도감에; 낭사·승선과 뒤바꿈",
+    "thought": "조직도 위계 복원+합의 운영+직무의 다중 채점 구조",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 최단 풀이·변별 지점은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241M/p07.png"
+  }
+]

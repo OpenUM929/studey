@@ -1,0 +1,33 @@
+{
+  "short3_water_ratio": "3/4",
+  "short4_neutral_volume": "4",
+  "q11_x": "20",
+  "q12_acid_branch_counterexamples": [
+    {
+      "a": 3,
+      "b": 2,
+      "c": "1",
+      "II_positive_species": 2,
+      "claim_d_acid": true
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "c": "7/4",
+      "II_positive_species": 2,
+      "claim_d_acid": false
+    }
+  ],
+  "q18_order": [
+    "III",
+    "II",
+    "I"
+  ],
+  "q18_truth": [
+    false,
+    true,
+    false
+  ],
+  "q18_choice": 1,
+  "independence": "author-selfcheck"
+}

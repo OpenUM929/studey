@@ -1,0 +1,560 @@
+[
+  {
+    "id": "선택1",
+    "type": "MC-05",
+    "score": 3.3,
+    "lines": [
+      76,
+      82
+    ],
+    "page": "corpus/_images/EX-science-20241F/p02.png",
+    "given": "등속 도르래·사람의 힘 그림",
+    "action": "힘의 작용 대상을 구별",
+    "solution": "등속→알짜힘0; 줄의 장력과 중력은 같은 물체의 평형; 사람에게 위쪽 장력이 작용하여 수직항력<무게. ㄱㄷ,④",
+    "trap": "같은 물체의 두 힘을 작용반작용으로 혼동",
+    "thought": "힘의 대상 분리",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택2",
+    "type": "MC-03",
+    "score": 3.6,
+    "lines": [
+      83,
+      90
+    ],
+    "page": "corpus/_images/EX-science-20241F/p02.png",
+    "given": "m,2m·같은 v와 면적 순서만 주어진 F-t 곡선",
+    "action": "곡선 귀속과 평균힘 비 추론",
+    "solution": "충격량 A=mv,B=2mv→X=B,Y=A; 시간 B=t₀,A=2t₀→평균힘비4. ㄱㄴㄷ,⑤",
+    "trap": "곡선 높이만으로 평균힘을 판정",
+    "thought": "면적-운동량-시간 세 관계 연결",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택3",
+    "type": "MC-03",
+    "score": 3.2,
+    "lines": [
+      91,
+      97
+    ],
+    "page": "corpus/_images/EX-science-20241F/p02.png",
+    "given": "빨대 세기·구슬 시작 위치·길이의 비교 실험",
+    "action": "통제된 비교로 충격량과 사거리 설명",
+    "solution": "같은 높이에서 더 먼 사거리→더 큰 출구속력·운동량; 강한 불기와 긴 작용거리의 효과 구분. ㄱㄷ,④",
+    "trap": "세기 일정이면 충격량도 일정하다는 오인",
+    "thought": "실험 비교쌍 추출",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택4",
+    "type": "MC-03",
+    "score": 3.4,
+    "lines": [
+      98,
+      105
+    ],
+    "page": "corpus/_images/EX-science-20241F/p03.png",
+    "given": "초기속력1,질량2와 선형 증가 F-t 그래프",
+    "action": "구간 면적과 최종속력 계산",
+    "solution": "F=2.5t; 1~3초 면적10; 0~4초 면적20; 초기운동량2를 더하면 v=11. ㄱ,①",
+    "trap": "초기운동량을 빠뜨려10을 선택; 충격량 방향 역전",
+    "thought": "구간 적분과 초기값 보존",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택5",
+    "type": "MC-03",
+    "score": 3.5,
+    "lines": [
+      106,
+      113
+    ],
+    "page": "corpus/_images/EX-science-20241F/p03.png",
+    "given": "같은 운동량·추돌 후 결합한 두 물체",
+    "action": "질량·상호힘·충돌후 운동량 비교",
+    "solution": "뒤의 A가 추돌하므로 vA>vB; 같은 p에서 mA<mB; 상호힘 반대; 결합 후 같은 v이나 운동량은 질량에 비례. ㄱㄴ,②",
+    "trap": "충돌 전 같은 운동량을 충돌 후에도 유지",
+    "thought": "접근 조건으로 미지 질량 순서 역산",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택6",
+    "type": "MC-04",
+    "score": 3.0,
+    "lines": [
+      114,
+      122
+    ],
+    "page": "corpus/_images/EX-science-20241F/p03.png",
+    "given": "범퍼카 설명과 펜스·동전·번지줄 사례",
+    "action": "같은 충격완화 원리를 고르기",
+    "solution": "운동량 변화에 걸리는 시간 연장→평균힘 감소; 동전은 관성으로 배제. ㄱㄷ,③",
+    "trap": "관성과 충격완화를 같은 원리로 처리",
+    "thought": "기전 구별, 정형",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택7",
+    "type": "GT-05",
+    "score": 3.0,
+    "lines": [
+      123,
+      136
+    ],
+    "page": "corpus/_images/EX-science-20241F/p03.png",
+    "given": "게코·모르포·인간 눈 모사표",
+    "action": "생물 구조와 기술 응용 대응",
+    "solution": "접착구조→장갑; 구조색→모르포텍스; 망막 모사→곡면 검출기. ㄱㄴㄷ,⑤",
+    "trap": "구조색을 색소, 곡면 검출기를 평면으로 혼동",
+    "thought": "대응 지식, 정형",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택8",
+    "type": "GT-05",
+    "score": 3.2,
+    "lines": [
+      137,
+      148
+    ],
+    "page": "corpus/_images/EX-science-20241F/p04.png",
+    "given": "저항-온도 그래프와 부상/비부상",
+    "action": "관찰로 임계온도 부등식 추론",
+    "solution": "A는 비초전도,B는 초전도; T_A<T₁<T_B; 가열은 초전도 해제 방향. ㄴ,①",
+    "trap": "저항 낮음과0을 혼동; 가열하면 부상한다고 역전",
+    "thought": "거시 관찰을 그래프 구간으로 역매핑",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택9",
+    "type": "GT-02",
+    "score": 3.3,
+    "lines": [
+      149,
+      160
+    ],
+    "page": "corpus/_images/EX-science-20241F/p04.png",
+    "given": "전류 유무 회로와 절연체/다이오드 후보",
+    "action": "소자와 접합 극성 판별",
+    "solution": "전류 흐르는 A=다이오드,B=절연체; 순방향 p는+,n은-. ㄷ,③",
+    "trap": "전류가 없는 B를 역방향 다이오드라고 단정",
+    "thought": "배타적 후보와 전류 관측 결합",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택10",
+    "type": "GT-05",
+    "score": 3.4,
+    "lines": [
+      161,
+      172
+    ],
+    "page": "corpus/_images/EX-science-20241F/p04.png",
+    "given": "전압 유무가 순서 없이 제시된 액정 편광 그림",
+    "action": "편광 경로와 전압 효과 판정",
+    "solution": "교차 편광판 확인; 무전압 회전으로 투과; 전압 시 차단; 액정 자체발광 아님. ㄴ,②",
+    "trap": "그림의 가/나를 전압 유무 순서로 읽기",
+    "thought": "빛 경로 추적",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택11",
+    "type": "CH-05",
+    "score": 3.5,
+    "lines": [
+      173,
+      184
+    ],
+    "page": "corpus/_images/EX-science-20241F/p04.png",
+    "given": "쪼개짐 유무와 Si/O 비 b>c",
+    "action": "광물과 결합구조 역추론",
+    "solution": "A=각섬석; B=석영(1/2),C=감람석(1/4); a=4/11<b; 각섬석은 복사슬. ㄱ,①",
+    "trap": "Si/O와 O/Si 역수 혼동; 단사슬/복사슬 혼동",
+    "thought": "분류 단서와 원자비 결합",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택12",
+    "type": "CH-06",
+    "score": 3.6,
+    "lines": [
+      185,
+      196
+    ],
+    "page": "corpus/_images/EX-science-20241F/p05.png",
+    "given": "사람/지각 원소 원그래프와 사슬 화합물 진술",
+    "action": "기호 판독 후 별·탄소결합 지식 결합",
+    "solution": "㉠N,㉡H,㉢C,㉣Si,㉤O; O가 Si보다 먼저 생성; 탄소3 사슬은 프로페인·프로펜·프로파인·프로파다이엔4종. ㄱㄴㄷ,⑤",
+    "trap": "조성비 판별만 하고 다중결합 경우를 누락",
+    "thought": "자료 해독 뒤 원소 생성·구조 열거 결합",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택13",
+    "type": "BI-06",
+    "score": 3.0,
+    "lines": [
+      197,
+      205
+    ],
+    "page": "corpus/_images/EX-science-20241F/p05.png",
+    "given": "에너지 흡수/방출을 붙인 대사 순환도",
+    "action": "동화·이화와 전사를 연결",
+    "solution": "가=동화,나=이화; ㉠이 고에너지 분자; RNA합성은 가. ㄴㄷ,⑤",
+    "trap": "화살표 위치만 보고 동화/이화 역전",
+    "thought": "에너지 방향에서 반응 종류 판별",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택14",
+    "type": "BI-06",
+    "score": 3.4,
+    "lines": [
+      206,
+      217
+    ],
+    "page": "corpus/_images/EX-science-20241F/p05.png",
+    "given": "효소 합성/분해 모형과 에너지 봉우리",
+    "action": "반응 종류와 활성화에너지 구간 대응",
+    "solution": "X=합성,Y=분해; 생성물 에너지 높은 그래프는 X; 활성화에너지는 반응물부터 낮은 봉우리까지이므로 ㉠ 아님. ㄱ,①",
+    "trap": "반응열·생성물 기준 높이차를 활성화에너지로 오인",
+    "thought": "두 표상을 같은 반응에 대응",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택15",
+    "type": "BI-06",
+    "score": 3.2,
+    "lines": [
+      218,
+      231
+    ],
+    "page": "corpus/_images/EX-science-20241F/p05.png",
+    "given": "효소3종의 반응식 표",
+    "action": "반응물/생성물 및 대사 종류 판별",
+    "solution": "좌변CO₂는 반응물,우변CO₂는 생성물; 세 효소 모두 간에서 작용; 합성은 요소합성 하나. ㄱㄴ,③",
+    "trap": "같은 CO₂ 명칭에 고정 역할 부여; 동화 개수 과대",
+    "thought": "반응식 위치와 생리 기능 대조",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택16",
+    "type": "BI-06",
+    "score": 3.3,
+    "lines": [
+      232,
+      247
+    ],
+    "page": "corpus/_images/EX-science-20241F/p06.png",
+    "given": "아밀레이스 온도·pH 5조건과 요오드 반응",
+    "action": "결과와 통제변인 비교쌍 추론",
+    "solution": "35℃중성 A에서 녹말 분해→황갈색; A,D,E로 pH 비교; A,B,C로 온도 비교. ㄱㄴㄷ,⑤",
+    "trap": "요오드 색을 효소 자체의 색으로 혼동; 여러 변인을 함께 비교",
+    "thought": "검출 결과를 기질 잔량으로 해석",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택17",
+    "type": "BI-03",
+    "score": 3.5,
+    "lines": [
+      248,
+      256
+    ],
+    "page": "corpus/_images/EX-science-20241F/p06.png",
+    "given": "원핵 DNA주형-mRNA-아미노산 대응 빈칸",
+    "action": "상보성과 코돈 동등성을 적용",
+    "solution": "원핵에는 핵 없음; ACC→UGG; 마지막 코돈은 앞 UUU와 첫둘째 염기 다를 수 있어도 표의 U? 구조 대조 필요: 주형 A?A→U?U에서 가운데 U가 주어져 UUU; 페닐알라닌. ㄴㄷ,⑤",
+    "trap": "원핵에 핵을 가정; DNA코드와 RNA코돈 혼동",
+    "thought": "표상 사이 상보 규칙 반복",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택18",
+    "type": "BI-03",
+    "score": 3.6,
+    "lines": [
+      257,
+      267
+    ],
+    "page": "corpus/_images/EX-science-20241F/p06.png",
+    "given": "DNA 한 가닥과 개시/종결 조건",
+    "action": "주형 판별과 번역 구간 확정",
+    "solution": "상보RNA CUUAUGUGGUUUGGCUAA; AUG/UGG/UUU/GGC/UAA; 아미노산4,종결UAA,제시가닥은 주형. ㄴ,②",
+    "trap": "서열 처음부터 셋씩 자르거나 종결도 아미노산으로 셈",
+    "thought": "개시점을 먼저 찾아 읽는 틀 고정",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택19",
+    "type": "ER-06",
+    "score": 3.0,
+    "lines": [
+      268,
+      276
+    ],
+    "page": "corpus/_images/EX-science-20241F/p06.png",
+    "given": "지구 시스템 소속·에너지원·외권 교환 진술",
+    "action": "권역과 에너지 출처 구별",
+    "solution": "내부에너지는 주로 형성 잔열·방사성붕괴; 외권과 에너지 교환과 물질 교환을 동일시하지 않음; ㄱ의 유일한 생명가능지대 표현은 공식답 부재로 해석 유보",
+    "trap": "에너지 이동 가능→물질도 자유 이동으로 일반화",
+    "thought": "정형 개념 대조; 정답 문구의 엄밀성 별도 유보",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택20",
+    "type": "ER-03",
+    "score": 3.2,
+    "lines": [
+      277,
+      285
+    ],
+    "page": "corpus/_images/EX-science-20241F/p07.png",
+    "given": "기권과 위도별 해양을 하나의 온도축으로 표시",
+    "action": "온도 구배·혼합층·대류 조건 비교",
+    "solution": "X=온도; A대류권,B중간권이나 기상현상은 A; 중위도 혼합층 더 깊어 바람 강함; 저위도 수온약층 발달. ㄱㄹ,①",
+    "trap": "대류가 있으면 기상현상도 있다고 일반화",
+    "thought": "두 권역 공통축 비교; 보조 ER-02",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택21",
+    "type": "ER-01",
+    "score": 3.3,
+    "lines": [
+      286,
+      294
+    ],
+    "page": "corpus/_images/EX-science-20241F/p07.png",
+    "given": "지각-맨틀-외핵-내핵 단면",
+    "action": "분류기준·경계·저속도층 구별",
+    "solution": "구성물질·상태에 따른 층상구조; 모호면은 지각/맨틀; 맨틀에 저속도 구간. ㄷ,③",
+    "trap": "모호면=판/연약권 경계로 오인",
+    "thought": "서로 다른 구분체계 분리",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택22",
+    "type": "ER-06",
+    "score": 3.4,
+    "lines": [
+      295,
+      306
+    ],
+    "page": "corpus/_images/EX-science-20241F/p07.png",
+    "given": "로그 기압-시간 그래프와 권역 간 이동도",
+    "action": "대기 변화 원인을 이동 경로에 연결",
+    "solution": "초기 CO₂ 감소는 기권→수권→지권; 최초생명은 20억년 경계보다 앞; ㄷ 변화율은 감소량 크기인지 부호있는 기울기인지 명시되지 않아 정답 단정 유보",
+    "trap": "로그축 화면 기울기를 실제 변화량과 동일시",
+    "thought": "연대·축 척도·인과 경로 결합",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택23",
+    "type": "ER-05",
+    "score": 3.5,
+    "lines": [
+      307,
+      320
+    ],
+    "page": "corpus/_images/EX-science-20241F/p07.png",
+    "given": "탄소 이동 화살표와 동굴생성 사례표",
+    "action": "과정 방향과 온도 효과 판정",
+    "solution": "B는 생물→기권이므로 광합성 아님; 종유석형성 C=수권→지권; 온난화는 해수 CO₂ 용해 감소. ㄴ,②",
+    "trap": "흡수/방출 방향 역전; 온도 상승→용해 증가 오인",
+    "thought": "물질 저장고 사이 방향 추적",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "선택24",
+    "type": "ER-05",
+    "score": 3.6,
+    "lines": [
+      321,
+      329
+    ],
+    "page": "corpus/_images/EX-science-20241F/p08.png",
+    "given": "육지·바다 증발강수 수치와 복수오답 발문",
+    "action": "수지를 닫아 미지량·방향 계산",
+    "solution": "바다 유출320=강수284+유입36; 육지증발96-36=60; 바다증발비320/380>80%; 대기수송은 바다→육지. 오답②④",
+    "trap": "총유입에 하천을 빼먹음; 대기수송과 하천 방향 혼동",
+    "thought": "두 저장고 수지와 모두 고르기",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "단답1",
+    "type": "MC-05",
+    "score": 2.0,
+    "lines": [
+      330,
+      333
+    ],
+    "page": "corpus/_images/EX-science-20241F/p08.png",
+    "given": "지진계·망치의 공통 빈칸",
+    "action": "두 사례 공통 원리 명명",
+    "solution": "정지 유지와 운동 유지 모두 관성; 답 관성",
+    "trap": "정지 사례만 관성으로 제한",
+    "thought": "정형 개념 명명",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "단답2",
+    "type": "MC-03",
+    "score": 3.0,
+    "lines": [
+      334,
+      338
+    ],
+    "page": "corpus/_images/EX-science-20241F/p08.png",
+    "given": "같은 거리의 p-t 직사각형 두 개",
+    "action": "질량비 역산",
+    "solution": "같은 거리 L=vAtA=vBtB; vA/vB=1/2; pA/pB=2→mA/mB=4",
+    "trap": "p-t 면적을 충격량으로 착각; p비를 질량비로 바로 사용",
+    "thought": "같은거리 제약으로 속력비를 먼저 제거",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "단답3",
+    "type": "CH-05",
+    "score": 5.0,
+    "lines": [
+      339,
+      353
+    ],
+    "page": "corpus/_images/EX-science-20241F/p08.png",
+    "given": "사면체 모형과 결합한 평면 모형",
+    "action": "입자비와 연결구조 명명",
+    "solution": "큰공O,작은공Si→4:1; 육각망으로 평면 연결→판상 구조",
+    "trap": "위에서 겹쳐 보이는 산소를 빠뜨림; 판상/망상 혼동",
+    "thought": "입체 투영과 연결성 구별",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "단답4",
+    "type": "NEW-효소명명사",
+    "score": 2.0,
+    "lines": [
+      354,
+      358
+    ],
+    "page": "corpus/_images/EX-science-20241F/p09.png",
+    "given": "효소·펩신 명명 업적 두 문장",
+    "action": "성과에서 과학자 이름 회상",
+    "solution": "enzyme 명명자와 pepsin 명명자를 각각 회상하는 지식 인출 문제; 원문에 이름·공식답 없어 인명 답안 검증은 미실시",
+    "trap": "효소 반응원리와 과학사 인명을 같은 유형으로 뭉침",
+    "thought": "순수 인명 회상; 정답 검증 공백은 유형 판독 결손 아님",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "candidate"
+  },
+  {
+    "id": "단답5",
+    "type": "BI-03",
+    "score": 3.0,
+    "lines": [
+      359,
+      361
+    ],
+    "page": "corpus/_images/EX-science-20241F/p09.png",
+    "given": "진핵 DNA 자기화살표·RNA·단백질",
+    "action": "세 과정 명명",
+    "solution": "DNA→DNA 복제; DNA→RNA 전사; RNA→단백질 번역",
+    "trap": "복제·전사 화살표 혼동",
+    "thought": "정형 과정 대응",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "단답6",
+    "type": "ER-06",
+    "score": 2.0,
+    "lines": [
+      362,
+      368
+    ],
+    "page": "corpus/_images/EX-science-20241F/p09.png",
+    "given": "하천지형과 위도별 일사 도식",
+    "action": "에너지원과 입사각 관련 용어 채우기",
+    "solution": "지표 외적작용 에너지원=태양; 저위도 태양고도 증가→단위면적 일사 증가; 답 태양,태양고도(원문 요구 범위)",
+    "trap": "지형이 지권에 있으므로 지구내부에너지라고 선택",
+    "thought": "사례 에너지원과 구면 입사 결합",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  },
+  {
+    "id": "단답7",
+    "type": "ER-06",
+    "score": 3.0,
+    "lines": [
+      369,
+      383
+    ],
+    "page": "corpus/_images/EX-science-20241F/p09.png",
+    "given": "자기장·황사·해일 관계표와 학생4명",
+    "action": "권역을 복원하고 옳은 학생 전부 선택",
+    "solution": "A외권,B수권,C기권; 가 오존층은 C; 나 최초생명 수권 후 지권·기권 확장; 다 태풍은 수권↔기권; 라 황사 태양에너지. 나·다",
+    "trap": "외권/기권 혼동; 에너지원과 발생 장소 혼동",
+    "thought": "관계망의 노드 복원 뒤 진술 평가",
+    "assignment_reason": "요구 행동과 풀이 골격으로 배정; 소재 일치만으로 배정하지 않음",
+    "tier": "▲ blocked — 확정 Tier two-key 미완",
+    "status": "assigned"
+  }
+]

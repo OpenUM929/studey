@@ -1,0 +1,14 @@
+id: EX-english-20251M
+title: "2025_1학기_중간_1학년_공통영어1_고사원안.hwp"
+grade: 1
+exam_code: "2025-1M"
+variant: master
+pages: 11 # 표지 포함 렌더 실측(261011)
+items: 28
+render_dpi: 160
+render_tool: "HWP CreatePageImage + Pillow PNG (261011)"
+transcribed_at: 2026-09-02
+method: "hwp2md.py(hwp5html) 변환 텍스트 축자 보존 + build_corpus_unit.py 수율 대조; 261011 시스템 직접 정제(사용자 승인 D2) — 페이지 렌더·이미지 대조, 본문 수정 0"
+confidence: high
+answer_key: null
+catalog_ref: null

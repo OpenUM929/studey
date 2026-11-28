@@ -1,0 +1,12 @@
+[
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 24,
+    "text": "260825\tEX-science-20251F\t-\t-\t-\t-\t〃"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 100,
+    "text": "261011\tEX-science-20251F\t-\tscience:GB-01(1),GT-03(9),BI-02(22),BI-03(23·24·단답5),BI-05(단답4),GB-03(관측 단답1),GT-01(관측 단답2)\t-\tpending_ID_curriculum_Tier\tcatalog_apply:261011_02 §1;08-P15 partial resolved;accepted_astra_analysis(D1 261011);opus_reconsolidated;not_independent_audit;ID_unissued"
+  }
+]

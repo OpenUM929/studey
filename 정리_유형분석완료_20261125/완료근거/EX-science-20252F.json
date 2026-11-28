@@ -1,0 +1,12 @@
+[
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 63,
+    "text": "260902\tEX-science-20252F\tPROVISIONAL\t—\t—\t0\t[PROVISIONAL] 1차 분류: 33문항 provenance-first, output/260902/EX-science-20252F_classification.md (8DB3527) — 회람 대기"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 102,
+    "text": "261011\tEX-science-20252F\tNEW-SC-u,v,w,x,y,z,aa,ab,ac\tscience:NEW-SC-f,g,j 보강;관측목록 선택14\t-\tpending_ID_curriculum_Tier\tcatalog_apply:261011_02 §2;accepted_astra_analysis(D1 261011);opus_reconsolidated;not_independent_audit;ID_unissued"
+  }
+]

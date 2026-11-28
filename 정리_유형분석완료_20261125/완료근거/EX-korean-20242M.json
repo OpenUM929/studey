@@ -1,0 +1,12 @@
+[
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 57,
+    "text": "260902\tEX-korean-20242M\tPROVISIONAL\t—\t—\t0\t[PROVISIONAL] 1차 분류: 28문항 provenance-first, output/260902/EX-korean-20242M_classification.md (A934759) — 회람 대기"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 81,
+    "text": "261007\tEX-korean-20242M\tNEW-KO-B·NEW-KO-C·NEW-KO-E(ID 미발부 — 카탈로그 신규 후보 절)\tK-04·K-05·K-07·K-09·K-12 +2024-2M (2015 개정, 보조 근거)\t-\t서술형 정답 원본 없음\ttype-proposer 분류 261006_19 — N=M=28, BLOCKED 0 / 261007 korean.md 카탈로그 반영(사용자 승인, 261006_21)"
+  }
+]

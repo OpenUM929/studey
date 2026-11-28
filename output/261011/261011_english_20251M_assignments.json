@@ -1,0 +1,422 @@
+[
+ {
+  "id": "선택1",
+  "score": 3,
+  "lines": [
+   42,
+   55
+  ],
+  "page": "p02.png",
+  "type": "T-02",
+  "given": "[1-2] 미네소타 기아 실험 4단락 + 「About the Experiment」 정리표 ①~⑤",
+  "action": "표 정리 내용 불일치",
+  "solution": "참가자는 브로셔에 응한 자원자 → 「강제 참여」 ②",
+  "trap": "단계별 칼로리·증상 세부(④) 의심",
+  "answer": "②"
+ },
+ {
+  "id": "선택2",
+  "score": 2.2,
+  "lines": [
+   56,
+   61
+  ],
+  "page": "p02.png",
+  "type": "T-03",
+  "given": "[1-2] 밑줄 「the answer was far more complex than simply, \"Give them food.\"」",
+  "action": "밑줄 함축",
+  "solution": "재활기 우울·혼란 지속 → 심리적 지원도 필요 ⑤",
+  "trap": "식량 생산 수단(④) 연상",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택3",
+  "score": 3.3,
+  "lines": [
+   62,
+   72
+  ],
+  "page": "p03.png",
+  "type": "T-03",
+  "given": "[3-서1] (A) 고교 점심 지형 + 밑줄 ⓐ~ⓔ",
+  "action": "밑줄 다섯 곳의 의미 중 부적절",
+  "solution": "ⓔ는 「외모·태도가 다른 학생이 연극반을 더 관대하다고 느낌」 — 주체를 연극반으로 뒤바꾼 ⑤",
+  "trap": "밑줄 여러 곳을 한 문항에서 판정 — 시점(누가 느끼나) 교체",
+  "answer": "⑤"
+ },
+ {
+  "id": "서답1",
+  "score": 5,
+  "lines": [
+   73,
+   82
+  ],
+  "page": "p03.png",
+  "type": "W-03",
+  "given": "(A)+(B) 종합 + <조건> 제시어(비교급 구 재료)·(나)는 (A)에서 찾아 추가",
+  "action": "제시어 재구성 영작 + 찾아 쓰기",
+  "solution": "The groups who have the center table outdoors have far more positive views toward a school than those who see themselves as losers. (작성자 모범답)",
+  "trap": "비교 대상(than 이하) 순서 뒤집음",
+  "answer": "The groups who have the center table outdoors have far more positive views toward a school than those who see themselves as losers."
+ },
+ {
+  "id": "선택4",
+  "score": 3.5,
+  "lines": [
+   83,
+   91
+  ],
+  "page": "p04.png",
+  "type": "T-02",
+  "given": "Chaparral 고교 — 교외 학교 폭력·중퇴율·학교 중심성",
+  "action": "추론 일치",
+  "solution": "부적응 학생이 더 이상 떠나지 않음 → 다양한 요구에 대응해야 ③",
+  "trap": "다양성(①)·도심 폭력 통념(②) 반대",
+  "answer": "③"
+ },
+ {
+  "id": "선택5",
+  "score": 2.6,
+  "lines": [
+   92,
+   98
+  ],
+  "page": "p04.png",
+  "type": "T-01",
+  "given": "문제 학생과 소외 경험",
+  "action": "주제",
+  "solution": "경제보다 가족·이전 사회 경험 → 주변화 경험이 학교 위기에 반영 ⑤",
+  "trap": "경제 요인(④) 반대",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택6",
+  "score": 2.5,
+  "lines": [
+   99,
+   105
+  ],
+  "page": "p04.png",
+  "type": "T-01",
+  "given": "팩트체커의 업무",
+  "action": "제목",
+  "solution": "정확성 유지 → ③",
+  "trap": "경험 부족(②) 세부",
+  "answer": "③"
+ },
+ {
+  "id": "선택7",
+  "score": 2.4,
+  "lines": [
+   106,
+   118
+  ],
+  "page": "p05.png",
+  "type": "T-10",
+  "given": "Vorick 가족 — 오보 피해",
+  "action": "요약 (A)(B)",
+  "solution": "harassment / prior to → ①",
+  "trap": "after(②) 시점 반전",
+  "answer": "①"
+ },
+ {
+  "id": "선택8",
+  "score": 2.5,
+  "lines": [
+   119,
+   123
+  ],
+  "page": "p05.png",
+  "type": "T-05",
+  "given": "[8-9] 신문·잡지의 팩트체킹 + 밑줄 ⓐ~ⓔ",
+  "action": "밑줄 낱말 부적절",
+  "solution": "뉴요커는 팩트체킹 우수로 유명 → dubious(의심스러운) ③",
+  "trap": "② rigid 시간 제약",
+  "answer": "③"
+ },
+ {
+  "id": "선택9",
+  "score": 3,
+  "lines": [
+   124,
+   129
+  ],
+  "page": "p05.png",
+  "type": "T-02",
+  "given": "[8-9] 같은 지문",
+  "action": "불일치",
+  "solution": "70~80년대 기준 하락 후 브라운이 재건 → 「안정적으로 유지」 ②",
+  "trap": "루머 사례(③) 참 판단",
+  "answer": "②"
+ },
+ {
+  "id": "서답2",
+  "score": 5,
+  "lines": [
+   130,
+   144
+  ],
+  "page": "p06.png",
+  "type": "W-03",
+  "given": "(A) 초기 팩트체킹 + (B) 가상 인터뷰 빈칸 (가)(나)",
+  "action": "제시어 전부 + 단어 수(6·7) 조건 영작",
+  "solution": "(가) the long-term effects of false information (나) the editors should have double-checked their facts (작성자 모범답)",
+  "trap": "(나)를 6단어(should double-check)로 써서 단어 수 위반",
+  "answer": "(가) the long-term effects of false information (나) the editors should have double-checked their facts"
+ },
+ {
+  "id": "선택10",
+  "score": 3.3,
+  "lines": [
+   145,
+   165
+  ],
+  "page": "p06.png",
+  "type": "T-03",
+  "given": "숫자로 바꾼 삶 — 밑줄 「turning people's lives into numbers is morally insulating」",
+  "action": "밑줄 의미에 해당하는 사례와 근거",
+  "solution": "수치가 개인의 고통을 담지 못함 → 지진 사망자 2,000명 ③",
+  "trap": "통계 왜곡(②④⑤) 사례 — 「도덕적 차단」이 아닌 「수치 착시」",
+  "answer": "③"
+ },
+ {
+  "id": "선택11",
+  "score": 3.5,
+  "lines": [
+   166,
+   180
+  ],
+  "page": "p07.png",
+  "type": "T-12",
+  "given": "[11-12] (A) 피아제 — 도덕성 자기 구성 + (B) 피아제 — 조작·또래 토론",
+  "action": "두 지문 불일치",
+  "solution": "(B)는 또래와 함께 관찰·행동으로도 지식 획득 → 「남을 보지 말고 혼자」 ②",
+  "trap": "양쪽 공통 진술(④⑤) 참 판단",
+  "answer": "②"
+ },
+ {
+  "id": "선택12",
+  "score": 3.4,
+  "lines": [
+   181,
+   187
+  ],
+  "page": "p07.png",
+  "type": "T-06",
+  "given": "[11-12] (B)의 빈칸",
+  "action": "빈칸(또래 토론의 역할)",
+  "solution": "인지 갈등 유발 → 인지 발달 기회 제공 ①",
+  "trap": "성인 직접 학습(②) 반대",
+  "answer": "①"
+ },
+ {
+  "id": "선택13",
+  "score": 2.9,
+  "lines": [
+   188,
+   194
+  ],
+  "page": "p08.png",
+  "type": "T-01",
+  "given": "주인공과 관객의 관계",
+  "action": "제목",
+  "solution": "관객이 동일시할 수 있게 → ④",
+  "trap": "적·친구 경계 지우기(⑤) 반대",
+  "answer": "④"
+ },
+ {
+  "id": "선택14",
+  "score": 2.7,
+  "lines": [
+   195,
+   201
+  ],
+  "page": "p08.png",
+  "type": "T-06",
+  "given": "과학의 다양성과 객관성",
+  "action": "빈칸(조건절)",
+  "solution": "다양한 집단이 연구할 때 신뢰 → ③",
+  "trap": "통일된 집단(②) 반대",
+  "answer": "③"
+ },
+ {
+  "id": "선택15",
+  "score": 3.1,
+  "lines": [
+   202,
+   209
+  ],
+  "page": "p08.png",
+  "type": "T-06",
+  "given": "자율주행 비유와 의료 기술",
+  "action": "빈칸(현재 단계)",
+  "solution": "개인 맞춤 진료 가능 → 환자를 개별자로 이해 ①",
+  "trap": "자율주행 문장(②)을 그대로",
+  "answer": "①"
+ },
+ {
+  "id": "선택16",
+  "score": 3.2,
+  "lines": [
+   210,
+   211
+  ],
+  "page": "p09.png",
+  "type": "T-05",
+  "given": "과학의 문화적 성격",
+  "action": "밑줄 낱말 부적절",
+  "solution": "순수 객관 세계는 「발견」되는 것 → created ⑤",
+  "trap": "④ uninfluenced",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택17",
+  "score": 3.2,
+  "lines": [
+   212,
+   213
+  ],
+  "page": "p09.png",
+  "type": "T-05",
+  "given": "소비와 투자",
+  "action": "밑줄 낱말 부적절",
+  "solution": "교육 투자 우선 → 경제 성장 「증진」 → reduced ⑤",
+  "trap": "② richer",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택18",
+  "score": 3.4,
+  "lines": [
+   214,
+   225
+  ],
+  "page": "p09.png",
+  "type": "T-07",
+  "given": "청년 이주의 영향",
+  "action": "순서 배열",
+  "solution": "B(가계 차원) → A(This means 부모 부양) → C(In addition 공동체 차원) → ②",
+  "trap": "(C) In addition 위치",
+  "answer": "②"
+ },
+ {
+  "id": "선택19",
+  "score": 3.1,
+  "lines": [
+   226,
+   230
+  ],
+  "page": "p09.png",
+  "type": "T-08",
+  "given": "플라톤의 사랑과 아름다움의 형상 + 삽입문(삼각형)",
+  "action": "문장 삽입",
+  "solution": "삼각형의 추상 관념 뒤 → ⑤",
+  "trap": "④ 숫자 5 예시 뒤",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택20",
+  "score": 3.3,
+  "lines": [
+   231,
+   236
+  ],
+  "page": "p10.png",
+  "type": "T-08",
+  "given": "알고리즘과 꿀벌 춤 + 삽입문 「Instead, they evaluate …」",
+  "action": "문장 삽입",
+  "solution": "just tell other bees가 아님(However) → Instead → ④",
+  "trap": "③ 위치",
+  "answer": "④"
+ },
+ {
+  "id": "선택21",
+  "score": 3.6,
+  "lines": [
+   237,
+   243
+  ],
+  "page": "p10.png",
+  "type": "T-08",
+  "given": "감정의 분자적 이해 + 삽입문 「But it does remind us …」",
+  "action": "문장 삽입",
+  "solution": "영향은 줄지 않음 → But 통제 능력 상기 → ③",
+  "trap": "② 위치",
+  "answer": "③"
+ },
+ {
+  "id": "선택22",
+  "score": 3.2,
+  "lines": [
+   244,
+   250
+  ],
+  "page": "p10.png",
+  "type": "T-03",
+  "given": "공감의 스포트라이트 — 밑줄 「empathy really is a spotlight」",
+  "action": "밑줄 함축",
+  "solution": "특정 사례에 집중 → 다수의 고통에 눈멂 ③",
+  "trap": "공정한 대우(①) 반대",
+  "answer": "③"
+ },
+ {
+  "id": "선택23",
+  "score": 3.1,
+  "lines": [
+   251,
+   252
+  ],
+  "page": "p10.png",
+  "type": "T-04",
+  "given": "자기 돌봄",
+  "action": "어법 오류",
+  "solution": "관계사 the one of whom can change → who ⑤",
+  "trap": "② make yourself helpful(목적격 보어 형용사)",
+  "answer": "⑤"
+ },
+ {
+  "id": "서답3",
+  "score": 10,
+  "lines": [
+   253,
+   262
+  ],
+  "page": "p11.png",
+  "type": "W-02",
+  "given": "<보기> 어휘 12개 + 5문장 빈칸",
+  "action": "어휘 선택 빈칸",
+  "solution": "speak up / divisive / stick to / consequence / anxious (공식 키)",
+  "trap": "형용사·명사 품사 혼동",
+  "answer": "speak up / divisive / stick to / consequence / anxious"
+ },
+ {
+  "id": "서답4",
+  "score": 5,
+  "lines": [
+   263,
+   271
+  ],
+  "page": "p11.png",
+  "type": "W-03",
+  "given": "밑줄 「A little black hole inside of me swallowed my voice」",
+  "action": "의미를 영어 완전한 문장으로",
+  "solution": "I could not speak up because I was afraid of being ridiculed or being wrong. (작성자 모범답)",
+  "trap": "비유를 그대로 옮김",
+  "answer": "I could not speak up because I was afraid of being ridiculed or being wrong."
+ },
+ {
+  "id": "서답5",
+  "score": 5,
+  "lines": [
+   272,
+   281
+  ],
+  "page": "p11.png",
+  "type": "W-03",
+  "given": "Hawaiian 피자 유래",
+  "action": "이유를 영어 완전한 문장으로",
+  "solution": "It is called \"the Hawaiian\" because that was what was written on the pineapple can. (작성자 모범답)",
+  "trap": "하와이 재료 때문이라고 오답",
+  "answer": "It is called \"the Hawaiian\" because that was what was written on the pineapple can."
+ }
+]

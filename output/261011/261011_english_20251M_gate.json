@@ -1,0 +1,24 @@
+{
+ "unit": "EX-english-20251M",
+ "N_meta": 28,
+ "M": 28,
+ "duplicates": [],
+ "score_total": "100.0",
+ "warnings": [],
+ "type_counts": {
+  "T-01": 3,
+  "T-02": 3,
+  "T-03": 4,
+  "T-04": 1,
+  "T-05": 3,
+  "T-06": 3,
+  "T-07": 1,
+  "T-08": 3,
+  "T-10": 1,
+  "T-12": 1,
+  "W-02": 1,
+  "W-03": 4
+ },
+ "independence": "author-selfcheck (Claude Opus 5.5)",
+ "pass": true
+}

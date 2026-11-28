@@ -1,0 +1,497 @@
+[
+ {
+  "id": "선택1",
+  "score": 2.1,
+  "lines": [
+   42,
+   47
+  ],
+  "page": "p02.png",
+  "type": "T-01",
+  "given": "대륙 이동설 제안·증거 3단락(1-2·서답1 공유)",
+  "action": "제목",
+  "solution": "제안(Wegener·Du Toit)+지지 증거 → ③",
+  "trap": "논쟁(②)·철학적 기원(④) 지엽",
+  "answer": "③"
+ },
+ {
+  "id": "선택2",
+  "score": 2.4,
+  "lines": [
+   48,
+   53
+  ],
+  "page": "p02.png",
+  "type": "T-02",
+  "given": "같은 지문, ⓐ 지시 선택지",
+  "action": "불일치",
+  "solution": "Ortelius가 3세기 전 먼저 알아챔 ↔ ④ \"the only one\" → ④",
+  "trap": "\"meteorologist\"를 geologist 아님으로 환언한 ①을 오류로 봄",
+  "answer": "④"
+ },
+ {
+  "id": "서답1",
+  "score": 7.0,
+  "lines": [
+   54,
+   71
+  ],
+  "page": "p02.png",
+  "type": "W-01",
+  "given": "ⓑ(Glossopteris 화석) 설명 빈칸 (가)(나)",
+  "action": "(가) 마지막 문단 연속 4단어 (나) 조동사 must 포함 영작",
+  "solution": "(가) were once joined together (나) must have been located closer — 작성자 풀이(공식 키 미공개)",
+  "trap": "(나) must+have p.p. 과거 추측 대신 must be, (가) 단어 수",
+  "answer": null
+ },
+ {
+  "id": "선택3",
+  "score": 2.4,
+  "lines": [
+   72,
+   77
+  ],
+  "page": "p03.png",
+  "type": "T-02",
+  "given": "[A] 판구조론이 대륙 이동설을 지원",
+  "action": "[A] 불일치",
+  "solution": "plate tectonics \"came to the aid of\" ↔ ④ opposing → ④",
+  "trap": "ⓐ 관용구 took things too far 환언(①)",
+  "answer": "④"
+ },
+ {
+  "id": "선택4",
+  "score": 2.8,
+  "lines": [
+   78,
+   83
+  ],
+  "page": "p03.png",
+  "type": "T-12",
+  "given": "[A] Wegener / [B] Chladni·Biot 운석",
+  "action": "[A]를 바탕으로 [B] 이해 불일치",
+  "solution": "Biot 보고는 Chladni를 지지 ↔ ④ disproving → ④",
+  "trap": "두 지문 대응(새 증거=Biot)은 맞고 결과만 역전",
+  "answer": "④"
+ },
+ {
+  "id": "선택5",
+  "score": 2.3,
+  "lines": [
+   84,
+   92
+  ],
+  "page": "p04.png",
+  "type": "T-02",
+  "given": "영어사 OE·ME·ModE",
+  "action": "불일치",
+  "solution": "beef 등은 프랑스어 = 먹는 쪽(정복자), 돌보는 쪽은 영어 화자 ↔ ③ → ③",
+  "trap": "\"French for the table, English for the stable\" 역할 귀속",
+  "answer": "③"
+ },
+ {
+  "id": "선택6",
+  "score": 2.6,
+  "lines": [
+   93,
+   112
+  ],
+  "page": "p04.png",
+  "type": "T-12",
+  "given": "[A] 규범/기술 문법 정의 + [B] 언어학자 발화(삽화)",
+  "action": "[A]로 [B]의 빈칸 (가)(나) 추론",
+  "solution": "실제 사용 기술 → (가) imposing rules (나) descriptive → ①",
+  "trap": "(가)에 describing patterns(②) — rather than 대조 놓침",
+  "answer": "①"
+ },
+ {
+  "id": "선택7",
+  "score": 2.2,
+  "lines": [
+   113,
+   118
+  ],
+  "page": "p05.png",
+  "type": "T-01",
+  "given": "SE·변이·사전 등재·문법 변화(7-8 공유)",
+  "action": "제목",
+  "solution": "지역·시대에 따른 변이 → ②",
+  "trap": "규범주의 성과(④) 역방향",
+  "answer": "②"
+ },
+ {
+  "id": "선택8",
+  "score": 2.4,
+  "lines": [
+   119,
+   125
+  ],
+  "page": "p05.png",
+  "type": "T-03",
+  "given": "밑줄 「변하지 않는 언어는 쓰이지 않는 언어뿐」",
+  "action": "밑줄 명제의 사례로 가장 거리가 먼 것",
+  "solution": "변화=살아 있음 → ③ 고대 그리스어가 변하지 않으면서 활발히 쓰인다(명제 반례, 사실도 아님) → ③",
+  "trap": "모든 선택지가 언어 변화 소재 — 명제와의 방향(지지/반례)을 따짐",
+  "answer": "③"
+ },
+ {
+  "id": "선택9",
+  "score": 2.5,
+  "lines": [
+   126,
+   143
+  ],
+  "page": "p06.png",
+  "type": "T-02",
+  "given": "영어 killer 논쟁·라틴어 분화·양층언어",
+  "action": "불일치",
+  "solution": "표준 문어=구심력, 구어 변종=원심력 역할 역전 → ⑤",
+  "trap": "centrifugal/centripetal 용어 교차",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택10",
+  "score": 2.2,
+  "lines": [
+   144,
+   146
+  ],
+  "page": "p06.png",
+  "type": "T-07",
+  "given": "언어 소멸·탄생 (A)~(D)",
+  "action": "(A) 다음 순서",
+  "solution": "(A) 활동가 해법 → (D) First…원인 → (C) And while…수치 의심 → (B) 탄생 과소평가·르네상스 → ⑤",
+  "trap": "(B) \"those changes\" 지시 대상",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택11",
+  "score": 2.4,
+  "lines": [
+   147,
+   148
+  ],
+  "page": "p06.png",
+  "type": "T-05",
+  "given": "같은 지문 (a)~(e)",
+  "action": "어휘 부적절",
+  "solution": "죽음이 탄생 대비 과대평가 → (b) underestimated → overestimated → ②",
+  "trap": "(B)가 순서상 마지막이라 맥락을 늦게 잡음",
+  "answer": "②"
+ },
+ {
+  "id": "선택12",
+  "score": 2.5,
+  "lines": [
+   149,
+   161
+  ],
+  "page": "p07.png",
+  "type": "T-10",
+  "given": "웨일스어 등 소생 노력 평가",
+  "action": "요약 (A)(B)",
+  "solution": "실망스러워 보임 + 진화로서의 변형 → fruitless·adaptation → ①",
+  "trap": "(B) diversity(⑤)와 (A) 반대",
+  "answer": "①"
+ },
+ {
+  "id": "선택13",
+  "score": 2.3,
+  "lines": [
+   162,
+   168
+  ],
+  "page": "p07.png",
+  "type": "T-01",
+  "given": "격변설→동일과정설",
+  "action": "제목",
+  "solution": "설명 방식의 전환 → ②",
+  "trap": "방향 역전 ④(점진→급변)",
+  "answer": "②"
+ },
+ {
+  "id": "선택14",
+  "score": 2.5,
+  "lines": [
+   169,
+   170
+  ],
+  "page": "p07.png",
+  "type": "T-09",
+  "given": "이주=문제라는 통념 반박",
+  "action": "무관 문장",
+  "solution": "이주의 긍정 효과 흐름 속 ⑤ 선택성이 사회 문제 원인 → ⑤",
+  "trap": "④ 선택성 사실 진술은 흐름 내",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택15",
+  "score": 2.8,
+  "lines": [
+   171,
+   178
+  ],
+  "page": "p08.png",
+  "type": "T-06",
+  "given": "유가 하락의 이익",
+  "action": "빈칸(Conversely 대조 진술)",
+  "solution": "공급 축소에 따른 유가 상승은 경제에 적신호 → ③",
+  "trap": "②는 원인·결과 순서 역전(총공급 수축이 유가 상승을 낳는다)",
+  "answer": "③"
+ },
+ {
+  "id": "선택16",
+  "score": 2.8,
+  "lines": [
+   179,
+   185
+  ],
+  "page": "p08.png",
+  "type": "T-06",
+  "given": "Johnson·Newport 이민 연령 연구",
+  "action": "빈칸",
+  "solution": "도착 연령이 빠를수록 문법 정확 → ②",
+  "trap": "노출 기간(③) — 기간은 동일 통제",
+  "answer": "②"
+ },
+ {
+  "id": "선택17",
+  "score": 2.5,
+  "lines": [
+   186,
+   192
+  ],
+  "page": "p09.png",
+  "type": "T-06",
+  "given": "보너스 도장 카드 실험",
+  "action": "빈칸",
+  "solution": "목표에 더 가깝다고 믿음 → ①",
+  "trap": "실제 동일 조건(⑤)을 답으로",
+  "answer": "①"
+ },
+ {
+  "id": "선택18",
+  "score": 2.5,
+  "lines": [
+   193,
+   200
+  ],
+  "page": "p09.png",
+  "type": "T-06",
+  "given": "종이의 주름·강성",
+  "action": "빈칸",
+  "solution": "주름 유지 + 단단함 조합 → ③",
+  "trap": "찢어짐 취약성(①)은 일부 속성",
+  "answer": "③"
+ },
+ {
+  "id": "선택19",
+  "score": 2.3,
+  "lines": [
+   201,
+   207
+  ],
+  "page": "p09.png",
+  "type": "T-02",
+  "given": "설탕 산업 자금 연구",
+  "action": "불일치",
+  "solution": "연구가 설탕에서 관심을 돌림 ↔ ② focusing on sugar → ②",
+  "trap": "\"leading the nation away from\" 부정 방향",
+  "answer": "②"
+ },
+ {
+  "id": "선택20",
+  "score": 2.7,
+  "lines": [
+   208,
+   209
+  ],
+  "page": "p10.png",
+  "type": "T-05",
+  "given": "정신건강 낙인",
+  "action": "어휘 부적절",
+  "solution": "낙인 해체 = 부정적 태도 제거 → ③ preserving → ③",
+  "trap": "해체(deconstruct)의 방향",
+  "answer": "③"
+ },
+ {
+  "id": "선택21",
+  "score": 2.3,
+  "lines": [
+   210,
+   212
+  ],
+  "page": "p10.png",
+  "type": "T-05",
+  "given": "역량 접근법과 동물",
+  "action": "어휘 부적절",
+  "solution": "인간 형태가 기준이 아님 → ② matters → doesn't matter → ②",
+  "trap": "앞 \"does not rank animals by similarity\"와의 일관성",
+  "answer": "②"
+ },
+ {
+  "id": "선택22",
+  "score": 2.5,
+  "lines": [
+   213,
+   215
+  ],
+  "page": "p10.png",
+  "type": "T-04",
+  "given": "물리 상수의 정밀성",
+  "action": "어법 오류",
+  "solution": "means 뒤 명사절 접속사 that → ① what 오류 → ①",
+  "trap": "② 전치사+관계대명사, ③ 가정법 과거완료",
+  "answer": "①"
+ },
+ {
+  "id": "선택23",
+  "score": 2.6,
+  "lines": [
+   216,
+   222
+  ],
+  "page": "p10.png",
+  "type": "T-03",
+  "given": "금본위 화폐",
+  "action": "밑줄 this purpose 지시 의미",
+  "solution": "정부의 통화 팽창 제한 → ⑤",
+  "trap": "② 금 가치 이전 — 본문이 오해라고 한 해석",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택24",
+  "score": 2.6,
+  "lines": [
+   223,
+   229
+  ],
+  "page": "p11.png",
+  "type": "T-03",
+  "given": "전통 식단과 영양 실험",
+  "action": "밑줄 함축",
+  "solution": "모르는 게 많으니 전통 음식 우선 → ③",
+  "trap": "채식(①)·균형(④) 일반론",
+  "answer": "③"
+ },
+ {
+  "id": "선택25",
+  "score": 2.7,
+  "lines": [
+   230,
+   237
+  ],
+  "page": "p11.png",
+  "type": "T-03",
+  "given": "고통의 사적 성격과 정치",
+  "action": "밑줄(인용) 함축",
+  "solution": "자기 고통은 확실, 타인의 고통은 의심 → ④",
+  "trap": "공감 본능(②) 반대 방향",
+  "answer": "④"
+ },
+ {
+  "id": "선택26",
+  "score": 2.7,
+  "lines": [
+   238,
+   252
+  ],
+  "page": "p12.png",
+  "type": "T-10",
+  "given": "HR/LR 쥐 도파민 수용체",
+  "action": "요약 (A)(B)",
+  "solution": "수용체 부족 → 중독 후 상승 → insufficient·elevated → ①",
+  "trap": "reduced·diminished(③) — (B) 방향 역전",
+  "answer": "①"
+ },
+ {
+  "id": "선택27",
+  "score": 2.7,
+  "lines": [
+   253,
+   261
+  ],
+  "page": "p12.png",
+  "type": "T-07",
+  "given": "자기 복잡성",
+  "action": "순서",
+  "solution": "Some(복잡) → (C) Others(덜 복잡)+부정 사건 → (A) 낮을 때 → (B) In contrast 높을 때 → ④",
+  "trap": "(B) In contrast의 대조 대상",
+  "answer": "④"
+ },
+ {
+  "id": "선택28",
+  "score": 2.7,
+  "lines": [
+   262,
+   267
+  ],
+  "page": "p12.png",
+  "type": "T-08",
+  "given": "문자와 사제 권력",
+  "action": "문장 삽입",
+  "solution": "these leaders = 사제들(④ 뒤 문장) → 그다음 ⑤ → ⑤",
+  "trap": "④ 자리(사제 언급 전)에 넣으면 these leaders 지시 불가",
+  "answer": "⑤"
+ },
+ {
+  "id": "서답2",
+  "score": 7.0,
+  "lines": [
+   268,
+   285
+  ],
+  "page": "p13.png",
+  "type": "W-03",
+  "given": "[A] 자유주의/유교 가족관 + [B] 한국 돌봄",
+  "action": "[A]에서 (가) 한 단어 (나) to 포함 구 찾아 쓰기",
+  "solution": "(가) Confucian (나) (primarily) assign welfare responsibilities to the family — 작성자 풀이",
+  "trap": "(나) 범위(구 시작·끝), to 조건을 문법 지시로 오인",
+  "answer": null
+ },
+ {
+  "id": "서답3",
+  "score": 10.0,
+  "lines": [
+   286,
+   303
+  ],
+  "page": "p14.png",
+  "type": "W-02",
+  "given": "words 10개 중 선택·어형 변화",
+  "action": "문장 빈칸 5개",
+  "solution": "(1) surroundings (2) exploration (3) on my own (4) brought up (5) entrepreneur — 공식 키",
+  "trap": "on one's own의 소유격 변환(my), bring up 시제",
+  "answer": null
+ },
+ {
+  "id": "서답4",
+  "score": 3.0,
+  "lines": [
+   304,
+   313
+  ],
+  "page": "p14.png",
+  "type": "W-01",
+  "given": "Van Gogh 노란색 글 [A] + 제시어",
+  "action": "to부정사(동사+목적어+to부정사) 구조로 문장 산출",
+  "solution": "Van Gogh's medical condition forced him to see mainly yellow. — 작성자 풀이",
+  "trap": "force의 과거형·목적격 him 누락",
+  "answer": null
+ },
+ {
+  "id": "서답5",
+  "score": 3.0,
+  "lines": [
+   314,
+   324
+  ],
+  "page": "p14.png",
+  "type": "W-01",
+  "given": "우주 제조 글 밑줄 문장",
+  "action": "if 가정법 과거로 밑줄 문장 전체 재작성",
+  "solution": "If there were no effects of gravity, products that require a uniform quality would be easier to mix. — 작성자 풀이(If it were not for … 허용 가능성)",
+  "trap": "시제 일치(과거형) 위반, 문장 일부만 작성",
+  "answer": null
+ }
+]

@@ -1,0 +1,14 @@
+id: EX-science-20241M
+title: "2024_1학기_중간_1학년_통합과학_고사원안.hwp"
+grade: 1
+exam_code: "2024-1M"
+variant: master
+pages: 8 # 물리면: 표지1+인쇄 본문7; 261008 HWP PageCount 실측
+items: 28
+render_dpi: 160
+render_tool: "HWP COM CreatePageImage + Pillow lossless PNG"
+transcribed_at: 2026-10-08
+method: "기존 hwp5html 전사 보존; 사용자 직접 수행 예외 승인(261008)에 따라 Codex/OMX gpt-6-astra가 HWP EqEdit85개 원문 보완 및 8페이지 시각 대조"
+confidence: high
+answer_key: null
+catalog_ref: null

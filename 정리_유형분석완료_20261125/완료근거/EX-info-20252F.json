@@ -1,0 +1,17 @@
+[
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 152,
+    "text": "- EX-info-20252F 25/25문항: Astra 분석(261008_13) 수용(D1), Opus 재정리 output/261011/261011_03 → 사용자 승인(E-IN1·E-IN2) → info.md append. 기존 7유형 13문항 보강, IN-19~21 상태 검증(부교재)→검증, 신규 후보 NEW-IN-a~e, 관측 목록 1(선택 7)."
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 54,
+    "text": "260902\tEX-info-20252F\tPROVISIONAL\t—\t—\t0\t[PROVISIONAL] 1차 분류: 25문항 provenance-first, output/260902/EX-info-20252F_classification.md (57238B7) — 회람 대기"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 103,
+    "text": "261011\tEX-info-20252F\tNEW-IN-a,b,c,d,e\tinfo:IN-19(2),IN-20(3),IN-21(4),IN-12,IN-08,IN-06,IN-07 각1;IN-19~21 검증(부교재)→검증(E-IN1);관측 선택7\t-\tpending_ID_curriculum_Tier\tcatalog_apply:261011_03;accepted_astra_analysis(D1 261011);opus_reconsolidated;not_independent_audit;ID_unissued"
+  }
+]

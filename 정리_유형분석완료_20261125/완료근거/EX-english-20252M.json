@@ -1,0 +1,22 @@
+[
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 64,
+    "text": "| 54 | 2025_2학기_1학년_중간/2025_2학기_중간_1학년_공통영어2_고사원안.hwp | 2025-2중간-영어 | HWP | 분석완료 | 261007 | Cycle-0 S1 Codex/OMX(260827): EX-english-20252M 전사·meta·verify_log 완료; 유형 분석·카탈로그 반영은 Opus 제안/판정 전 미실행; 261007 EX-english-20252M: 전수 분석 후 기존형 27문항 정본 빈도 부분 반영, 확장/후보 5문항 미반영. 전수 분석완료 상태로 승격하지 않음; 같은 날 후속 관측형 반영으로 누적 32문항 정본 기록. 전수 유형 기록 완료(난도·재사용축 인증과 별개) |"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 49,
+    "text": "260902\tEX-english-20252M\tPROVISIONAL\t—\t—\t0\t[PROVISIONAL] 1차 분류: 32문항 provenance-first, output/260902/EX-english-20252M_classification.md (09DCEAD) — 회람 대기"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 72,
+    "text": "261007\tEX-english-20252M\t0\t기존형27문항 빈도 부분 반영\t-\t선택형 1, 선택형 10, 서답형 2, 서답형 4, 서답형 5\tCodex/OMX gpt-6-astra main-loop; 120문항 중 부분 반영; 독립감사 아님; analysis/catalog/english.md 261007 표"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 76,
+    "text": "261007\tEX-english-20252M\t0\t관측 하위형 5문항 추가; 누적 32문항\t-\t확정 Tier 및 하위형 재사용축 미결\t원문 조건 대조 후 메인 루프 후속 반영; 앞선 부분 행을 누적 갱신; 독립 판정 아님"
+  }
+]

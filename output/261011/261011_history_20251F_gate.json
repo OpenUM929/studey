@@ -1,0 +1,24 @@
+{
+  "unit": "EX-history-20251F",
+  "expected_n": 30,
+  "observed_m": 30,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "order_equal": true,
+  "score_total": "100.0",
+  "warnings": [],
+  "type_counts": {
+    "한국사:F-01": 10,
+    "NEW-HI-3": 3,
+    "NEW-HI-2": 1,
+    "한국사:F-07": 3,
+    "한국사:F-02": 4,
+    "한국사:F-03": 1,
+    "한국사:F-04": 1,
+    "NEW-HI-1": 1,
+    "한국사:F-08": 6
+  },
+  "independence": "author-selfcheck (Claude Opus 5.5, 261011)",
+  "pass": true
+}

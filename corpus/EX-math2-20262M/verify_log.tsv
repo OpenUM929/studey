@@ -1,0 +1,58 @@
+date	step	target	decision	evidence	reason	confidence	actor
+2026-10-14	transcribe	p01(표지)	transcribed	p01	인쇄 선언(총 6쪽·단답형19·서술형4)·비율 30/30/40·단답형 총 60점·필기구 구분 전부 확인	high	refiner-ai
+2026-10-14	transcribe	p02(백면)	transcribed	p02	OCR 0행, 백면 확인	high	refiner-ai
+2026-10-14	transcribe	1번	transcribed	p03	줄기·[2.8점] 확인. 내분비 OCR 소실이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	1번 내분비	unreadable	p03	"선분 AB를 …으로 내분" 비율 부분 OCR 소실	high	refiner-ai
+2026-10-14	transcribe	2번	transcribed	p03	줄기·[2.8점] 확인. 좌표 기호 일부 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	3번	transcribed	p03	줄기·[2.9점] 확인. 직선식·방정식 기호 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	4번	transcribed	p03	줄기·1:2 내분·수직 조건·[2.9점]·단답형 안내 확인. A점 좌표·직선식 소실이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	4번 좌표·직선식	unreadable	p03	"A(6, …)" 좌표 뒷부분·"y=-3…." 직선식 OCR 파편으로 복원 불가	high	refiner-ai
+2026-10-14	transcribe	5번	transcribed	p03	줄기·[3.0점] 확인. 직선식 기호 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	6번	transcribed	p03	줄기·[3.0점] 확인. 원 방정식 기호 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	p04(2면)	unreadable	p04	OCR 40행 전부 수식 파편으로 손상. 문항 경계·문면 복원 불가 — 단답형 7~11번 추정 전체 BLOCKED	high	refiner-ai
+2026-10-14	transcribe	12번	transcribed	p05	줄기·[3.2점] 확인. 직선식 기호 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	13번	transcribed	p05	줄기·[3.2점] 확인. 직선식 기호 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	14번	transcribed	p05	줄기·단서(a>4)·[3.2점] 확인. 기호 일부 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	15번	transcribed	p05	발문·[3.3점]·A(4,3)/B(2,-4) 확인. 그림 전체 소실이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	15번 그림	unreadable	p05	그림 영역 라벨 2개 외 도형 전체 소실	high	refiner-ai
+2026-10-14	transcribe	p06(4면)	unreadable	p06	OCR 31행 전부 수식 파편으로 손상. 문항 경계·문면 복원 불가 — 단답형 16·17번 추정 전체 BLOCKED	high	refiner-ai
+2026-10-14	transcribe	18번	transcribed	p07	줄기 확인. B점 좌표 소실·배점 귀속 미확정이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	18번 좌표·배점	unreadable	p07	"B(7, …)" 좌표 소실, [3.6점]의 18번 귀속 미확정(19번 자료와 뒤섞임)	high	refiner-ai
+2026-10-14	transcribe	19번	transcribed	p07	발문·정삼각형+외접원 자료·G 정의·m+n=8·[3.7점] 확인. 식 기호 추정 표기, 그림 소실이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	19번 그림·식 기호	unreadable	p07	그림 전체 소실, f(x,y) 식 기호 OCR 파편	high	refiner-ai
+2026-10-14	transcribe	p08(6면)	unreadable	p08	OCR 23행 전부 수식 파편으로 손상. 문항 경계·번호·문면 복원 불가 — 서술형 4문항 추정 전체 BLOCKED	high	refiner-ai
+2026-10-14	transcribe	전사 방식	corrected	p01~p08	로컬 OCR(Windows OCR ko, upright 240dpi) + 현 세션 모델 조립, vision 미검증. 사용자 명시 지시(261014) MODEL_MODE_POLICY §2(c) 예외. 수식 기호(x·y·2·−) OCR 오인 다발로 수식부 전체 미확정 취급	medium	refiner-ai
+2026-10-14	reorient	p02/p04/p06/p08	corrected	p02/p04/p06/p08	짝수면(양면 스캔 뒷면) 180도 뒤집힘 확인: vision 실물 판독 + OCR 한글량 대조. PIL 180도 회전 저장. 구 기록 90도 회전 보정은 오판이므로 정정	high	refiner-ai
+2026-10-14	transcribe	p03(1면/단답형1-6)	transcribed	p03	vision 직접 판독. 내분/무게중심/평행이동/수직선/거리/접선 6문항/배점 전수 확보. 4번 A점 좌표(6,2) 확정. 학생 필산 관찰, 문면과 분리 기록	high	refiner-ai
+2026-10-14	transcribe	p04(2면/단답형7-11)	transcribed	p04	vision 직접 판독. 원/평행이동/대칭접/정삼각형Mm/내분범위 5문항/배점 전수 확보. 10번 그림은 이미지 링크. 학생 필산 관찰	high	refiner-ai
+2026-10-14	transcribe	p05(3면/단답형12-15)	transcribed	p05	vision 직접 판독. 수선/접원/대칭넓이/최단경로 4문항/배점 전수 확보. 14/15번 그림은 이미지 링크. 학생 덧그림/필산 관찰	high	refiner-ai
+2026-10-14	transcribe	p06(4면/단답형16-17)	transcribed	p06	vision 직접 판독. 반사경로/넓이이등분(가나다라) 2문항/배점 전수 확보. 그림 2건 이미지 링크. 학생 덧그림/필산 관찰	high	refiner-ai
+2026-10-14	transcribe	p07(5면/단답형18-19)	transcribed	p07	vision 직접 판독. 18번 B점 좌표(7,7)/N(r)/ab 구조 확정, 19번 f변환/m+n=8 구조 확정. 그림 2건 이미지 링크. 학생 필산 관찰	high	refiner-ai
+2026-10-14	transcribe	p08(6면/서술형4)	transcribed	p08	vision 직접 판독. 안내 박스(뒷면/문항당 10점) + 서술형1-4 발문 전수 확보. 학생 필산 관찰	high	refiner-ai
+2026-10-14	transcribe	variant 판정	corrected	p03-p08	전면 필기구 풀이 흔적 확인. 구 학생 필기 미검출 오판 정정. variant master에서 student로. ID는 유지(문면 동일)	high	refiner-ai
+2026-10-14	transcribe	scope	corrected	p01-p08	전수 확보(단답형19+서술형4). scope partial에서 full로, BLOCKED 10에서 0으로. 도형 7건은 이미지 링크로 대체. S3 분모=23	high	refiner-ai
+2026-10-14	adjudicate	사용자 판정 종결	closed	전수	미확정 0건 전수 판정·verbatim 적용, 잔류 0. 판정표 pending 0/83. confidence medium 유지 — 후속 독립검증(맹목풀이) 후 재평가.	medium	human(judge)+refiner-ai(recorder)
+2026-10-14	classify	단답1	assigned	transcript L36-37+p03	SM2-03 내분점 2:3	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답2	assigned	transcript L39-40+p03	SM2-06 무게중심 역이용	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답3	assigned	transcript L42-43+p03	SM2-08 평행직선	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답4	assigned	transcript L45-46+p03	SM2-08 내분점경유 수직선	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답5	assigned	transcript L48-49+p03	SM2-11 점-직선거리	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답6	assigned	transcript L51-52+p03	SM2-22 원밖접선 수직조건	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답7	assigned	transcript L62-63+p04	SM2-17 일반형 반지름조건	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답8	assigned	transcript L65-66+p04	SM2-28 원 평행이동	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답9	assigned	transcript L68-69+p04	SM2-30 y축대칭+접조건	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답10	assigned	transcript L71-73+p04	SM2-25 정삼각형넓이 최대최소	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답11	assigned	transcript L75-76+p04	SM2-03 내분점 범위(확장제안)	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답12	assigned	transcript L84-85+p05	SM2-08 수선의 발	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답13	assigned	transcript L87-88+p05	SM2-11 평행선접원	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답14	assigned	transcript L90-91+p05	SM2-30 y=x대칭+넓이비	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답15	assigned	transcript L93-95+p05	SM2-33 이중대칭 최단거리	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답16	assigned	transcript L103-105+p06	SM2-33 반사전개도(확장제안)	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답17	assigned	transcript L107-119+p06	SM2-13 넓이이등분 단계형	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답18	assigned	transcript L127-129+p07	SM2-18 N(r)교점개수(확장제안)	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답19	assigned	transcript L131-137+p07	SM2-31 방정식변환 역추적	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	서술1	assigned	transcript L152-153+p08	SM2-28 원 평행이동+과정	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	서술2	assigned	transcript L155-156+p08	SM2-16 양축접원+과정	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	서술3	assigned	transcript L158-159+p08	SM2-09 수직이등분선+거리	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	서술4	assigned	transcript L161-162+p08	SM2-03 내분점+평행	high	type-proposer(astra-only,main-loop)
+2026-10-15	tier	전단위 Tier two-key 1차키	arbiter-conditional-pass	rev-arbiter(astra-only clean context): 단답16 T4→T3·역사선택22 T3→T2 정정, 나머지 유지. 사용자 키 대기. 증거 output/261015/tier_proposal_261015.md.	medium	type-proposer(astra-only,main-loop)

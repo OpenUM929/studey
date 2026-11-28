@@ -1,0 +1,72 @@
+{
+ "source": "C:\\dev\\study\\origin_data\\2024_2학기_1학년_기말\\2024_2학기_기말_1학년_통합사회_고사원안.hwp",
+ "page_count": 8,
+ "dpi": 160,
+ "tool": "HWP CreatePageImage + Pillow PNG",
+ "pages": [
+  {
+   "path": "C:/dev/study/corpus/_images/EX-social-20242F/p01.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "6d7bacccec7a32dd6d8d8078daf3d038cf1e0d64df0a5e7a48e940395dc3b13e"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-social-20242F/p02.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "cdecf9c96f8f9bc31beb6c946cf17986a82cd4904b2056e77d0f4a116359ffa5"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-social-20242F/p03.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "8996e9429c7babdf6c1684e10139e0c006d921dca034c6c8245646a7b491c5ea"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-social-20242F/p04.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "12e4d24d95eafda51265c27b4a0737587499b05099969d913ed5f08403b358af"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-social-20242F/p05.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "acf40b5838d337125ab22c02a0db99f5ba2dfb809ae1e924e2f6f1c2afaeff5f"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-social-20242F/p06.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "f6cc5923c0ab78bc2d7113767005a6f1dc044d75c8aa194f071333135a1bd0a7"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-social-20242F/p07.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "ac2759e467136c44028f1feb76a02946ca160923f43926580ceadd0ce1e054ff"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-social-20242F/p08.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "6a6be1eee0f73e200427f3968d70fdaa535f451e906b91c9c0caebf5ec83facb"
+  }
+ ]
+}

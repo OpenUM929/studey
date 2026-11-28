@@ -1,0 +1,437 @@
+[
+ {
+  "id": "선택1",
+  "score": 2.5,
+  "lines": [
+   42,
+   48
+  ],
+  "page": "p02.png",
+  "type": "T-01",
+  "given": "대체 에너지 장점과 한계",
+  "action": "제목",
+  "solution": "장점 나열 → The other side(한계) → 양면 ③",
+  "trap": "무한 잠재력(①) 한쪽만",
+  "answer": "③"
+ },
+ {
+  "id": "선택2",
+  "score": 3.1,
+  "lines": [
+   49,
+   58
+  ],
+  "page": "p02.png",
+  "type": "T-02",
+  "given": "자원 절약·재사용·재활용 3단락",
+  "action": "불일치(긴 환언 선지)",
+  "solution": "재활용 위험을 이해하면 필요성 분명 → 「분해를 거부해야」 ⑤",
+  "trap": "재사용 단점 환언(③) 의심",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택3",
+  "score": 3.1,
+  "lines": [
+   59,
+   66
+  ],
+  "page": "p03.png",
+  "type": "T-02",
+  "given": "케냐 가뭄 대책 도입·실태",
+  "action": "대답할 수 없는 질문",
+  "solution": "가뭄 시 가장 중요한 대응은 이 지문(다음 지문)에 없음 → ①",
+  "trap": "정책 층위(②)·결과(③) 대응",
+  "answer": "①"
+ },
+ {
+  "id": "선택4",
+  "score": 3.1,
+  "lines": [
+   67,
+   75
+  ],
+  "page": "p03.png",
+  "type": "T-02",
+  "given": "건축의 기능과 미",
+  "action": "불일치",
+  "solution": "구겐하임은 비실용적이라는 불만 → 기능을 칭찬한다는 ③ 거짓",
+  "trap": "판스워스 비판 세부(④) 참 판단",
+  "answer": "③"
+ },
+ {
+  "id": "선택5",
+  "score": 3.5,
+  "lines": [
+   76,
+   85
+  ],
+  "page": "p04.png",
+  "type": "T-11",
+  "given": "[5, 서1] 케냐 단기·장기 전략 + 시간×비용 사분면 그래프 [A]~[E]",
+  "action": "그래프 위치와 본문 수치 대조 불일치",
+  "solution": "우물(D) $500,000은 담수화(C) 7~10백만보다 훨씬 싸다 → 「C보다 비싸다」 ④",
+  "trap": "그래프 축(장·단기, 고·저가) 읽기",
+  "answer": "④"
+ },
+ {
+  "id": "서답1",
+  "score": 8,
+  "lines": [
+   86,
+   90
+  ],
+  "page": "p04.png",
+  "type": "W-03",
+  "given": "같은 지문",
+  "action": "단기·장기 전략이 필요한 이유를 본문에서 찾아 우리말로",
+  "solution": "(1) 가뭄 예보 시 사상자 최소화 (2) 반복되는 가뭄 관리 (작성자 모범답)",
+  "trap": "전략 내용(물 재활용·우물)을 이유로 씀",
+  "answer": "(1) 가뭄이 예보될 때 사상자를 최소화하기 위해 (2) 반복되는 가뭄을 관리하기 위해"
+ },
+ {
+  "id": "선택6",
+  "score": 2.9,
+  "lines": [
+   91,
+   97
+  ],
+  "page": "p05.png",
+  "type": "T-03",
+  "given": "항공 관제 사이버 공격 — 밑줄 「plane hijackers of the future may not even be on board」",
+  "action": "밑줄 함축",
+  "solution": "원격으로 조작 가능 → 탑승 불필요 ③",
+  "trap": "피해자 범위(④)로 확장",
+  "answer": "③"
+ },
+ {
+  "id": "선택7",
+  "score": 3.1,
+  "lines": [
+   98,
+   100
+  ],
+  "page": "p05.png",
+  "type": "T-04",
+  "given": "[7-8] 농경과 출산 간격",
+  "action": "어법 오류",
+  "solution": "대동사 her counterpart were → did ④",
+  "trap": "③ 도치 never did they have",
+  "answer": "④"
+ },
+ {
+  "id": "선택8",
+  "score": 2.6,
+  "lines": [
+   101,
+   104
+  ],
+  "page": "p05.png",
+  "type": "T-04",
+  "given": "[7-8] 유럽 초기 민주주의와 약한 통치자",
+  "action": "어법 오류",
+  "solution": "it took … time do so → to do so ④",
+  "trap": "② what 명사절, ③ how little",
+  "answer": "④"
+ },
+ {
+  "id": "선택9",
+  "score": 2.9,
+  "lines": [
+   105,
+   107
+  ],
+  "page": "p06.png",
+  "type": "T-05",
+  "given": "[9-11] 단일 경작 농지와 잡초",
+  "action": "밑줄 낱말 부적절",
+  "solution": "영양·물이 풍부 → 원치 않는 생물을 「장려」 → discouraged ④",
+  "trap": "① optimal 반전 의심",
+  "answer": "④"
+ },
+ {
+  "id": "선택10",
+  "score": 2.6,
+  "lines": [
+   108,
+   109
+  ],
+  "page": "p06.png",
+  "type": "T-05",
+  "given": "[9-11] 돌봄 로봇의 기만",
+  "action": "밑줄 낱말 부적절",
+  "solution": "로봇을 확실히 가짜로 만들면 불쾌한 골짜기를 「피함」 → promotes ④",
+  "trap": "③ distinguished",
+  "answer": "④"
+ },
+ {
+  "id": "선택11",
+  "score": 2.6,
+  "lines": [
+   110,
+   111
+  ],
+  "page": "p06.png",
+  "type": "T-05",
+  "given": "[9-11] 수렵채집 생활",
+  "action": "밑줄 낱말 부적절",
+  "solution": "풍부한 식량·질병 적음 → 추천할 점이 「많았다」 → little ①",
+  "trap": "② few diseases 연결",
+  "answer": "①"
+ },
+ {
+  "id": "선택12",
+  "score": 2.5,
+  "lines": [
+   112,
+   114
+  ],
+  "page": "p06.png",
+  "type": "T-09",
+  "given": "디지털 정보와 장애인 접근성",
+  "action": "무관 문장",
+  "solution": "모든 사용자 요구를 반영하지 말아야 한다는 ④ 흐름 역행",
+  "trap": "③ while 양보절",
+  "answer": "④"
+ },
+ {
+  "id": "선택13",
+  "score": 2.6,
+  "lines": [
+   115,
+   119
+  ],
+  "page": "p07.png",
+  "type": "T-06",
+  "given": "[13-16] 유년기와 철새 이동",
+  "action": "빈칸(명사 한 단어)",
+  "solution": "긴 유년기 → 환경 변화 대응 → adaptability ②",
+  "trap": "tradition(④) 반대",
+  "answer": "②"
+ },
+ {
+  "id": "선택14",
+  "score": 2.8,
+  "lines": [
+   120,
+   127
+  ],
+  "page": "p07.png",
+  "type": "T-06",
+  "given": "[13-16] AI 시대 감성 지능",
+  "action": "빈칸(결론)",
+  "solution": "AI가 흉내 못 냄 → EI 직업은 대체에서 안전 ③",
+  "trap": "찾기 어렵다(①)",
+  "answer": "③"
+ },
+ {
+  "id": "선택15",
+  "score": 2.8,
+  "lines": [
+   128,
+   134
+  ],
+  "page": "p07.png",
+  "type": "T-06",
+  "given": "[13-16] 영국 회색·붉은 다람쥐",
+  "action": "빈칸(원인 서술)",
+  "solution": "덜 익은 도토리 소화·서식 다양 → 적응 우위 ①",
+  "trap": "인간 신뢰(②) 무관",
+  "answer": "①"
+ },
+ {
+  "id": "선택16",
+  "score": 2.7,
+  "lines": [
+   135,
+   142
+  ],
+  "page": "p07.png",
+  "type": "T-06",
+  "given": "[13-16] 인간 판단과 통계 모델",
+  "action": "빈칸(결론)",
+  "solution": "변화 탐지 → 결합 예측이 유익 ⑤",
+  "trap": "통계 우선(①) 반대",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택17",
+  "score": 2.5,
+  "lines": [
+   143,
+   148
+  ],
+  "page": "p08.png",
+  "type": "T-08",
+  "given": "카페인 분해 효소 + 삽입문 「Others, however, have a slower-acting version」",
+  "action": "문장 삽입",
+  "solution": "빠른 효소 사례 뒤 대조 → ②",
+  "trap": "③ 뒤 결과 문장 위치",
+  "answer": "②"
+ },
+ {
+  "id": "선택18",
+  "score": 3.4,
+  "lines": [
+   149,
+   156
+  ],
+  "page": "p08.png",
+  "type": "T-03",
+  "given": "Goldman 쇼핑카트 — 바람잡이로 사용 시범",
+  "action": "성공 요인(사회적 증거)이 없는 사례",
+  "solution": "타인 사용 시범 없음 = 다이슨 기술 강조 ⑤",
+  "trap": "스타벅스 이미지(③)도 사회적 장면임을 놓침",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택19",
+  "score": 3.5,
+  "lines": [
+   157,
+   167
+  ],
+  "page": "p09.png",
+  "type": "T-12",
+  "given": "[A] 집중이 뇌 구조를 바꿈 + [B] 런던 택시 기사 시험",
+  "action": "두 지문 일치",
+  "solution": "집중·연습으로 뇌 구조 변화 → 해마 확대 ⑤",
+  "trap": "오른손(②)·절반 이상 통과(③) 수치 왜곡",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택20",
+  "score": 2.5,
+  "lines": [
+   168,
+   177
+  ],
+  "page": "p09.png",
+  "type": "T-07",
+  "given": "저축과 의지 박약",
+  "action": "순서 배열",
+  "solution": "C(지연 보상 선호) → B(However 조기 사용) → A(의지 박약 사례) → ⑤",
+  "trap": "(A) Such cases 지시",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택21",
+  "score": 3.2,
+  "lines": [
+   178,
+   190
+  ],
+  "page": "p10.png",
+  "type": "T-10",
+  "given": "이집트 미술의 기념비성",
+  "action": "요약 (A)(B)",
+  "solution": "internal / immense → ①",
+  "trap": "external/massive(②) 반전",
+  "answer": "①"
+ },
+ {
+  "id": "선택22",
+  "score": 3.3,
+  "lines": [
+   191,
+   204
+  ],
+  "page": "p10.png",
+  "type": "T-10",
+  "given": "디지털 전환의 환경 비용",
+  "action": "요약 (A)(B)",
+  "solution": "hazardous / neglected → ②",
+  "trap": "risky/envisioned(④)",
+  "answer": "②"
+ },
+ {
+  "id": "선택23",
+  "score": 2.7,
+  "lines": [
+   205,
+   210
+  ],
+  "page": "p11.png",
+  "type": "T-08",
+  "given": "정보 정리 + 삽입문 「But saving every scrap …」",
+  "action": "문장 삽입",
+  "solution": "모두 간직하려 함(③ 뒤 Thus) 다음 But → ④",
+  "trap": "⑤ 뒤 결론 앞",
+  "answer": "④"
+ },
+ {
+  "id": "선택24",
+  "score": 3.5,
+  "lines": [
+   211,
+   221
+  ],
+  "page": "p11.png",
+  "type": "T-01",
+  "given": "GMO 규제 — 위험과 이익 비교",
+  "action": "주제",
+  "solution": "이익과 위험을 저울질 → ③",
+  "trap": "더 엄격한 규제(②) 반대",
+  "answer": "③"
+ },
+ {
+  "id": "서답2",
+  "score": 8,
+  "lines": [
+   222,
+   229
+  ],
+  "page": "p12.png",
+  "type": "W-02",
+  "given": "<phrases> 목록 + 4문장 빈칸",
+  "action": "어형 변화 빈칸",
+  "solution": "broke out / in person / souvenir / generation (공식 키)",
+  "trap": "시제(break → broke) 누락",
+  "answer": "broke out / in person / souvenir / generation"
+ },
+ {
+  "id": "서답3",
+  "score": 4,
+  "lines": [
+   230,
+   242
+  ],
+  "page": "p12.png",
+  "type": "W-04",
+  "given": "Chris·Grace 대화(이과수 폭포)",
+  "action": "대화 근거 질문에 조건(대문자·구두점·관사) 맞춘 완전한 문장",
+  "solution": "You can take a helicopter or a boat to look around the falls. (작성자 모범답)",
+  "trap": "관사 누락·문장 부호",
+  "answer": "You can take a helicopter or a boat to look around the falls."
+ },
+ {
+  "id": "서답4",
+  "score": 8,
+  "lines": [
+   243,
+   251
+  ],
+  "page": "p13.png",
+  "type": "W-01",
+  "given": "자원 관리 글 밑줄 + <답안> 빈칸",
+  "action": "「this」 지시 내용 + 가주어 it + crucial 활용 영작",
+  "solution": "it is crucial to reduce, reuse, and recycle … (작성자 모범답)",
+  "trap": "this를 alternative energy로 오인",
+  "answer": "it is crucial to reduce, reuse, and recycle the world's natural resources"
+ },
+ {
+  "id": "서답5",
+  "score": 2,
+  "lines": [
+   252,
+   261
+  ],
+  "page": "p13.png",
+  "type": "W-03",
+  "given": "기능주의 건축 비판 글 밑줄",
+  "action": "본문에서 한 단어 찾기(밑줄 문장 단어 제외)",
+  "solution": "form (공식 키)",
+  "trap": "beauty(밑줄 주변 단어) 기입",
+  "answer": "form"
+ }
+]

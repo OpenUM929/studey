@@ -1,0 +1,12 @@
+[
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 26,
+    "text": "260825\tEX-history-20251F\t-\t-\t-\t-\t〃"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 107,
+    "text": "261011\tEX-history-20251F\t-\thistory:F 번호 기재,E-6 근거목록 전건 배정,NEW-HI-1(18),NEW-HI-2(5),NEW-HI-3(4관측·12·13);7·11 주배정 F-07·F-02(E-HI3)\t-\tpending_ID_curriculum_Tier\tcatalog_apply:261011_04 §1·§2-a;classify 30행 261011 append;accepted_astra_analysis(D1 261011);opus_reconsolidated;not_independent_audit;ID_unissued"
+  }
+]

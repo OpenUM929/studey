@@ -1,0 +1,11 @@
+﻿group_id	member_item_ids	type_disposition	variation_axis_1	variation_axis_2	observed_trap	importance_source_axis	common_types_disposition	catalog_disposition	generator_id	row_kind
+GAP-IN-LOOPCTL	EX-info-20252F-Q02,EX-info-20252F-Q04,EX-info-20252F-Q09,EX-info-20252F-Q18,EX-info-20252F-S5	reusable	제어문 종류: break(Q02·Q04·S5) vs continue(Q09·Q18)	반복 구조: 리스트 for(Q02) · range for(Q04·Q18) · while(Q09) · 이중 for 안쪽 break(S5)	break 직전 원소·값을 답함(Q02 ④ · Q04 ④)	★(기출 1회차 5문항)	C-00 해당 없음	신규 제안 (IN-27 가안)	GAP-IN-LOOPCTL	reusable
+GAP-IN-DICT	EX-info-20252F-Q11,EX-info-20252F-Q15,EX-info-20252F-S1,EX-info-20252F-S3	reusable	조작: 조회(Q11) · 값 수정(S1) · values+sum(Q15) · update/pop 연쇄(S3)	키 자료형: 정수 키(Q11) · 문자열 키(Q15·S1) · 정수·문자열 혼합(S3)	키와 값 혼동(Q11 ① · Q15 ①)	★(기출 1회차 4문항)	C-00 해당 없음	신규 제안 (IN-28 가안)	GAP-IN-DICT	reusable
+GAP-IN-CONCEPT	EX-info-20252F-Q03,EX-info-20252F-Q07	reusable	대상 개념: 순차 탐색(Q03) · 치환형 암호(Q07)	오답 출처: 같은 단원 인접 개념(이진 탐색, Q03) · 다른 단원 개념(압축, Q07)	인접 개념의 특성을 오답에 섞음	★(기출 1회차 2문항)	C-00 해당 없음	신규 제안 (IN-29 가안)	GAP-IN-CONCEPT	reusable
+GAP-IN-SORTCODE	EX-info-20252F-Q16,EX-info-20252F-S7	reusable	정렬 종류: 버블(Q16) · 선택(S7)	카운터 조건: 교환할 때마다(Q16) · 위치가 바뀔 때만(`min_idx != i`, S7)	—	★(기출 1회차 2문항)	C-00 해당 없음	신규 제안 (IN-30 가안)	GAP-IN-SORTCODE	reusable
+GAP-IN-SEARCHCODE	EX-info-20252F-Q06	singleton	—	—	인덱스 vs 1부터 센 위치	★(기출 1회차 1문항)	C-00 해당 없음	신규 제안 (IN-31 가안)	GAP-IN-SEARCHCODE	singleton
+GAP-IN-CRYPTCODE	EX-info-20252F-Q12	singleton	—	—	—	★(기출 1회차 1문항)	C-00 해당 없음	신규 제안 (IN-32 가안)	GAP-IN-CRYPTCODE	singleton
+IN-19	EX-info-20252F-Q01,EX-info-20252F-S6	reusable	매개변수 수: 2개(Q01) · 1개(S6)	본문: 단일 return(Q01) · 반복 누적 후 return(S6)	인자 하나를 반환값으로 읽음(Q01)	★(기출 1회차 2문항)	—	유지 · 상태 승격 제안 검증(부교재)→검증	IN-19	reusable
+IN-20	EX-info-20252F-Q10,EX-info-20252F-Q14,EX-info-20252F-Q17	reusable	global 유무: 없음(Q10) · 있음(Q14·Q17)	출력 대상: 반환값(Q10) · 전역값+반환값(Q14) · 반환값+호출 뒤 전역값(Q17)	전역 갱신을 무시(Q14 ② · Q17 ③)	★(기출 1회차 3문항)	—	유지 · 상태 승격 제안 검증(부교재)→검증	IN-20	reusable
+IN-21	EX-info-20252F-Q08,EX-info-20252F-Q13,EX-info-20252F-S2,EX-info-20252F-S4	reusable	누적: 합(Q08·Q13) · 곱(S2) · 두 호출 합(S4)	재귀 구조: 단일 호출(Q13·S2) · 분기별 다른 호출(Q08) · 이중 호출(S4)	종료값 누락(Q13 ②)	★(기출 1회차 4문항)	—	유지 · 상태 승격 제안 + 축·금지 개정 결정요청	IN-21	reusable
+IN-12	EX-info-20252F-Q05	singleton	—	—	타 단원 함수 오답 배치	★(기출 1회차 1문항 — 2025-2M과 합쳐 2회차)	—	유지(근거 누적)	IN-12	singleton

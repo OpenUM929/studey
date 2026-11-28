@@ -1,0 +1,12 @@
+[
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 43,
+    "text": "260902\tEX-math1-20242M\tGAP 19 후보\t—\t—\t0\t[PROVISIONAL] 1차 분류: 22문항 transcript 독립 배정 — SM-04 1건 + GAP 19건(집합·명제·함수), sha 3f27974, output/260902 — 외부 type-proposer 회람 대기"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 87,
+    "text": "261007\tEX-math1-20242M\tNEW-SM-P~Y(등재 보류 — 카탈로그 미등재)\t-\t-\t0\ttype-proposer 분류 261006_12 — 22/22 배정, BLOCKED 0, 22문항 전부 현행 공통수학1 범위 밖(공통수학2 집합·명제·함수 대응), 단답 정답지 18/18 일치 — 접두어 결정 D1 대기; 261007 math1.md 후보 절 머리에 보류 한 줄만"
+  }
+]

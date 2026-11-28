@@ -1,0 +1,30 @@
+[
+  {
+    "corpus_id": "EX-english-20242M",
+    "old_bytes": 17505,
+    "old_sha256": "4275416441a50d50e6ed2c3c69428d5a58196ffa8903784c4d90844b5dddb0e1",
+    "added_rows": 3,
+    "new_bytes": 18341
+  },
+  {
+    "corpus_id": "EX-english-20252M",
+    "old_bytes": 19191,
+    "old_sha256": "6b5836c4f0d8c0a771f1641c3357155b46ecb7b7d4ae385ed4fd2029555a6555",
+    "added_rows": 3,
+    "new_bytes": 20027
+  },
+  {
+    "corpus_id": "EX-english-20261M",
+    "old_bytes": 19583,
+    "old_sha256": "d5ed45894f45e548eb4eb5c2149d73fc7df7a25b8d5b5229ac41b3209c6f9a03",
+    "added_rows": 3,
+    "new_bytes": 20419
+  },
+  {
+    "corpus_id": "EX-english-20261F",
+    "old_bytes": 20315,
+    "old_sha256": "ce2d3c983da2d24de5bc3dd82a7cd5c64081f14e2b408367d454e0c64526e74c",
+    "added_rows": 3,
+    "new_bytes": 21151
+  }
+]

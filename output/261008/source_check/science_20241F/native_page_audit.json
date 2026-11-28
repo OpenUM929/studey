@@ -1,0 +1,57 @@
+{
+  "actor": "메인 루프",
+  "model": "gpt-6-astra",
+  "effort": "low",
+  "grade": "author-selfcheck",
+  "physical_pages": 9,
+  "printed_body_pages": 8,
+  "items": 31,
+  "corpus_modified": false,
+  "pages": [
+    {
+      "path": "output\\261008\\source_check\\science_20241F\\native_pages\\p01.png",
+      "sha256": "e2014f1e66b2bd0100a48c146fad41dbb44fe435b1cfb99df6c7262e530fdbbc",
+      "items": "표지"
+    },
+    {
+      "path": "output\\261008\\source_check\\science_20241F\\native_pages\\p02.png",
+      "sha256": "ac3906b559ab37ac2b5e4322693db684781f84611aacbfedef6458706dd434cb",
+      "items": "선택1~3"
+    },
+    {
+      "path": "output\\261008\\source_check\\science_20241F\\native_pages\\p03.png",
+      "sha256": "d48035b06d1ca59493fb5d397ecde84a81da2b6d5b718be50ce8416de7ac4b88",
+      "items": "선택4~7"
+    },
+    {
+      "path": "output\\261008\\source_check\\science_20241F\\native_pages\\p04.png",
+      "sha256": "74a0c9ed1aaae0145b3f681f6a2f866ac0c9b5fb14d186c9b21d675e222fd55a",
+      "items": "선택8~11"
+    },
+    {
+      "path": "output\\261008\\source_check\\science_20241F\\native_pages\\p05.png",
+      "sha256": "7bb9553e7922931621ebb714c8742fc41fe3733818923d60dcb8319046005237",
+      "items": "선택12~15"
+    },
+    {
+      "path": "output\\261008\\source_check\\science_20241F\\native_pages\\p06.png",
+      "sha256": "a2392dfc65cd3f6a26800fd991d3a77c579c1d0b8e6aaa16ca3987e7ad757fa5",
+      "items": "선택16~19"
+    },
+    {
+      "path": "output\\261008\\source_check\\science_20241F\\native_pages\\p07.png",
+      "sha256": "916c7a0aaad670533496f354f69c2f83c32a2e44480ef41cba7b76776d7f81d7",
+      "items": "선택20~23"
+    },
+    {
+      "path": "output\\261008\\source_check\\science_20241F\\native_pages\\p08.png",
+      "sha256": "a5b11f15ef0b7bd779439cedb2c7ff9168f1616a01cec82cf4c61be68724b283",
+      "items": "선택24, 단답1~3"
+    },
+    {
+      "path": "output\\261008\\source_check\\science_20241F\\native_pages\\p09.png",
+      "sha256": "30ea7bdc1e6da5397ff5e1b957944bfa0a9b1a255c32217e54451de62efa0509",
+      "items": "단답4~7"
+    }
+  ]
+}

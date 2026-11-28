@@ -1,0 +1,386 @@
+[
+ {
+  "id": "선택1",
+  "score": 4,
+  "lines": [
+   55,
+   62
+  ],
+  "page": "p02.png",
+  "type": "F-02",
+  "given": "환경 국제 협약 (가)~(라) + <보기>",
+  "action": "설명 적절한 것 있는 대로",
+  "solution": "람사르(ㄱ)·몬트리올(ㄴ)·CITES(ㄷ) → ③",
+  "trap": "교토 의정서·파리 협정 구분(ㄹ)",
+  "answer": "③",
+  "num_lost": true
+ },
+ {
+  "id": "선택2",
+  "score": 4,
+  "lines": [
+   63,
+   70
+  ],
+  "page": "p02.png",
+  "type": "NEW-SO-c",
+  "given": "두 시기 용도별 토지 이용 비율·총인구 자료",
+  "action": "(가)(나) 시기 비교 <보기>",
+  "solution": "도시화 진전 시기 (나): 집약도·3차 산업 증가, (가) 직업 동질 → ③",
+  "trap": "불투수층 비율 방향 역전(ㄴ)",
+  "answer": "③",
+  "num_lost": true
+ },
+ {
+  "id": "선택3",
+  "score": 3.5,
+  "lines": [
+   71,
+   77
+  ],
+  "page": "p02.png",
+  "type": "F-05",
+  "given": "환경 문제 분포 지도 (가)(나)(사막화·열대림 파괴 중 하나)",
+  "action": "설명 가장 적절",
+  "solution": "지도 분포로 정체 판별 후 설명 ①",
+  "trap": "사헬·아마존 위치 교차",
+  "answer": "①",
+  "num_lost": true
+ },
+ {
+  "id": "선택4",
+  "score": 3.5,
+  "lines": [
+   78,
+   84
+  ],
+  "page": "p02.png",
+  "type": "NEW-SO-b",
+  "given": "(가)~(다)(기업·시민 사회·정부 중 하나 — 정체 숨김) 역할 서술",
+  "action": "설명 가장 적절",
+  "solution": "정체 역추론 후 역할 ①",
+  "trap": "시민 사회·정부 역할 교차",
+  "answer": "①",
+  "num_lost": true
+ },
+ {
+  "id": "선택5",
+  "score": 4.5,
+  "lines": [
+   85,
+   91
+  ],
+  "page": "p03.png",
+  "type": "F-02",
+  "given": "자료 (가)의 지속(환경·기후 변화 등)",
+  "action": "우리나라에 나타날 현상 추론 2개(복수 정답)",
+  "solution": "①③ (공식 키)",
+  "trap": "방향 역전 추론",
+  "answer": "①③",
+  "num_lost": true
+ },
+ {
+  "id": "선택6",
+  "score": 4.5,
+  "lines": [
+   92,
+   100
+  ],
+  "page": "p03.png",
+  "type": "F-02",
+  "given": "자료(그래프·표) 설명",
+  "action": "적절한 것 2개(복수 정답)",
+  "solution": "②④ (공식 키)",
+  "trap": "수치 비교 착오",
+  "answer": "②④",
+  "num_lost": true
+ },
+ {
+  "id": "선택7",
+  "score": 4.5,
+  "lines": [
+   101,
+   107
+  ],
+  "page": "p03.png",
+  "type": "NEW-SO-c",
+  "given": "도시화에 따른 (가)(나) 시기 하천 유출량 그래프 A·B + <보기>",
+  "action": "적절한 것 2개(복수 정답)",
+  "solution": "공식 키 ㄷ·ㅁ ③⑤ — ㄷ((가)의 빗물 침투량이 많음)은 (가)가 덜 도시화된 시기임을 뜻함. ㅁ의 해석은 그래프 이미지 기준으로 재확인 필요",
+  "trap": "첨두 유량·도달 시간 해석 역전",
+  "answer": "③⑤",
+  "num_lost": true
+ },
+ {
+  "id": "선택8",
+  "score": 4,
+  "lines": [
+   108,
+   114
+  ],
+  "page": "p03.png",
+  "type": "NEW-SO-c",
+  "given": "라틴 아메리카 네 국가 민족(인종) 구성 지도 A~D(정체 숨김)",
+  "action": "설명 가장 적절",
+  "solution": "구성비로 정체 역추론 → ⑤",
+  "trap": "혼혈·원주민 비중 국가 교차",
+  "answer": "⑤",
+  "num_lost": true
+ },
+ {
+  "id": "선택9",
+  "score": 3.5,
+  "lines": [
+   115,
+   124
+  ],
+  "page": "p04.png",
+  "type": "F-02",
+  "given": "행복 조건 관련 글 + <보기>",
+  "action": "관련 조건 모두",
+  "solution": "자연환경(ㄱ)·사회적 환경(ㄷ) → ②",
+  "trap": "경제적·정치적 조건 혼입",
+  "answer": "②",
+  "num_lost": true
+ },
+ {
+  "id": "선택10",
+  "score": 3.5,
+  "lines": [
+   125,
+   133
+  ],
+  "page": "p04.png",
+  "type": "F-02",
+  "given": "(가)~(다) 시기(시대 상황)",
+  "action": "시기별 행복한 삶의 기준",
+  "solution": "⑤ (공식 키)",
+  "trap": "시대 배경-기준 오대응",
+  "answer": "⑤",
+  "num_lost": true
+ },
+ {
+  "id": "선택11",
+  "score": 4.2,
+  "lines": [
+   134,
+   142
+  ],
+  "page": "p04.png",
+  "type": "F-02",
+  "given": "밑줄 「이것」(행복 관련 개념)",
+  "action": "설명 부적절 2개(복수 정답)",
+  "solution": "②④ (공식 키)",
+  "trap": "개념 범위 과장",
+  "answer": "②④",
+  "num_lost": true
+ },
+ {
+  "id": "선택12",
+  "score": 4.2,
+  "lines": [
+   143,
+   153
+  ],
+  "page": "p04.png",
+  "type": "F-01",
+  "given": "글 분석 + 갑~무 √ 체크표",
+  "action": "적절한 것에만 √ 한 학생",
+  "solution": "정 ④",
+  "trap": "체크 칸 교차",
+  "answer": "④",
+  "num_lost": true
+ },
+ {
+  "id": "선택13",
+  "score": 4.2,
+  "lines": [
+   154,
+   162
+  ],
+  "page": "p05.png",
+  "type": "F-01",
+  "given": "(가) 도가 (나) 유가 행복관 + <보기>",
+  "action": "적절한 것 있는 대로",
+  "solution": "공식 키 ㄴ·ㄷ·ㅁ ④",
+  "trap": "도가·불교(ㄹ) 행복관 교차",
+  "answer": "④",
+  "num_lost": true
+ },
+ {
+  "id": "선택14",
+  "score": 4.5,
+  "lines": [
+   163,
+   171
+  ],
+  "page": "p05.png",
+  "type": "F-01",
+  "given": "고대 동양 사상가 갑·을 가상 대화",
+  "action": "행복에 대한 입장",
+  "solution": "① (공식 키)",
+  "trap": "사상가 귀속",
+  "answer": "①",
+  "num_lost": true
+ },
+ {
+  "id": "선택15",
+  "score": 4.2,
+  "lines": [
+   172,
+   180
+  ],
+  "page": "p05.png",
+  "type": "F-02",
+  "given": "행복 관련 글",
+  "action": "유추 가장 적절",
+  "solution": "② (공식 키)",
+  "trap": "과잉 일반화",
+  "answer": "②",
+  "num_lost": true
+ },
+ {
+  "id": "선택16",
+  "score": 4.2,
+  "lines": [
+   181,
+   189
+  ],
+  "page": "p05.png",
+  "type": "F-02",
+  "given": "행복한 삶의 조건 글",
+  "action": "조건 부적절",
+  "solution": "⑤ (공식 키)",
+  "trap": "글에 없는 조건",
+  "answer": "⑤",
+  "num_lost": true
+ },
+ {
+  "id": "선택17",
+  "score": 4,
+  "lines": [
+   190,
+   198
+  ],
+  "page": "p06.png",
+  "type": "NEW-SO-b",
+  "given": "문화 이해 태도 A~C(사대주의·상대주의·자문화 중심주의 — 정체 숨김)",
+  "action": "설명 가장 적절",
+  "solution": "정체 역추론 후 ④",
+  "trap": "사대주의·자문화 중심주의 교차",
+  "answer": "④",
+  "num_lost": true
+ },
+ {
+  "id": "선택18",
+  "score": 4,
+  "lines": [
+   199,
+   207
+  ],
+  "page": "p06.png",
+  "type": "F-01",
+  "given": "갑(다문화주의)·을(동화주의) 다문화 정책 대화 + <보기>",
+  "action": "갑이 을에게 할 비판",
+  "solution": "공식 키 ㄴ·ㄷ ③",
+  "trap": "비판 방향(누가 누구를) 역전",
+  "answer": "③",
+  "num_lost": true
+ },
+ {
+  "id": "선택19",
+  "score": 3.5,
+  "lines": [
+   208,
+   216
+  ],
+  "page": "p06.png",
+  "type": "F-02",
+  "given": "(가)(나) 문제 상황",
+  "action": "해결 방안",
+  "solution": "④ (공식 키)",
+  "trap": "문제-방안 오대응",
+  "answer": "④",
+  "num_lost": true
+ },
+ {
+  "id": "선택20",
+  "score": 3.5,
+  "lines": [
+   217,
+   226
+  ],
+  "page": "p06.png",
+  "type": "F-02",
+  "given": "정보화 ㉠~㉢ + <보기>",
+  "action": "적절하지 않은 설명 있는 대로",
+  "solution": "사회 관계망은 다양화 → 「획일화」(ㄴ) ②",
+  "trap": "전자 민주주의(ㄷ) 참",
+  "answer": "②",
+  "num_lost": true
+ },
+ {
+  "id": "서답1",
+  "score": 5,
+  "lines": [
+   227,
+   233
+  ],
+  "page": "p07.png",
+  "type": "F-05",
+  "given": "아프리카 국경·민족(종족) 경계 지도 + 설명",
+  "action": "옳은 것 기호(단답)",
+  "solution": "ㄹ, ㅁ (공식 키)",
+  "trap": "국경-민족 경계 일치 오인",
+  "answer": "ㄹ, ㅁ",
+  "num_lost": false
+ },
+ {
+  "id": "서답2",
+  "score": 5,
+  "lines": [
+   234,
+   239
+  ],
+  "page": "p07.png",
+  "type": "F-05",
+  "given": "(가) 축제 인터넷 검색 화면 + 지도",
+  "action": "개최 지역 기호",
+  "solution": "D (공식 키)",
+  "trap": "축제-지역 대응",
+  "answer": "D",
+  "num_lost": false
+ },
+ {
+  "id": "서답3",
+  "score": 5,
+  "lines": [
+   240,
+   244
+  ],
+  "page": "p07.png",
+  "type": "F-07",
+  "given": "맹자 — 일정한 생업과 마음 (가)(나)",
+  "action": "한자어 쓰기",
+  "solution": "(가) 항산 (나) 항심 (공식 키)",
+  "trap": "순서 뒤바꿈",
+  "answer": "(가) 항산 (나) 항심",
+  "num_lost": false
+ },
+ {
+  "id": "서답4",
+  "score": 5,
+  "lines": [
+   245,
+   252
+  ],
+  "page": "p07.png",
+  "type": "F-07",
+  "given": "도시 내부 구조 변화 글 (A)(B)",
+  "action": "용어 쓰기",
+  "solution": "(A) 교외화 (B) 공간적 분업 (공식 키)",
+  "trap": "도심 공동화·이심 현상과 혼동",
+  "answer": "(A) 교외화 (B) 공간적 분업",
+  "num_lost": false
+ }
+]

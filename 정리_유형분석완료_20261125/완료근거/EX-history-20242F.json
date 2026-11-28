@@ -1,0 +1,17 @@
+[
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 173,
+    "text": "- EX-history-20242F 26 · 20252F 29 = 55/55문항: 문항별 분석(261011_12·_13) → 갱신안 261011_19 → 사용자 승인(E-HI4~6) → history.md append. 일제 강점기 = E-6 귀속, 현대사 영역 후보 NEW-HI-Eb, F-07 헌법 판별 축, 2학기 시간 범위 줄. 신규 ID 0."
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 50,
+    "text": "260902\tEX-history-20242F\tPROVISIONAL\t—\t—\t0\t[PROVISIONAL] 1차 분류: 26문항 provenance-first, output/260902/EX-history-20242F_classification.md (CEBEFC6) — 회람 대기"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 116,
+    "text": "261011\tEX-history-20242F\t-\thistory:F-01~F-08 2학기 기재,NEW-HI-2(3·9·13·19·21),NEW-HI-3(17);일제강점기→E-6(E-HI4)\t-\tpending_ID_curriculum_Tier\tcatalog_apply:261011_19;opus_analysis(D2 direct refine 261011);user_approved;not_independent_audit;ID_unissued"
+  }
+]

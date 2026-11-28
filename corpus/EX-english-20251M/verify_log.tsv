@@ -1,0 +1,32 @@
+date	step	target	decision	evidence	reason	confidence	actor
+2026-09-02	transcribe	전체 문항(선언 선택형 23·서답형 5)	transcribed	origin_data/2025_1학기_1학년_중간/2025_1학기_중간_1학년_공통영어1_고사원안.hwp → corpus/EX-english-20251M/transcript.md	hwp2md.py(hwp5html)로 변환한 텍스트를 축자 보존해 전사했다. 배점 표식 실측 35건(참고값), 서답형 문두 5건, 이미지 참조 1회/고유 1건. 유형·정답 판단은 추가하지 않았다.	high	main-loop
+2026-09-02	transcribe	이미지 1회/1건	transcribed	corpus/_images/EX-english-20251M/bindata (1파일)	본문 마커와 추출 파일을 대조했다. 이미지 내용 판단은 하지 않는다.	high	main-loop
+2026-10-11	transcribe	페이지 이미지 p01~p11	transcribed	corpus/_images/EX-english-20251M/p01~p11.png; output/261011/render_EX-english-20251M.json(sha256)	사용자 승인 D2(261011) 시스템 직접 정제: HWP CreatePageImage 160dpi 11면 렌더 후 transcript 전 문항을 이미지와 대조. 본문 수정 0. 유형·정답 판단 없음	high	main-loop
+2026-10-11	classify	선택1	T-02 proposal	corpus/_images/EX-english-20251M/p02.png; transcript.md L42-55	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택2	T-03 proposal	corpus/_images/EX-english-20251M/p02.png; transcript.md L56-61	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택3	T-03 proposal	corpus/_images/EX-english-20251M/p03.png; transcript.md L62-72	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	서답1	W-03 proposal	corpus/_images/EX-english-20251M/p03.png; transcript.md L73-82	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택4	T-02 proposal	corpus/_images/EX-english-20251M/p04.png; transcript.md L83-91	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택5	T-01 proposal	corpus/_images/EX-english-20251M/p04.png; transcript.md L92-98	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택6	T-01 proposal	corpus/_images/EX-english-20251M/p04.png; transcript.md L99-105	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택7	T-10 proposal	corpus/_images/EX-english-20251M/p05.png; transcript.md L106-118	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택8	T-05 proposal	corpus/_images/EX-english-20251M/p05.png; transcript.md L119-123	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택9	T-02 proposal	corpus/_images/EX-english-20251M/p05.png; transcript.md L124-129	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	서답2	W-03 proposal	corpus/_images/EX-english-20251M/p06.png; transcript.md L130-144	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택10	T-03 proposal	corpus/_images/EX-english-20251M/p06.png; transcript.md L145-165	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택11	T-12 proposal	corpus/_images/EX-english-20251M/p07.png; transcript.md L166-180	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택12	T-06 proposal	corpus/_images/EX-english-20251M/p07.png; transcript.md L181-187	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택13	T-01 proposal	corpus/_images/EX-english-20251M/p08.png; transcript.md L188-194	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택14	T-06 proposal	corpus/_images/EX-english-20251M/p08.png; transcript.md L195-201	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택15	T-06 proposal	corpus/_images/EX-english-20251M/p08.png; transcript.md L202-209	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택16	T-05 proposal	corpus/_images/EX-english-20251M/p09.png; transcript.md L210-211	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택17	T-05 proposal	corpus/_images/EX-english-20251M/p09.png; transcript.md L212-213	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택18	T-07 proposal	corpus/_images/EX-english-20251M/p09.png; transcript.md L214-225	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택19	T-08 proposal	corpus/_images/EX-english-20251M/p09.png; transcript.md L226-230	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택20	T-08 proposal	corpus/_images/EX-english-20251M/p10.png; transcript.md L231-236	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택21	T-08 proposal	corpus/_images/EX-english-20251M/p10.png; transcript.md L237-243	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택22	T-03 proposal	corpus/_images/EX-english-20251M/p10.png; transcript.md L244-250	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택23	T-04 proposal	corpus/_images/EX-english-20251M/p10.png; transcript.md L251-252	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	서답3	W-02 proposal	corpus/_images/EX-english-20251M/p11.png; transcript.md L253-262	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	서답4	W-03 proposal	corpus/_images/EX-english-20251M/p11.png; transcript.md L263-271	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	서답5	W-03 proposal	corpus/_images/EX-english-20251M/p11.png; transcript.md L272-281	원본 직독;261011_26_type_analysis_EX-english-20251M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer

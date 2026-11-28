@@ -1,0 +1,17 @@
+[
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 179,
+    "text": "- EX-english-20241M 32 · EX-english-20241F 29 · EX-english-20251M 28 · EX-english-20251F 31 = 120/120문항: 문항별 분석(261011_24~27) → 갱신안 output/261011/261011_37 → 사용자 승인 261012(E-EN3·4) → english.md 빈도 16·축 7·조합 관찰 절. T-03 다중 밑줄 축, T-09 현행 4회차 연속 0 기록. 신규 ID 0, 독립 감사 0."
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 11,
+    "text": "260825\tEX-english-20241F\t-\t-\t-\t-\t〃"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 123,
+    "text": "261011\tEX-english-20241F\t-\tenglish:1학기 문항별 빈도 기재(29)\t-\tpending_ID_curriculum_Tier\tcatalog_apply:261011_37;E-EN3·4;opus_analysis(D2 direct refine 261011);user_approved_261012;not_independent_audit;ID_unissued"
+  }
+]

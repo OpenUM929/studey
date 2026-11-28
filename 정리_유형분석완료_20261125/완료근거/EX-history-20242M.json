@@ -1,0 +1,12 @@
+[
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 51,
+    "text": "260902\tEX-history-20242M\tPROVISIONAL\t—\t—\t0\t[PROVISIONAL] 1차 분류: 28문항 provenance-first, output/260902/EX-history-20242M_classification.md (34AD321) — 회람 대기"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 95,
+    "text": "261008\tEX-history-20242M\tNEW-HI-2,NEW-HI-5\thistory:F-01,F-02,F-03,F-04,F-05,F-07,F-08\t-\tpending_ID_curriculum_Tier\tcatalog_apply:261006_09;accepted_historical_analysis;not_new_classification;not_independent_audit;freq_field_is_supplement_scope_not_item_counts"
+  }
+]

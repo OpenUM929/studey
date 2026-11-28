@@ -1,0 +1,22 @@
+[
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 176,
+    "text": "- EX-math1-20241M 22 · EX-math1-20241F 23 · EX-math1-20251M 22 · EX-math1-20251F 23 = 90/90문항: 문항별 분석(261011_20~23) → 갱신안 output/261011/261011_36 → 사용자 승인 261012(E-MA4·5) → math1.md +35줄(빈도 27·축 6·조합 가이드 2), math2.md +14줄(2024-1F 도형의 방정식 SM2 † 근거). 2024-1M 공식 키 미확보 — 작성자 계산값 명시, 17번 대표 예시 제외. 신규 ID 0, 독립 감사 0."
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 4,
+    "text": "260825\tEX-math1-20241M\t-\t-\t-\t-\t〃 (⚠ HWP 수식 개체 소실)"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 88,
+    "text": "261007\tEX-math1-20241M·20241F·20251M·20251F\tNEW-SM-A·B·C·D·E·J·K 근거(ID 미발부)\t출제 빈도 행 근거(원본 HWP EQEDIT 직접 판독; 2024 회차는 보조 근거†)\t-\t전사본 수식 소실 — 재정제 요청 대상(D6 대기)\t전사본 무수정; 대조는 스크래치 파싱본 / 261007 math1.md 반영(사용자 승인, 261006_13)"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 118,
+    "text": "261011\tEX-math1-20241M\t-\tmath1:1학기 문항별 빈도 기재(22)\t-\tpending_ID_curriculum_Tier\tcatalog_apply:261011_36;E-MA4·5;opus_analysis(D2 direct refine 261011);user_approved_261012;not_independent_audit;ID_unissued"
+  }
+]

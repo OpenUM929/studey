@@ -1,0 +1,22 @@
+[
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 67,
+    "text": "| 57 | 2025_2학기_1학년_중간/2025_2학기_중간_1학년_통합사회2_고사원안.hwp | 2025-2중간-통사 | HWP | 분석완료 | 261007 | corpus/EX-social-20252M; 261006 type-proposer 25/25(261006_03 — 260831_01 잠정 분류 대체), 정답 의문 12·19; 261007 social.md 반영(261006_04, 사용자 승인) |"
+  },
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 121,
+    "text": "  EX-social-20242M(28/28, 2015 개정), EX-social-20252M(25/25) + 2026-1F(260910_07) 재검토 → 통합 갱신안 output/261006/261006_04_catalog_update_SO.md를"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 68,
+    "text": "260902\tEX-social-20252M\tPROVISIONAL\t—\t—\t0\t[PROVISIONAL] 1차 분류: 25문항 provenance-first, output/260902/EX-social-20252M_classification.md (9F5C07B) — 회람 대기"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 92,
+    "text": "261007\tEX-social-20252M\t-\t통합사회:F-01 통합사회:F-02 통합사회:F-05 통합사회:F-06 통합사회:F-07 NEW-SO-b NEW-SO-c\t-\t정답 의문 12·19\t25/25; 260831_01 잠정 분류 대체 / 261007 social.md 카탈로그 반영(사용자 승인, 261006_04)"
+  }
+]

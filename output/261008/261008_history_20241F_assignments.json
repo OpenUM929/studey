@@ -1,0 +1,528 @@
+[
+  {
+    "id": "선택1",
+    "lines": [
+      55,
+      63
+    ],
+    "stem": "(가), (나) 시기 사이에 있었던 사실로 가장 옳은 것은? [4.1 점 ]",
+    "score": 4.1,
+    "page": "p02.png",
+    "shared_lines": [],
+    "type": "한국사:F-02×E-4",
+    "given": "이소응수모·최우천도논의 두 사료",
+    "action": "사이 사건 선택",
+    "solution": "1170무신정변~1232강화천도→만적1198④",
+    "trap": "같은1232 처인성전투를 천도전으로",
+    "thought": "연도만 같으면 안 되고 경계사건 전후까지 판단",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p02.png"
+  },
+  {
+    "id": "선택2",
+    "lines": [
+      64,
+      70
+    ],
+    "stem": "다음 중 (나)와 같은 관제의 변화가 등장한 시기에 대한 설명 으로 옳은 것만을 <보기>에서 모두 고른 것은? [3.5 점 ]",
+    "score": 3.5,
+    "page": "p02.png",
+    "shared_lines": [],
+    "type": "한국사:F-07×E-4",
+    "given": "중서문하/상서→첨의부·중추원→밀직사·6부→4사",
+    "action": "제도변화로 지배상황을 찾아 사실 결합",
+    "solution": "관제격하→원간섭기→쌍성·동녕부ㄴ/권문세족ㄹ→④",
+    "trap": "원간섭과 앞선 몽골침입·재조대장경 시기 혼합",
+    "thought": "제도명의 전후쌍을 시대 단서로 해석",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p02.png"
+  },
+  {
+    "id": "선택3",
+    "lines": [
+      71,
+      83
+    ],
+    "stem": "밑줄 친 ㉠ 에 대한 설명으로 가장 옳은 것은? [3.4 점 ]",
+    "score": 3.4,
+    "page": "p02.png",
+    "shared_lines": [],
+    "type": "한국사:F-01×E-4",
+    "given": "신돈의 권력과 왕의 관계 사료",
+    "action": "밑줄 왕의 개혁 선택",
+    "solution": "신돈등용왕공민왕→철령이북회복·몽골풍금지②",
+    "trap": "원간섭기 왕들·몽골사신피살과 교차",
+    "thought": "글의 중심 신돈이 아니라 밑줄 왕이 표적",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p02.png"
+  },
+  {
+    "id": "선택4",
+    "lines": [
+      84,
+      89
+    ],
+    "stem": "㉠ 의 제도를 실시한 목적으로 가장 옳은 것은? [3.7 점 ]",
+    "score": 3.7,
+    "page": "p02.png",
+    "shared_lines": [
+      80,
+      83
+    ],
+    "type": "한국사:F-07×E-5",
+    "given": "공통자료 의정부심의→왕결재 ㉠",
+    "action": "제도의 정치적 목적 선택",
+    "solution": "의정부서사제→왕권·신권조화②",
+    "trap": "육조직계의 왕권강화와 뒤바꿈",
+    "thought": "같은 공통자료를 목적축으로 묻는 문항",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p02.png"
+  },
+  {
+    "id": "선택5",
+    "lines": [
+      90,
+      95
+    ],
+    "stem": "다음 중 ㉡ 의 제도를 실시한 왕에 관한 내용으로 가장 옳은 것은? [3.8 점 ]",
+    "score": 3.8,
+    "page": "p02.png",
+    "shared_lines": [
+      80,
+      83
+    ],
+    "type": "한국사:F-07×E-5",
+    "given": "공통자료6조확대·의정부약화 ㉡",
+    "action": "제도실시왕과 다른 업적 연결",
+    "solution": "육조직계→태종/세조 중 선지맞는세조→경국대전착수①",
+    "trap": "서사제세종·태조의 업적 교차",
+    "thought": "제도→복수가능왕→선지로한왕수렴",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p02.png"
+  },
+  {
+    "id": "선택6",
+    "lines": [
+      96,
+      103
+    ],
+    "stem": "다음 문화재와 관련된 국가에 관한 설명으로 옳은 것만을 <보기>에서 모두 고른 것은? [3.6 점 ]",
+    "score": 3.6,
+    "page": "p03.png",
+    "shared_lines": [],
+    "type": "한국사:F-04×E-5",
+    "given": "설순·충신효자열녀·언해본과 책사진",
+    "action": "책의 국가를 찾아 지방제도 판정",
+    "solution": "삼강행실도→조선→8도ㄱ·수령3권ㄷ→②",
+    "trap": "2품서경·향리자치를 조선제도로",
+    "thought": "책명 미표기,내용으로 국가 복원",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p03.png"
+  },
+  {
+    "id": "선택7",
+    "lines": [
+      104,
+      112
+    ],
+    "stem": "밑줄 친 내용에 관한 설명이 바르게 연결된 것은? [3.8 점 ]",
+    "score": 3.8,
+    "page": "p03.png",
+    "shared_lines": [],
+    "type": "NEW-HI-3×조선전후기(영역복합)",
+    "given": "비변사 발달 서술문에 번호밑줄5개",
+    "action": "밑줄 단계별 연결 설명 선택",
+    "solution": "설치·강화·국정총괄·변화·유지 구분→⑤의정부6조약화",
+    "trap": "고려권문세족을 조선에;설치/유지의 효과 혼동",
+    "thought": "대상명 여러 개가 아니라 같은기구의 단계별 진술슬롯 확장",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p03.png"
+  },
+  {
+    "id": "선택8",
+    "lines": [
+      113,
+      121
+    ],
+    "stem": "㉠ 과 같은 정치세력에 대한 설명으로 가장 옳은 것은? [3.7 점 ]",
+    "score": 3.7,
+    "page": "p03.png",
+    "shared_lines": [],
+    "type": "한국사:F-01×E-5",
+    "given": "조광조의 인재추천 주장",
+    "action": "개인에서 정치세력을 찾아 성격 선택",
+    "solution": "조광조→사림→왕도정치③",
+    "trap": "훈구 공신·급진사대부와 구분실패",
+    "thought": "이름이 이미 주어져 인물→세력으로 변환",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p03.png"
+  },
+  {
+    "id": "선택9",
+    "lines": [
+      122,
+      130
+    ],
+    "stem": "다음과 같은 정치 형태가 나타나게 된 계기로 가장 옳은 것 은? [3.7 점 ]",
+    "score": 3.7,
+    "page": "p03.png",
+    "shared_lines": [],
+    "type": "NEW-HI-2×조선후기(영역ID미발급)",
+    "given": "이이의 동서분당 비판",
+    "action": "정치형태 성립 계기 선택",
+    "solution": "붕당분화→이조전랑 임명문제③",
+    "trap": "훈구장악·상피제처럼 동시대제도를 원인으로",
+    "thought": "결과사료에서 직접촉발계기로 역추론",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p03.png"
+  },
+  {
+    "id": "선택10",
+    "lines": [
+      131,
+      139
+    ],
+    "stem": "㉠ 의 재위기간 동안 있었던 사실로 가장 옳은 것은? [3.8 점 ]",
+    "score": 3.8,
+    "page": "p03.png",
+    "shared_lines": [],
+    "type": "한국사:F-01×조선후기(영역ID미발급)",
+    "given": "탕평비 사진·성균관설치·재위기간",
+    "action": "비석의 왕과 같은 재위 사실 선택",
+    "solution": "탕평비영조→서원정리①",
+    "trap": "정조정책·숙종환국·광해군중립 혼입",
+    "thought": "문화재는 왕 식별단서;단순 탕평이라는 공통어로 정조와 합치지 않음",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p03.png"
+  },
+  {
+    "id": "선택11",
+    "lines": [
+      140,
+      148
+    ],
+    "stem": "다음 중 밑줄 친 ㉠ 시기의 정치 동향에 대한 설명으로 가 장 옳은 것은? [3.6 점 ]",
+    "score": 3.6,
+    "page": "p04.png",
+    "shared_lines": [],
+    "type": "한국사:F-01×조선후기(영역ID미발급)",
+    "given": "수원행차의궤·아버지원소·화성",
+    "action": "그림의 왕과 정치제도 연결",
+    "solution": "정조→초계문신제④",
+    "trap": "현종예송·숙종환국·순조세도정치",
+    "thought": "같은후기 왕들의 시기를 세분해야 함",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p04.png"
+  },
+  {
+    "id": "선택12",
+    "lines": [
+      149,
+      157
+    ],
+    "stem": "다음 표와 같은 정치 현상이 미친 영향으로 가장 옳은 것 은? [4 점 ]",
+    "score": 4.0,
+    "page": "p04.png",
+    "shared_lines": [],
+    "type": "NEW-HI-2×조선후기(영역ID미발급)",
+    "given": "가문별비변사고위직 분포·순조~철종",
+    "action": "정치현상 식별후 영향 선택",
+    "solution": "특정외척권력집중→세도정치→3사견제상실⑤",
+    "trap": "고려권문세족과 조선세도가문 혼동",
+    "thought": "통계판독 보조(NEW-HI-4관련),주요구성은 현상→영향",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p04.png"
+  },
+  {
+    "id": "선택13",
+    "lines": [
+      158,
+      166
+    ],
+    "stem": "조선 전기에 (가), (나)와 같은 외교 정책을 실시한 공통적인 목적으로 가장 옳은 것은? [3.9 점 ]",
+    "score": 3.9,
+    "page": "p04.png",
+    "shared_lines": [],
+    "type": "NEW-HI-5(공통목적확장)×E-5",
+    "given": "여진무역소허용·군사훈련위협 두 사료",
+    "action": "서로 다른 정책의 공통목적 추출",
+    "solution": "회유와강경대응의교집합→북방안정·영토확장①",
+    "trap": "명사대·책봉목적과 혼동;두왕을 모두세종4군6진으로",
+    "thought": "정책한개→동일목적정책 선택의 역방향 확장제안",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p04.png"
+  },
+  {
+    "id": "선택14",
+    "lines": [
+      167,
+      173
+    ],
+    "stem": "다음 ㈎ 인물에 대한 설명으로 옳은 것은? [4.1 점 ]",
+    "score": 4.1,
+    "page": "p04.png",
+    "shared_lines": [],
+    "type": "한국사:F-01×E-4",
+    "given": "거조사·송광사 답사방송·수선사결사",
+    "action": "행적에서 인물 찾고 사상 선택",
+    "solution": "수선사결사지눌→돈오점수④",
+    "trap": "의천천태·혜심유불일치·최충9재를 혼합",
+    "thought": "지도 위치 자체 아닌 결사활동 언어단서가 핵심",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p04.png"
+  },
+  {
+    "id": "선택15",
+    "lines": [
+      174,
+      182
+    ],
+    "stem": "다음 밑줄 친 ‘ 왕 ’ 에 대한 설명으로 옳은 것은? [4 점 ]",
+    "score": 4.0,
+    "page": "p05.png",
+    "shared_lines": [],
+    "type": "한국사:F-01×E-5",
+    "given": "집현전설치·김종서북방개척 왕",
+    "action": "왕의 재위 사실 선택",
+    "solution": "세종→3포개방①(학교키)",
+    "trap": "영조균역·성종경국대전·후기노비종모 혼입",
+    "thought": "왕식별후 재위귀속;통신사 선지는 용어범위 주의",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p05.png"
+  },
+  {
+    "id": "선택16",
+    "lines": [
+      183,
+      189
+    ],
+    "stem": "다음 ㈎ 전쟁 중에 있었던 사실로 옳은 것은? [3.8 점 ]",
+    "score": 3.8,
+    "page": "p05.png",
+    "shared_lines": [],
+    "type": "한국사:F-01×조선전후기(영역복합)",
+    "given": "유정·조헌·곽재우 의병장지도",
+    "action": "전쟁을 찾아 전쟁중 사건 선택",
+    "solution": "왜군·의병활동→임진왜란→신립충주③",
+    "trap": "병자/정묘호란·삼별초·세종대마도정벌을 한전쟁에",
+    "thought": "위치는 보조이고 전쟁귀속이 주행동",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p05.png"
+  },
+  {
+    "id": "선택17",
+    "lines": [
+      190,
+      198
+    ],
+    "stem": "다음 밑줄 친 ‘ 민란 ’ 에 대한 정부의 대책으로 옳은 것 은? [3.7 점 ]",
+    "score": 3.7,
+    "page": "p05.png",
+    "shared_lines": [],
+    "type": "NEW-HI-2×조선후기(영역ID미발급)",
+    "given": "박규수진주안핵·환곡착복 상소",
+    "action": "민란을 특정하고 정부대책 연결",
+    "solution": "1862임술농민봉기→삼정이정청·암행어사②",
+    "trap": "고려개혁·실학토지론을 정부실행으로",
+    "thought": "사건→대응정책 하위형,단순 다음연대와 구분",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p05.png"
+  },
+  {
+    "id": "선택18",
+    "lines": [
+      199,
+      207
+    ],
+    "stem": "다음 밑줄 친 ‘ 이 사건 ’ 의 배경으로 가장 옳은 것은? [3.7 점 ]",
+    "score": 3.7,
+    "page": "p05.png",
+    "shared_lines": [],
+    "type": "NEW-HI-2×조선후기(영역ID미발급)",
+    "given": "왕/왕비사망때 대비복상 논쟁",
+    "action": "논쟁의 정치적 배경 추론",
+    "solution": "예송→효종왕위계승정통성②",
+    "trap": "환국·노소분열을 예송배경으로",
+    "thought": "겉으로 상례지만 정치적정통성을 묻는 층위전환",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p05.png"
+  },
+  {
+    "id": "선택19",
+    "lines": [
+      208,
+      216
+    ],
+    "stem": "다음 제도와 관련된 설명으로 옳지 않은 것은? [4.2 점 ]",
+    "score": 4.2,
+    "page": "p06.png",
+    "shared_lines": [],
+    "type": "한국사:F-07×조선후기(영역ID미발급)",
+    "given": "선혜청·이원익·토지결당 공물쌀징수",
+    "action": "제도 식별후 틀린 설명 선택",
+    "solution": "대동법→지주반대,적극추진③거짓",
+    "trap": "공인출현·쌀포목화폐와 시행저항을 혼동",
+    "thought": "사료의 초기징수수치는 제도식별의 보조;후일정액으로 원문수정 금지",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p06.png"
+  },
+  {
+    "id": "선택20",
+    "lines": [
+      217,
+      225
+    ],
+    "stem": "다음 밑줄 친 인물들이 속한 신분의 각 시대별 특징으로 가 장 옳은 것은? [4.1 점 ]",
+    "score": 4.1,
+    "page": "p06.png",
+    "shared_lines": [],
+    "type": "한국사:F-01×E-4/E-5",
+    "given": "곡식납부면천·전공양인화 두 사료",
+    "action": "신분을 특정한 뒤 다른시대 특징 대응",
+    "solution": "노비→고려신공·양인백정전환①",
+    "trap": "고려백정을 조선백정과 동일천민으로",
+    "thought": "현재사료의 시대에서 멈추지 않고 같은신분의 시대별 의미 이동",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p06.png"
+  },
+  {
+    "id": "선택21",
+    "lines": [
+      226,
+      241
+    ],
+    "stem": "다음 (가)국가 시기에 제작된 문화유산으로 옳지 않은 것 은? [3.8 점 ]",
+    "score": 3.8,
+    "page": "p06.png",
+    "shared_lines": [],
+    "type": "한국사:F-04×E-4",
+    "given": "삼국사기인종·문화재사진과 명칭",
+    "action": "국가를 찾고 시대 밖 문화재 선택",
+    "solution": "고려→조선소수서원②제외",
+    "trap": "익숙한사찰이 모두같은시대라는 직관",
+    "thought": "국가→문화유산 역방향+부정선택",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p06.png"
+  },
+  {
+    "id": "단답1",
+    "lines": [
+      242,
+      246
+    ],
+    "stem": "[ 서답형1(단답) ] 다음은 조선시대의 정치기구에 대한 설명이다. 자료를 읽고 각 기호에 해당하는 기구의 명칭을 쓰시오. [ ㉠,㉡ 각 1점, ㉢ 2 점, 총 4점 ]",
+    "score": 4.0,
+    "page": "p07.png",
+    "shared_lines": [],
+    "type": "한국사:F-08×E-5",
+    "given": "3사기능 상자·1/1/2점",
+    "action": "세기구 명칭 각각 쓰기",
+    "solution": "관리감찰사헌부/국왕비판사간원/학술경연홍문관",
+    "trap": "사헌부사간원 역할 교체",
+    "thought": "F-08의 명칭만 생산하는 단답하위형,내용문장 요구 없음",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p07.png"
+  },
+  {
+    "id": "단답2",
+    "lines": [
+      247,
+      252
+    ],
+    "stem": "[ 서답형2 (단답) ] 다음 글을 읽고, ㉠ 과 ㉡ 에 해당하는 용어를 각 각 쓰시오. [ 각 2점, 총 4점 ]",
+    "score": 4.0,
+    "page": "p07.png",
+    "shared_lines": [],
+    "type": "한국사:F-08×조선후기(영역ID미발급)",
+    "given": "보축조·김매기감소·벼보리 생산",
+    "action": "농법과 작부방식 두 용어 쓰기",
+    "solution": "이앙법(모내기)→이모작",
+    "trap": "농업기술과경작횟수의 개념층위 혼동",
+    "thought": "서술내용을 근거로 서로 다른 종류의 빈칸 복원",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p07.png"
+  },
+  {
+    "id": "단답3",
+    "lines": [
+      253,
+      258
+    ],
+    "stem": "[ 서답형3 (단답) ] 다음은 고려의 숭불 정책에 관한 내용이다. ㉠, ㉡ 에 알맞은 단어를 추론하여 각각 쓰시오. [ 각 2점, 총 4점 ]",
+    "score": 4.0,
+    "page": "p07.png",
+    "shared_lines": [],
+    "type": "한국사:F-08×E-4",
+    "given": "태조훈요10조·숭불행사 빈칸2",
+    "action": "행사명 두 개 회상",
+    "solution": "연등회·팔관회",
+    "trap": "한행사만 쓰거나 승과 같은 선발제도 제시",
+    "thought": "정해진 병렬명칭2개,서술생성형과 구별",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p07.png"
+  },
+  {
+    "id": "단답4",
+    "lines": [
+      259,
+      264
+    ],
+    "stem": "[ 서답형4 (단답) ] 다음 글을 읽고 고려 후기에 단군이 주목받은 까닭을 알아보기 위해 참고할 수 있는 사서 2개( ㉠, ㉡) 를 각각 쓰시오. [ 각 2점, 총 4점 ]",
+    "score": 4.0,
+    "page": "p07.png",
+    "shared_lines": [],
+    "type": "한국사:F-08×E-4",
+    "given": "단군인식·몽골침입·사서 두 개",
+    "action": "연구질문에 맞는 사서 두 개 특정",
+    "solution": "단군기원수록→삼국유사·제왕운기",
+    "trap": "삼국사기와 삼국유사 이름 혼동",
+    "thought": "정답은 까닭설명이 아니라 참고사서명이라는 발문경계",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p07.png"
+  },
+  {
+    "id": "단답5",
+    "lines": [
+      265,
+      271
+    ],
+    "stem": "[ 서답형5 (단답) ] 다음 글을 읽고 빈 칸에 알맞은 명칭을 쓰시오. [ 각 2점, 총 4점 ]",
+    "score": 4.0,
+    "page": "p07.png",
+    "shared_lines": [],
+    "type": "한국사:F-08×조선후기(영역ID미발급)",
+    "given": "무예도보통지·문관/무관소속2빈칸",
+    "action": "왕을 추론하고 두 기관명 쓰기",
+    "solution": "정조→이덕무박제가규장각/백동수장용영",
+    "trap": "책명·인물명을 답하거나 두소속 뒤바꿈",
+    "thought": "책→왕→소속기구의 다단계 단답",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완; 풀이단계·함정은 별도 기록",
+    "page_path": "corpus/_images/EX-history-20241F/p07.png"
+  }
+]

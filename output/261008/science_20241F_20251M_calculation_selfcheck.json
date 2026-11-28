@@ -1,0 +1,27 @@
+{
+  "grade": "author-selfcheck",
+  "calculations": {
+    "20241F_Q4_final_v": "11",
+    "20241F_W2_mass_ratio": "4",
+    "20241F_Q24_land_evap": "60",
+    "20241F_Q24_evap_ratio": "16/19",
+    "20251M_Q11_shared_pair_ratio": "3/4",
+    "20251M_Q12_ratio": "1",
+    "20251M_Q18_F": "20",
+    "20251M_Q18_vertical_p": "10",
+    "20251M_Q22_dpB": "150",
+    "20251M_Q22_vA": "16",
+    "20251M_Q22_force_ratio": "8/5",
+    "20251M_W7_vertical_ratio": "5/3",
+    "20251M_W8_return_p_over_p": "2/5",
+    "20251M_W8_force_coefficient": "14/5"
+  },
+  "20241F_Q18_codons": [
+    "AUG",
+    "UGG",
+    "UUU",
+    "GGC",
+    "UAA"
+  ],
+  "note": "서술8은 주어진 시각 조건만 소비; 이상적 에너지보존 가정과 충돌은 분석 보고서에 별도 기록"
+}

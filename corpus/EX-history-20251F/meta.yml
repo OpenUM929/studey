@@ -1,0 +1,14 @@
+id: EX-history-20251F
+title: "2025_1학기_기말_1학년_한국사1_고사원안.hwp"
+grade: 1
+exam_code: "2025-1F"
+variant: master
+pages: 8 # 표지1+본문7 실측
+items: 30
+render_dpi: 160
+render_tool: "HWP CreatePageImage + Pillow PNG"
+transcribed_at: 2026-10-08
+method: "hwp2md.py(hwp5html) 변환 텍스트 축자 보존 + build_corpus_unit.py 수율 대조"
+confidence: high
+answer_key: null
+catalog_ref: null

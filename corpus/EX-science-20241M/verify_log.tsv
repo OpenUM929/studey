@@ -1,0 +1,32 @@
+date	step	target	decision	evidence	reason	confidence	actor
+2026-09-02	transcribe	전체 문항(선언 선택형 24·서답형 4)	transcribed	origin_data/2024_1학기_1학년_중간/2024_1학기_중간_1학년_통합과학_고사원안.hwp → corpus/EX-science-20241M/transcript.md	hwp2md.py(hwp5html)로 변환한 텍스트를 축자 보존해 전사했다. 배점 표식 실측 33건(참고값), 서답형 문두 4건, 이미지 참조 35회/고유 35건. 유형·정답 판단은 추가하지 않았다.	high	main-loop
+2026-09-02	transcribe	이미지 35회/35건	transcribed	corpus/_images/EX-science-20241M/bindata (35파일)	본문 마커와 추출 파일을 대조했다. 이미지 내용 판단은 하지 않는다.	high	main-loop
+2026-10-08	transcribe	수식85개·표분수·8페이지	repaired	p01~p08; transcript §3	사용자 직접 수행 예외 승인; Codex/OMX gpt-6-astra가 원본 수식 복원 및 전8면 대조; 기존 변환문 보존	high	main-loop
+2026-10-08	classify	선택형1	UN-01	p02.png	시기와 물리량의 참 진술 선택; 시간축 해석 후 개념 대조; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형2	UN-02	p02.png	두 자료의 동일 기호를 해독; 두 도표 연결; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형3	UN-01	p02.png	전하 보존으로 핵종 판별; 전하 보존 역추론; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형4	UN-03	p02.png	흡수 과정 진술 판별; 전이 방향 판별; 원문·답안 해석 주의; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형5	UN-02	p03.png	진화와 에너지원 합답; 정형 단계 대조; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형6	UN-04	p03.png	옳은 형성 진술 선택; 정형 개념 확인; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형7	CH-01	p03.png	멘델레예프 설명 학생 선택; 기존 CH-01 안의 역사 식별 하위형; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형8	CH-01	p03.png	기호를 확정하여 보기 판단; 조건 연립 2단계; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형9	CH-02	p03.png	원소 성질·등전자 판정; 껍질·원자가전자 동시 판독; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형10	CH-02	p04.png	중성원자 복원과 결합비 판정; 전하 역산 후 중성 조건; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형11	CH-03	p04.png	새 조합 화합물 성질 추론; 모형에서 정체 추론 후 새로운 조합 전이; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형12	CH-03	p04.png	전하·전도성·전자쌍 비교; 전하 중성+결합차수 비교; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형13	BI-01	p04.png	기와 결합 생성물 판정; 정형 구조 판독; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형14	BI-02	p05.png	상보성으로 기호·비율 판정; 상보 조건과 분수식 연립; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형15	BI-04	p05.png	구성 단계의 명칭 판정; 기존 BI-04의 조직화 수준 하위형; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형16	BI-04	p05.png	정체·막·에너지 전환 판단; 정형 기능 대응; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형17	BI-05	p05.png	산소·나트륨 및 에너지 여부 판단; 경로와 농도경사 결합; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형18	BI-05	p06.png	질량 부호·등장구간·삼투압 추론; 실험표와 세포상태 연결; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형19	MC-01	p06.png	중력 개념 합답; 정형 개념; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형20	MC-01	p06.png	중력 영향 사례 합답; 생명 사례 적용 하위형; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형21	MC-01	p06.png	공기저항·낙하 설명; 조건 통제+현상 연결; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형22	MC-01	p06.png	자유낙하 그래프 선택; 표현 선택; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형23	MC-02	p07.png	가속 방향·거리 배율 판단; 성분 분해; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	선택형24	MC-02	p07.png	초속도·시간·연직속도 비교; 격자 비율과 제곱근 척도; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	서술형1	NEW-후보:허블관계	p07.png	우주나이 비교 및 틀린 대화 수정; 기울기 역수+관측자 변경; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	서술형2	CH-04	p08.png	기체·반응식·액성 근거 서술; 실험→반응식→설명; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	서술형3	BI-02	p08.png	같은4요소로 핵산 설명; 대응 틀 전이; 메인루프 gpt-6-astra proposal	high	main-loop
+2026-10-08	classify	서술형4	MC-02	p08.png	힘·시간·거리 순차 서술; 정형 성분분해 계산; 메인루프 gpt-6-astra proposal	high	main-loop

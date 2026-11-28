@@ -1,0 +1,971 @@
+{
+  "expected": [
+    [
+      "EX-english-20242M",
+      "선택형 1"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 2"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 3"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 4"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 5"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 6"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 7"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 8"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 9"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 10"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 11"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 12"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 13"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 14"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 15"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 16"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 17"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 18"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 19"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 20"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 21"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 22"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 23"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 24"
+    ],
+    [
+      "EX-english-20242M",
+      "서답형 1"
+    ],
+    [
+      "EX-english-20242M",
+      "서답형 2"
+    ],
+    [
+      "EX-english-20242M",
+      "서답형 3"
+    ],
+    [
+      "EX-english-20242M",
+      "서답형 4"
+    ],
+    [
+      "EX-english-20242M",
+      "서답형 5"
+    ],
+    [
+      "EX-english-20242M",
+      "서답형 6"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 1"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 2"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 3"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 4"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 5"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 6"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 7"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 8"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 9"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 10"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 11"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 12"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 13"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 14"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 15"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 16"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 17"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 18"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 19"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 20"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 21"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 22"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 23"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 24"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 25"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 26"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 27"
+    ],
+    [
+      "EX-english-20252M",
+      "서답형 1"
+    ],
+    [
+      "EX-english-20252M",
+      "서답형 2"
+    ],
+    [
+      "EX-english-20252M",
+      "서답형 3"
+    ],
+    [
+      "EX-english-20252M",
+      "서답형 4"
+    ],
+    [
+      "EX-english-20252M",
+      "서답형 5"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 1"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 2"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 3"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 4"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 5"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 6"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 7"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 8"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 9"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 10"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 11"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 12"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 13"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 14"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 15"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 16"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 17"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 18"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 19"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 20"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 21"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 22"
+    ],
+    [
+      "EX-english-20261M",
+      "서술형 1"
+    ],
+    [
+      "EX-english-20261M",
+      "서술형 2"
+    ],
+    [
+      "EX-english-20261M",
+      "서술형 3"
+    ],
+    [
+      "EX-english-20261M",
+      "서술형 4"
+    ],
+    [
+      "EX-english-20261M",
+      "서술형 5"
+    ],
+    [
+      "EX-english-20261M",
+      "서술형 6"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 1"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 2"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 3"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 4"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 5"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 6"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 7"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 8"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 9"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 10"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 11"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 12"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 13"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 14"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 15"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 16"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 17"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 18"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 19"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 20"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 21"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 22"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 23"
+    ],
+    [
+      "EX-english-20261F",
+      "단답형 1"
+    ],
+    [
+      "EX-english-20261F",
+      "단답형 2"
+    ],
+    [
+      "EX-english-20261F",
+      "단답형 4"
+    ],
+    [
+      "EX-english-20261F",
+      "단답형 5"
+    ],
+    [
+      "EX-english-20261F",
+      "단답형 6"
+    ],
+    [
+      "EX-english-20261F",
+      "단답형 7"
+    ]
+  ],
+  "observed": [
+    [
+      "EX-english-20242M",
+      "선택형 1"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 2"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 3"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 4"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 5"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 6"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 7"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 8"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 9"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 10"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 11"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 12"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 13"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 14"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 15"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 16"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 17"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 18"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 19"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 20"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 21"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 22"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 23"
+    ],
+    [
+      "EX-english-20242M",
+      "서답형 1"
+    ],
+    [
+      "EX-english-20242M",
+      "서답형 2"
+    ],
+    [
+      "EX-english-20242M",
+      "서답형 3"
+    ],
+    [
+      "EX-english-20242M",
+      "서답형 4"
+    ],
+    [
+      "EX-english-20242M",
+      "서답형 6"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 2"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 3"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 4"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 5"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 6"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 7"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 8"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 9"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 11"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 12"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 13"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 14"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 15"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 16"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 17"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 18"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 19"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 20"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 21"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 22"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 23"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 24"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 25"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 26"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 27"
+    ],
+    [
+      "EX-english-20252M",
+      "서답형 1"
+    ],
+    [
+      "EX-english-20252M",
+      "서답형 3"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 1"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 2"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 3"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 4"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 5"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 6"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 7"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 8"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 9"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 10"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 11"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 12"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 13"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 14"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 15"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 16"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 17"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 18"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 19"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 20"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 21"
+    ],
+    [
+      "EX-english-20261M",
+      "선택형 22"
+    ],
+    [
+      "EX-english-20261M",
+      "서술형 2"
+    ],
+    [
+      "EX-english-20261M",
+      "서술형 4"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 1"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 2"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 3"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 4"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 5"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 6"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 7"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 8"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 9"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 10"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 11"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 12"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 13"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 14"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 15"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 16"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 17"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 19"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 20"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 21"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 22"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 23"
+    ],
+    [
+      "EX-english-20261F",
+      "단답형 1"
+    ],
+    [
+      "EX-english-20261F",
+      "단답형 2"
+    ],
+    [
+      "EX-english-20261F",
+      "단답형 4"
+    ],
+    [
+      "EX-english-20261F",
+      "단답형 5"
+    ],
+    [
+      "EX-english-20261F",
+      "단답형 6"
+    ],
+    [
+      "EX-english-20242M",
+      "선택형 24"
+    ],
+    [
+      "EX-english-20242M",
+      "서답형 5"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 1"
+    ],
+    [
+      "EX-english-20252M",
+      "선택형 10"
+    ],
+    [
+      "EX-english-20252M",
+      "서답형 2"
+    ],
+    [
+      "EX-english-20252M",
+      "서답형 4"
+    ],
+    [
+      "EX-english-20252M",
+      "서답형 5"
+    ],
+    [
+      "EX-english-20261M",
+      "서술형 1"
+    ],
+    [
+      "EX-english-20261M",
+      "서술형 3"
+    ],
+    [
+      "EX-english-20261M",
+      "서술형 5"
+    ],
+    [
+      "EX-english-20261M",
+      "서술형 6"
+    ],
+    [
+      "EX-english-20261F",
+      "선택형 18"
+    ],
+    [
+      "EX-english-20261F",
+      "단답형 7"
+    ]
+  ],
+  "duplicate": [],
+  "missing": [],
+  "extra": [],
+  "citation_mismatch": [],
+  "applied": 119,
+  "unassigned": [
+    {
+      "corpus_id": "EX-english-20261F",
+      "item_id": "단답형 3",
+      "reason": "new candidate; no forced canonical type"
+    }
+  ],
+  "warnings": []
+}

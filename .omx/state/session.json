@@ -1,0 +1,14 @@
+{
+  "session_id": "01a22269-5c03-7a12-9e16-7492af85f67a",
+  "native_session_id": "01a22269-5c03-7a12-9e16-7492af85f67a",
+  "started_at": "2026-11-28T13:48:01.981Z",
+  "cwd": "C:\\dev\\study",
+  "state_root": "C:\\dev\\study\\.omx\\state",
+  "pid": 18932,
+  "platform": "win32",
+  "identity_schema_version": 2,
+  "process_identity": {
+    "platform": "win32",
+    "birth": "134403259319612774"
+  }
+}

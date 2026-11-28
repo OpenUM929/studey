@@ -1,0 +1,27 @@
+[
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 192,
+    "text": "| 72 | 1학년2학기_중간_한국사.pdf (origin_data/EX-history-20262M/) | 2026-2중간-한국사 | PDF스캔(고사원안 추정) | 정제완료(부분) | | 261014 intake: 렌더 8장·전사 12부분/BLOCKED 19. 감사 PASS(BLOCKED 19). vision 미검증(사용자 지시 로컬 OCR). |"
+  },
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 199,
+    "text": "| 79 | 1학년2학기_중간_한국사.pdf (origin_data/EX-history-20262M/) | 2026-2중간-한국사 | PDF스캔(학생 풀이본) | 정제완료(전수) | | 261014 재검증(r2): BLOCKED 19→0, 잔류 미확정 11. variant master→student. #72 정정. |"
+  },
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 203,
+    "text": "| 83 | 1학년2학기_중간_한국사.pdf (origin_data/EX-history-20262M/) | 2026-2중간-역사 | PDF스캔(학생 풀이본) | 정제완료(판정종결) | | 261014 판정종결: 사용자 판정 20건 + 무판정적용 2건. 그래프 수치·Q3 선택지 확정. 잔류 0. 증거 output/261015/resolved.json(83건) + 판정표 pending 0. |"
+  },
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 210,
+    "text": "| 90 | EX-history-20262M 31문항(선택24+서답7) | 2026-2중간-역사 | PDF스캔(학생 풀이본) | 1차분류완료(제안) | | 261014 wave: wave 3/6 — output/261014/261014_06. Tier 전부 제안(§0 잠정). |"
+  },
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 216,
+    "text": "- EX-math2-20262M 23 · EX-science-20262M 28 · EX-history-20262M 31 · EX-english-20262M 26 · EX-korean-20262M 36 · EX-info-20262M 25 · EX-korean-20261F 36 = 205/205문항: 1차 분류(output/261014/261014_03~09, #87~93) → 사용자 승인 261018(analysis/rev/261018_2M_wave_assignment_decisions.md D1·D2·D4) → output/261018/apply_261018.py: 출제 빈도 보강 · 검증(부교재)→검증 9종(SM2-06·11·13·16·17·22·28·30, IN-22) · 정보 선택15·단답4 IN-08→NEW-IN-a 재배정 · 신규 후보 NEW-IN-f·g·h(ID 미발부). 변형 축 확장 8건 보류(D3). 과학 단답 번호는 261015 정정 번호(단답1 ER-06·단답2 NEW-SC-x·단답3 NEW-SC-o)."
+  }
+]

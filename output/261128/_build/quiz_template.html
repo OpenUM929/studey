@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>정보 기말고사 대비 문제은행 — 풀이 (__N__문항)</title>
+<style>
+:root { --ok:#1a7f37; --okbg:#e6f4ea; --no:#c62828; --nobg:#fdecea; --line:#d0d7de; --muted:#57606a; --acc:#0b5cad; }
+* { box-sizing: border-box; }
+body { margin:0; font-family:'Malgun Gothic','Apple SD Gothic Neo',sans-serif; font-size:15px; line-height:1.6; background:#f6f8fa; color:#1f2328; }
+header { position:sticky; top:0; z-index:5; background:#fff; border-bottom:1px solid var(--line); padding:10px 16px; }
+header h1 { font-size:17px; margin:0 0 8px; }
+.bar { display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; font-size:14px; }
+.bar select, .bar button { font:inherit; padding:3px 8px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; }
+.bar label { white-space:nowrap; cursor:pointer; }
+.stat { margin-left:auto; font-weight:bold; }
+.stat .ok { color:var(--ok); } .stat .no { color:var(--no); }
+main { max-width:860px; margin:0 auto; padding:14px; }
+.info { color:var(--muted); font-size:13px; margin:4px 2px 12px; }
+.card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin:0 0 14px; }
+.card.correct { border-left:5px solid var(--ok); } .card.wrong { border-left:5px solid var(--no); }
+.meta { font-size:12.5px; color:var(--muted); margin-bottom:6px; display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+.badge { border:1px solid var(--line); border-radius:10px; padding:0 7px; background:#f6f8fa; }
+.b-261128 { background:#e8f0fe; border-color:#9ab8ee; } .b-261127 { background:#fff4e0; border-color:#e5c07b; }
+.t-최고 { background:#fdecea; border-color:#e8a6a6; } .t-심화 { background:#fff4e0; border-color:#e5c07b; }
+.q { font-weight:bold; margin:0 0 8px; white-space:pre-wrap; }
+.box { border:1px solid #888; border-radius:4px; padding:6px 10px; margin:6px 0; white-space:pre-wrap; background:#fcfcfc; }
+.text { white-space:pre-wrap; margin:6px 0; }
+pre { font-family:Consolas,'D2Coding',monospace; font-size:13.5px; background:#f6f8fa; border:1px solid var(--line); border-radius:6px; padding:8px 10px; margin:6px 0; overflow-x:auto; white-space:pre; }
+.choices { display:flex; flex-direction:column; gap:5px; margin-top:8px; }
+.choices button { text-align:left; font:inherit; padding:6px 10px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; white-space:pre-wrap; }
+.choices button:hover:not(:disabled) { background:#f0f6ff; border-color:#9ab8ee; }
+.choices button:disabled { cursor:default; color:#1f2328; }
+.choices button.right { background:var(--okbg); border-color:var(--ok); font-weight:bold; }
+.choices button.picked-wrong { background:var(--nobg); border-color:var(--no); text-decoration:line-through; }
+.acts { margin-top:8px; display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+.acts button { font:inherit; font-size:13.5px; padding:3px 10px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; }
+.acts .show { background:var(--acc); color:#fff; border-color:var(--acc); }
+.acts .selfok { color:var(--ok); border-color:var(--ok); } .acts .selfno { color:var(--no); border-color:var(--no); }
+.res { margin-top:10px; padding:8px 12px; border-radius:6px; background:#f6f8fa; border:1px solid var(--line); }
+.res .verdict { font-weight:bold; }
+.res .verdict.ok { color:var(--ok); } .res .verdict.no { color:var(--no); }
+.res .ans { background:#fff; border:1px solid var(--line); border-radius:4px; padding:1px 6px; white-space:pre-wrap; }
+.res .src { color:var(--muted); font-size:12.5px; margin-top:4px; }
+.pager { display:flex; justify-content:center; gap:6px; flex-wrap:wrap; margin:10px 0 30px; }
+.pager button { font:inherit; min-width:36px; padding:3px 8px; border:1px solid var(--line); border-radius:6px; background:#fff; cursor:pointer; }
+.pager button.cur { background:var(--acc); color:#fff; border-color:var(--acc); }
+.empty { text-align:center; color:var(--muted); padding:40px 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>정보 기말고사 대비 문제은행 — 풀이 (__N__문항 · 신규 261128 __NEW__ + 기존 261127 __OLD__)</h1>
+  <div class="bar">
+    <select id="fBank"><option value="">은행: 전체</option><option value="261128">신규 261128 (__NEW__)</option><option value="261127">기존 261127 (__OLD__)</option></select>
+    <select id="fUnit"></select>
+    <select id="fTier"><option value="">난이도: 전체</option><option>기본</option><option>표준</option><option>심화</option><option>최고</option></select>
+    <select id="fForm"><option value="">형식: 전체</option><option value="선택">객관식(선택형)</option><option value="단답">주관식(단답형)</option></select>
+    <select id="fState"><option value="">상태: 전체</option><option value="new">안 푼 문항</option><option value="wrong">틀린 문항</option><option value="right">맞힌 문항</option></select>
+    <label title="객관식 선지 배치를 매번 무작위로 바꿉니다"><input type="checkbox" id="fMix" checked> 선지 섞기</label>
+    <label><input type="checkbox" id="fShuffle"> 문항 순서 섞기</label>
+    <button id="btnReset" title="모든 풀이 기록 지우기">기록 초기화</button>
+    <span class="stat" id="stat"></span>
+  </div>
+</header>
+<main>
+  <div class="info" id="info"></div>
+  <div id="list"></div>
+  <div class="pager" id="pager"></div>
+</main>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+(function () {
+  const DATA = JSON.parse(document.getElementById('data').textContent);
+  const CIRC = '①②③④⑤';
+  const KEY = 'info-bank-261128-quiz-v1';
+  const PER = 20;
+  let rec = {};
+  try { rec = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { rec = {}; }
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(rec)); } catch (e) {} };
+  const key = it => it.bank + ':' + it.id;
+  const unitTitle = {};
+  DATA.units.forEach(u => unitTitle[u.bank + ':' + u.code] = u.title);
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  let page = 0, order = null, perms = {};
+  const MIXKEY = KEY + ':mix';
+  if (localStorage.getItem(MIXKEY) === '0') $('fMix').checked = false;
+  const ID5 = [0, 1, 2, 3, 4];
+  // 선지 배치: perm[표시 위치] = 원래 선지 번호(0부터). 답한 문항은 기록된 배치를 그대로 쓴다.
+  function permOf(it) {
+    const k = key(it), r = rec[k];
+    if (r) return r.perm || ID5;
+    if (!$('fMix').checked) return ID5;
+    if (!perms[k]) {
+      const p = ID5.slice();
+      for (let i = 4; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [p[i], p[j]] = [p[j], p[i]]; }
+      perms[k] = p;
+    }
+    return perms[k];
+  }
+  // 해설 속 선지 번호를 표시 배치로 바꾸고 조사를 맞춘다(①·③은 받침 있음).
+  function remapExp(text, perm) {
+    let t = text.replace(/[①②③④⑤]/g, c => CIRC[perm.indexOf(CIRC.indexOf(c))]);
+    const pairs = [['은', '는'], ['이', '가'], ['을', '를'], ['과', '와']];
+    return t.replace(/([①②③④⑤])(은|는|이|가|을|를|과|와)(?=[\s.,·)]|$)/g, (m, d, q) => {
+      const pr = pairs.find(x => x.includes(q)); return d + (('①③'.includes(d)) ? pr[0] : pr[1]);
+    });
+  }
+
+  function fillUnits() {
+    const bank = $('fBank').value, sel = $('fUnit'), prev = sel.value;
+    let h = '<option value="">단원: 전체</option>';
+    for (const b of ['261128', '261127']) {
+      if (bank && bank !== b) continue;
+      h += `<optgroup label="${b === '261128' ? '신규 261128' : '기존 261127'}">`;
+      DATA.units.filter(u => u.bank === b).forEach(u => {
+        const label = (b === '261127' ? u.code.slice(1) : u.code) + '. ' + u.title.split(' — ')[0];
+        h += `<option value="${b}:${u.code}">${esc(label)}</option>`;
+      });
+      h += '</optgroup>';
+    }
+    sel.innerHTML = h;
+    if ([...sel.options].some(o => o.value === prev)) sel.value = prev;
+  }
+
+  function filtered() {
+    const b = $('fBank').value, u = $('fUnit').value, t = $('fTier').value, f = $('fForm').value, s = $('fState').value;
+    let arr = DATA.items.filter(it => (!b || it.bank === b) && (!u || it.bank + ':' + it.unit === u) && (!t || it.tier === t) && (!f || it.form === f)
+      && (!s || (s === 'new' ? !rec[key(it)] : rec[key(it)] && rec[key(it)].ok === (s === 'right'))));
+    if ($('fShuffle').checked) {
+      if (!order) { order = {}; DATA.items.forEach(it => order[key(it)] = Math.random()); }
+      arr = arr.slice().sort((x, y) => order[key(x)] - order[key(y)]);
+    }
+    return arr;
+  }
+
+  function stat() {
+    let done = 0, ok = 0;
+    for (const k in rec) { done++; if (rec[k].ok) ok++; }
+    $('stat').innerHTML = `푼 문항 ${done} / ${DATA.items.length} · <span class="ok">맞힘 ${ok}</span> · <span class="no">틀림 ${done - ok}</span>`;
+  }
+
+  function resultHtml(it, r) {
+    const perm = it.form === '선택' ? permOf(it) : ID5;
+    const ansTxt = it.form === '선택' ? `${CIRC[perm.indexOf(it.ans - 1)]} ${esc(it.ch[it.ans - 1])}` : esc(it.ans);
+    const exp = it.form === '선택' ? remapExp(it.exp, perm) : it.exp;
+    let v = '';
+    if (it.form === '선택' && r) v = r.ok ? '<span class="verdict ok">정답입니다!</span> ' : `<span class="verdict no">오답입니다.</span> (고른 답: ${CIRC[perm.indexOf(r.pick - 1)]}) `;
+    if (it.form === '단답' && r) v = r.ok ? '<span class="verdict ok">맞힘으로 기록</span> ' : '<span class="verdict no">틀림으로 기록</span> ';
+    return `<div class="res">${v}<div>정답: <span class="ans">${ansTxt}</span></div><div style="margin-top:4px">해설: ${esc(exp)}</div><div class="src">근거: ${esc(it.src)}</div></div>`;
+  }
+
+  function card(it) {
+    const k = key(it), r = rec[k];
+    const el = document.createElement('div');
+    el.className = 'card' + (r ? (r.ok ? ' correct' : ' wrong') : '');
+    const unitName = unitTitle[it.bank + ':' + it.unit].split(' — ')[0];
+    let h = `<div class="meta"><span class="badge b-${it.bank}">${it.bank === '261128' ? '신규' : '기존'} ${esc(it.id)}</span>`
+      + `<span class="badge t-${it.tier}">${esc(it.tier)}</span><span class="badge">${esc(it.kind)}</span><span>${esc(unitName)}</span></div>`;
+    h += `<p class="q">${esc(it.q)}</p>`;
+    for (const [kind, v] of it.blocks) h += kind === 'code' ? `<pre>${esc(v)}</pre>` : `<div class="${kind}">${esc(v)}</div>`;
+    if (it.form === '선택') {
+      const perm = permOf(it);
+      h += '<div class="choices">' + perm.map((o, d) => {
+        let cls = '';
+        if (r) { if (o + 1 === it.ans) cls = 'right'; else if (o + 1 === r.pick) cls = 'picked-wrong'; }
+        return `<button data-i="${o + 1}" class="${cls}" ${r ? 'disabled' : ''}>${CIRC[d]} ${esc(it.ch[o])}</button>`;
+      }).join('') + '</div>';
+      if (r) h += resultHtml(it, r) + '<div class="acts"><button class="retry">다시 풀기</button></div>';
+    } else {
+      h += r ? '<div class="slot"></div><div class="acts"><button class="retry">다시 풀기</button></div>'
+             : '<div class="acts"><button class="show">정답 보기</button></div><div class="slot"></div>';
+    }
+    el.innerHTML = h;
+    if (it.form === '단답' && r) el.querySelector('.slot').innerHTML = resultHtml(it, r);
+    el.addEventListener('click', ev => {
+      const b = ev.target.closest('button');
+      if (!b) return;
+      if (b.dataset.i) {
+        const pick = +b.dataset.i;
+        rec[k] = { ok: pick === it.ans, pick, perm: permOf(it).slice() }; save(); stat(); el.replaceWith(card(it));
+      } else if (b.classList.contains('retry')) {
+        delete rec[k]; delete perms[k]; save(); stat(); el.replaceWith(card(it));
+      } else if (b.classList.contains('show')) {
+        el.querySelector('.slot').innerHTML = resultHtml(it, null)
+          + '<div class="acts"><span>내 답은?</span><button class="selfok">맞혔다</button><button class="selfno">틀렸다</button></div>';
+        b.remove();
+      } else if (b.classList.contains('selfok') || b.classList.contains('selfno')) {
+        rec[k] = { ok: b.classList.contains('selfok') }; save(); stat(); el.replaceWith(card(it));
+      }
+    });
+    return el;
+  }
+
+  function render() {
+    const arr = filtered(), pages = Math.max(1, Math.ceil(arr.length / PER));
+    if (page >= pages) page = pages - 1;
+    const list = $('list'); list.innerHTML = '';
+    if (!arr.length) list.innerHTML = '<div class="empty">조건에 맞는 문항이 없습니다.</div>';
+    arr.slice(page * PER, page * PER + PER).forEach(it => list.appendChild(card(it)));
+    $('info').textContent = `조건에 맞는 문항 ${arr.length}개 · ${page + 1}/${pages}쪽 (쪽당 ${PER}문항). 객관식은 답을 누르면 바로 채점되고(선지 배치는 매번 무작위), 주관식은 '정답 보기'를 누른 뒤 스스로 맞힘/틀림을 기록합니다. 기록은 이 브라우저에 저장됩니다.`;
+    let ph = '';
+    for (let i = 0; i < pages; i++) ph += `<button data-p="${i}" class="${i === page ? 'cur' : ''}">${i + 1}</button>`;
+    $('pager').innerHTML = pages > 1 ? ph : '';
+    stat();
+  }
+
+  $('pager').addEventListener('click', ev => { const b = ev.target.closest('button'); if (!b) return; page = +b.dataset.p; render(); window.scrollTo(0, 0); });
+  ['fUnit', 'fTier', 'fForm', 'fState'].forEach(id => $(id).addEventListener('change', () => { page = 0; render(); }));
+  $('fBank').addEventListener('change', () => { fillUnits(); page = 0; render(); });
+  $('fMix').addEventListener('change', () => { perms = {}; try { localStorage.setItem(MIXKEY, $('fMix').checked ? '1' : '0'); } catch (e) {} render(); });
+  $('fShuffle').addEventListener('change', () => { order = null; page = 0; render(); });
+  $('btnReset').addEventListener('click', () => { if (confirm('모든 풀이 기록을 지울까요?')) { rec = {}; save(); render(); } });
+  fillUnits(); render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+﻿id: EX-info-20252M
+title: "2025_2학기_중간_1학년_정보_고사원안.hwp"
+grade: 1
+exam_code: "2025-2M"
+variant: master
+pages: 4
+items: 25
+render_dpi: 184  # 제공 PNG 1518x2150 실측, A4 가정 환산 (260914 ingest)
+render_tool: "사용자 제공 PNG ingest (외부 렌더, 1518x2150)"
+transcribed_at: 2026-08-27
+method: "hwp2md.py HWP text extraction + Codex/OMX verbatim transcription + bindata image inspection"
+confidence: high
+answer_key: "2학기 중간고사 정답 - 1학년.pdf"
+catalog_ref: null

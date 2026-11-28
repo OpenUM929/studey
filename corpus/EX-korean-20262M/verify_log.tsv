@@ -1,0 +1,93 @@
+date	step	target	decision	evidence	reason	confidence	actor
+2026-10-14	transcribe	p01(표지)	transcribed	p01	인쇄 선언(총 11쪽·선택형30·서답형6)·비율 30/30/40·유의사항 전부 확인. 학교명 파편이나 상산고 추정	high	refiner-ai
+2026-10-14	transcribe	p02(1쪽)	unreadable	p02	OCR 100행 전부 한자·파편으로 손상. 작품·문항 경계·발문·선택지 복원 불가 — 선택형 1·2번 추정 전체 BLOCKED	high	refiner-ai
+2026-10-14	transcribe	3번	transcribed	p03	발문·(3점)·속미인곡 보기·선택지 5개 확인. 일부 어구 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	4번	transcribed	p03	발문·배점(2.3점 추정)·선택지 5개 확인. 공간 기호·일부 어구 파편은 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	5번	transcribed	p03	발문·(3점)·선택지 4개 확인. 선택지 ⑤ 미검출, 일부 어구 파편은 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	5번 선택지⑤	unreadable	p03	선택지 ⑤ OCR 미검출. 인쇄 누락인지 인식 실패인지 확정 불가	high	refiner-ai
+2026-10-14	transcribe	6번	transcribed	p03	유리창 보기 전문·선택지 5개 확인. (가) 본문·발문 앞부분 소실, 배점은 위치상 3.3점 추정	medium	refiner-ai
+2026-10-14	transcribe	6번 (가)·배점	unreadable	p03	(가) 작품 본문·발문 앞부분 OCR 미검출, 배점 귀속 미확정	high	refiner-ai
+2026-10-14	transcribe	7번	transcribed	p03	발문·(3점)·정철 보기·선택지 5개 확인. 일부 어구 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	p04(3쪽)	unreadable	p04	OCR 79행 전부 고전산문 파편으로 손상. 작품·문항 경계·문면 복원 불가 — 선택형 8·9번 추정 전체 BLOCKED	high	refiner-ai
+2026-10-14	transcribe	춘향전 (다)(라)	transcribed	p05	(다)(라) 발췌 대부분 확인. 한자음·일부 어구 파편은 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	10번	transcribed	p05	발문·(2.1점)·선택지 5개 확인	medium	refiner-ai
+2026-10-14	transcribe	11번	transcribed	p05	발문·(2.3점)·선택지 5개 확인. 일부 어구 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	12번	transcribed	p05	발문 뒷부분·(2.5점)·선택지 5개 확인. 발문 앞부분 소실	medium	refiner-ai
+2026-10-14	transcribe	13번	transcribed	p05	발문·(2.8점)·보기 전문·선택지 5개 확인. 일부 어구 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	14번	transcribed	p05	발문·(2.6점)·선택지 5개 확인. 일부 어구 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	p06(5쪽)	unreadable	p06	OCR 88행 전부 현대시 파편으로 손상. 작품·문항 경계·문면 복원 불가 — 선택형 15~18번 추정 전체 BLOCKED	high	refiner-ai
+2026-10-14	transcribe	19번	transcribed	p07	선택지 5개 확인. 윗글(p06) 미확보·배점 OCR 파편이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	19번 윗글·배점	unreadable	p07	윗글 p06에서 미확보, 배점 "(2丕점)" 원문 확정 불가	high	refiner-ai
+2026-10-14	transcribe	20번	transcribed	p07	선택지 5개 확인. 윗글(p06) 미확보·배점 OCR 파편이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	20번 윗글·배점	unreadable	p07	윗글 p06에서 미확보, 배점 "(2그점)" 원문 확정 불가	high	refiner-ai
+2026-10-14	transcribe	단답형4	transcribed	p07	발문·각 2점·(1)(2) 답란 확인. 답 파편은 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	21~24 지문	transcribed	p07~p09	현대소설 지문 §2-a 적용: 전문 생략, 이미지 링크 3장 + 구조 사실(3쪽 분량·첫/끝 5어) + 지시문 원문	medium	refiner-ai
+2026-10-14	transcribe	p08(7쪽)	unreadable	p08	OCR 99행 전부 현대산문 파편. 문항 경계·문면 복원 불가 — 선택형 21·22번 추정 전체 BLOCKED	high	refiner-ai
+2026-10-14	transcribe	23번	transcribed	p09	발문·(3점)·선택지 5개 확인. [A][B] 기호 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	24번	transcribed	p09	발문·(2.2점)·정답 2개 표기·보기 전문·선택지 5개 확인. 일부 어구 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	단답형5	transcribed	p09	발문·각 1점·보기 전문 확인. 일부 어구 추정 표기, 답란 파편	medium	refiner-ai
+2026-10-14	transcribe	25~30 지문	transcribed	p09~p11	현대소설 지문 §2-a 적용: 전문 생략, 이미지 링크 3장 + 구조 사실 + 지시문 원문	medium	refiner-ai
+2026-10-14	transcribe	p10(9쪽)	unreadable	p10	OCR 108행 전부 현대산문 파편. §2-a 대상 지문 계속이므로 전문 복원 불요하나 문단 경계 미확정	medium	refiner-ai
+2026-10-14	transcribe	25번	transcribed	p11	발문·(2.6점)·선택지 5개 확인	medium	refiner-ai
+2026-10-14	transcribe	26번	transcribed	p11	발문·(2.7점)·보기 전문·선택지 5개 확인. 일부 어구 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	27번	transcribed	p11	발문·(2.8점)·선택지 5개 확인. 일부 어구 파편은 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	28번	transcribed	p11	발문·(2.7점)·선택지 5개 확인	medium	refiner-ai
+2026-10-14	transcribe	29번	transcribed	p11	발문·(2.3점)·선택지 5개 확인. 일부 어구 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	p12(11쪽)	unreadable	p12	OCR 45행 전부 파편으로 손상. 문항 경계·번호·문면 복원 불가 — 선택형 30번·서답형 잔여 추정 전체 BLOCKED	high	refiner-ai
+2026-10-14	transcribe	단답형1~3	unreadable	p04·p06·p08·p12 추정	미검출. 파편 페이지 중 존재 추정되나 번호·문면 복원 불가 — 전체 BLOCKED	high	refiner-ai
+2026-10-14	transcribe	전사 방식	corrected	p01~p12	로컬 OCR(Windows OCR ko, upright 240dpi) + 현 세션 모델 조립, vision 미검증. 사용자 명시 지시(261014) MODEL_MODE_POLICY §2(c) 예외. 현대산문 2건 §2-a 적용	medium	refiner-ai
+2026-10-14	reorient	p02/p04/p06/p08/p10/p12	corrected	p02/p04/p06/p08/p10/p12	짝수면(양면 스캔 뒷면) 180도 뒤집힘 확인: vision 실물 판독 + OCR 한글량 대조. PIL 180도 회전 저장. 구 기록 90도 회전 보정은 오판이므로 정정	high	refiner-ai
+2026-10-14	transcribe	p02(1쪽/1-9)	transcribed	p02	OCR 복원. 제망매가/속미인곡 전문 + Q1/Q2 발문/선택지 확보, Q1 4/5번/Q2 2/5번 미확정로 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	p04(3쪽/8-9/단답형1-2)	transcribed	p04	OCR 복원. Q8/Q9/단답형1/2 발문/보기 확보, Q8 선택지 일부 미확정로 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	p05(4쪽/춘향전/10-14)	transcribed	p05	vision 직접 판독. 춘향 (다)(라) + 10-14번 발문/보기/선택지/배점 확보. 학생 표식 관찰	medium	refiner-ai
+2026-10-14	transcribe	p06(5쪽/15-18)	transcribed	p06	OCR 복원. Q15/단답형3/수라 Q16-18 발문 확보, 16번 3/5번/17/18번 선택지 미확정로 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	p08(7쪽/21-22)	transcribed	p08	OCR 복원. Q21/Q22 발문 확보, 21번 3/4번/22번 3번 미확정로 unreadable(아래 행). 지문 2-a	medium	refiner-ai
+2026-10-14	transcribe	p10(9쪽/지문)	transcribed	p10	OCR 복원. 강도 소설 중반부 2-a 생략. 문단 경계 미확정	medium	refiner-ai
+2026-10-14	transcribe	p11(10쪽/25-29)	transcribed	p11	vision 직접 판독. 25-29번 발문/보기/선택지/배점 확보. 27번 4번/29번 2번 미확정. 학생 표식/답메모 관찰	medium	refiner-ai
+2026-10-14	transcribe	p12(11쪽/30/단답형6)	transcribed	p12	OCR 복원. Q30/단답형6 발문/보기 확보, 30번 2번 미확정로 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	잔류 미확정	unreadable	p02/p04/p06/p08/p11/p12	위 12건. 이미지 대조 요망	medium	refiner-ai
+2026-10-14	transcribe	variant 판정	corrected	p05/p11	확인한 면 전면 필기구 풀이 흔적. 구 학생 필기 미검출 오판 정정. variant master에서 student로. ID는 유지(문면 동일)	high	refiner-ai
+2026-10-14	transcribe	scope	corrected	p01-p12	문항 귀속 전수 확보(선택형30+서답형6). scope partial에서 full로, BLOCKED 15에서 0으로. 현대산문 2건 2-a 유지. S3 분모=36 중 미확정 제외	medium	refiner-ai
+2026-10-14	adjudicate	사용자 판정2차 일괄적용(applied verbatim)	applied	fix 12건 p11:L254,p11:L244,p08:L198,p08:L193,p08:L192,p06:L171,p06:L168,p06:L165,p06:L163,p04:L81,p04:L79,p04:L78 / ok 0건  / 무판정 0건 	증거 output/261015/adjudication_261015_received2.json. 자사 주석토큰(⚠️/확인대기/vision복원[])만 제거, 본문은 verbatim.	medium	human(judge)+refiner-ai(recorder)
+2026-10-14	adjudicate	사용자 판정 종결	closed	전수	미확정 12건 전수 판정·verbatim 적용, 잔류 0. 판정표 pending 0/83. confidence medium 유지 — 후속 독립검증(맹목풀이) 후 재평가.	medium	human(judge)+refiner-ai(recorder)
+2026-10-14	classify	선택1	assigned	transcript L40-45+p02	K-07 제망매가어구	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택2	assigned	transcript L46-51+p02	K-07 시상전개	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택3	assigned	transcript L61+p03	K-07 형식+보기(stub)	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택4	assigned	transcript L62+p03	K-07 공간감상(stub)	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택5	assigned	transcript L63+p03	K-07 서사역할(stub)	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택6	assigned	transcript L64+p03	K-08 갈래복합(stub)	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택7	assigned	transcript L65+p03	K-07 감상부적절(stub)	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택8	assigned	transcript L74-81+p04	K-07 가치평가	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택9	assigned	transcript L82-87+p04	K-07 종합감상	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택10	assigned	transcript L111-116+p05	K-07 서술특징	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택11	assigned	transcript L117-122+p05	K-07 이해부적절	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택12	assigned	transcript L123-128+p05	K-07 판소리개입	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택13	assigned	transcript L129-136+p05	K-07 보기감상	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택14	assigned	transcript L137-142+p05	K-10 말하기방식	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택15	assigned	transcript L150-155+p06	K-07 결말효과	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택16	assigned	transcript L160-165+p06	K-05 시어시구	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택17	assigned	transcript L166-172+p06	K-05 제목감상	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택18	assigned	transcript L173-179+p06	K-05 감상부적절	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택19	assigned	transcript p07-image	K-05 표현특징(전사누락-실물근거)	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택20	assigned	transcript p07-image	K-05 시상전개(전사누락-실물근거)	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택21	assigned	transcript L197-202+p08	K-06 서술특징	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택22	assigned	transcript L203-208+p08	K-06 이해부적절	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택23	assigned	transcript p09-image	K-06 AB설명(stub)	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택24	assigned	transcript p09-image	K-06 감상부적절(stub)	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택25	assigned	transcript L239-244+p11	K-10 말하기방식	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택26	assigned	transcript L245-247+p11	K-06 감상부적절	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택27	assigned	transcript L248-253+p11	K-06 대처결과	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택28	assigned	transcript L254-259+p11	K-02 어휘설명	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택29	assigned	transcript L260-265+p11	K-06 추측이해	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택30	assigned	transcript L275-280+p12	K-06 대화발화	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답1	assigned	transcript L88-95+p04	K-07 시조형식	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답2	assigned	transcript L96-97+p04	K-07 장애물	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답3	assigned	transcript L156-157+p06	K-01 언어유희	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답4	assigned	transcript p07-image	K-02 방언풀이(전사누락-실물근거)	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답5	assigned	transcript p09-image	K-06 보기단어(stub)	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답6	assigned	transcript L281-285+p12	K-12 사전+기능	high	type-proposer(astra-only,main-loop)
+2026-10-14	reverify	19·20번+단답형4 transcript 누락	memo	실물 p06-p07 대조: 19번(표현 2.6점)·20번(시상 2.1점)·단답형4(방언 각2점) 확인, 분류에 반영. transcript 보완은 refiner-ai 소관으로 이관.	medium	type-proposer(astra-only,main-loop)
+2026-10-15	reverify	p03 3-7번 전문복원+배점	memo	실물 p03: 4번 2.3→2.8, 6번 배점 3.3 복원, 3·4·5·6·7번 전문 복원(학생 ③③②③○).	high	type-proposer(astra-only,main-loop)
+2026-10-15	reverify	19·20번+단답형4 복원	memo	실물 p06: 19번(표현 2.6점)20번(시상 2.1점)단답형4(방언 각2점) 복원.	high	type-proposer(astra-only,main-loop)
+2026-10-15	reverify	배점 standing	memo	4·6번 확정 후 선택 75.3+단답20=95.3, 약 4.7점 괴리 잔류. p02/p04/p05/p08/p11/p12 배점 독립검증에서 전수 대조 요망.	medium	type-proposer(astra-only,main-loop)
+2026-10-15	tier	전단위 Tier two-key 1차키	arbiter-conditional-pass	rev-arbiter(astra-only clean context): 단답16 T4→T3·역사선택22 T3→T2 정정, 나머지 유지. 사용자 키 대기. 증거 output/261015/tier_proposal_261015.md.	medium	type-proposer(astra-only,main-loop)

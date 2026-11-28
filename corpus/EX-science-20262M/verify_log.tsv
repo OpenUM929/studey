@@ -1,0 +1,83 @@
+date	step	target	decision	evidence	reason	confidence	actor
+2026-10-14	transcribe	p01(표지)	transcribed	p01	인쇄 선언(총 7쪽·선택형24·단답형4)·비율 30/30/40·유의사항 전부 확인. 수행평가 "4096"은 40% 오인 추정	high	refiner-ai
+2026-10-14	transcribe	p02(1면)	unreadable	p02	OCR 101행 전부 화학식·표 파편으로 손상. 문항 경계·발문·선택지 복원 불가 — 선택형 1~4번 추정 전체 BLOCKED	high	refiner-ai
+2026-10-14	transcribe	7번	transcribed	p03	코일·다이오드 자료·[4.3점]·보기 3개 확인. 문항번호 OCR 미표시(순서상 추정), 그림·선택지는 파편이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	7번 그림·선택지	unreadable	p03	그림 (가)(나)·축 파편, 선택지 번호·문면 복원 불가	high	refiner-ai
+2026-10-14	transcribe	8번	transcribed	p03	구리 산화환원 실험 (가)(나)·[3.5점 추정]·보기 확인. 화학식·선택지 파편은 추정 표기 및 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	8번 화학식·선택지	unreadable	p03	"2Cu+O2→2CuO", "CuO+CO→Cu+CO2" OCR 파편에서 복원 시도, 확정 불가. 선택지 문면 복원 불가	high	refiner-ai
+2026-10-14	transcribe	9번	transcribed	p03	열량계 실험 (가)(나)·A(s)/B(s) 조건 확인. 표 수치·발문·보기 뒤섞임이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	9번 표·발문·보기	unreadable	p03	표 수치 전부 소실, 발문이 산화제 문항과 뒤섞여 귀속 확정 불가	high	refiner-ai
+2026-10-14	transcribe	산화제 문항	transcribed	p03	(가)(나) 화학식 추정·[3.4점 추정]·선택지 5개 파편 확인. 번호 미표시, 식 확정 불가라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	산화제 문항 식·번호	unreadable	p03	(가) 식 전체 소실, 문항번호 OCR 미표시로 7~9번대 귀속 확정 불가	high	refiner-ai
+2026-10-14	transcribe	p04(3면)	unreadable	p04	OCR 92행 전부 화학식·표 파편으로 손상. 문항 경계·문면 복원 불가 — 선택형 10~12번 추정 전체 BLOCKED	high	refiner-ai
+2026-10-14	transcribe	13번	transcribed	p05	자연선택 실험 (가)~(마)·표두 확인. 표 수치·발문·보기 미검출이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	13번 표·발문	unreadable	p05	표1·표2 수치 셀 귀속 확정 불가, 발문·보기·선택지가 p05 하단 이후에서 미검출	high	refiner-ai
+2026-10-14	transcribe	14번	transcribed	p05	후추나방 탐구 (가)(나)·[3.7점]·보기 3개 확인. 그림·선택지는 파편이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	14번 그림·선택지	unreadable	p05	그림 영역 전체 소실, 선택지 문면 복원 불가	high	refiner-ai
+2026-10-14	transcribe	식물종 문항	transcribed	p05	표 자료·[3.8점]·보기 3개 확인. 번호 미표시, 표 수치·선택지는 파편이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	식물종 문항 표·번호·선택지	unreadable	p05	표 셀 귀속 확정 불가, 번호 미표시로 15번대 귀속 확정 불가, 선택지 문면 복원 불가	high	refiner-ai
+2026-10-14	transcribe	p06(5면)	unreadable	p06	OCR 82행 전부 파편으로 손상. 문항 경계·문면 복원 불가 — 선택형 15~18번 추정 전체 BLOCKED	high	refiner-ai
+2026-10-14	transcribe	19번	transcribed	p07	화석 설명 3개·[3.4점 추정]·보기 3개 확인. 보기 ㄱ 앞부분 소실, 선택지는 파편이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	19번 선택지	unreadable	p07	선택지 문면 복원 불가	high	refiner-ai
+2026-10-14	transcribe	20번	transcribed	p07	발문·[3.5점] 확인. 그래프 전체 소실, 보기 ㄱㄴ 앞부분 소실이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	20번 그래프·보기	unreadable	p07	그래프 축·곡선 전체 소실, 보기 ㄱㄴ 앞부분 소실	high	refiner-ai
+2026-10-14	transcribe	21번	transcribed	p07	발문 확인. 그림 전체 소실·발문·보기·선택지 미검출이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	21번 그림·후반부	unreadable	p07	"남세균/출현" 파편만 관측, 발문 후반·보기·선택지 미검출	high	refiner-ai
+2026-10-14	transcribe	22번	transcribed	p07	발문(뒷부분)·지층·화석 자료·선택지 3개 파편 확인. 그림 소실·발문 앞부분 소실이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	22번 그림·발문 앞부분	unreadable	p07	그림 전체 소실, 발문 앞부분("…은? [33점]") 소실	high	refiner-ai
+2026-10-14	transcribe	23번	transcribed	p07	발문·[4.0점]·보기 파편 확인. 그래프 소실·보기 대응 미확정이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	23번 그래프·보기 대응	unreadable	p07	그래프 전체 소실, 보기 항목 5개 파편의 ㄱㄴㄷ 대응 확정 불가	high	refiner-ai
+2026-10-14	transcribe	p08(7면)	unreadable	p08	OCR 61행 전부 파편으로 손상. 문항 경계·번호·문면 복원 불가 — 단답형 4문항 추정 전체 BLOCKED	high	refiner-ai
+2026-10-14	transcribe	전사 방식	corrected	p01~p08	로컬 OCR(Windows OCR ko, upright 240dpi) + 현 세션 모델 조립, vision 미검증. 사용자 명시 지시(261014) MODEL_MODE_POLICY §2(c) 예외. 모델명=현 세션 런타임 + Windows OCR ko	medium	refiner-ai
+2026-10-14	reorient	p02/p04/p06/p08	corrected	p02/p04/p06/p08	짝수면(양면 스캔 뒷면) 180도 뒤집힘 확인: vision 실물 판독 + OCR 한글량 대조. PIL 180도 회전 저장. 구 기록 90도 회전 보정은 오판이므로 정정	high	refiner-ai
+2026-10-14	transcribe	p02(1면/선택형1-4)	transcribed	p02	OCR 복원. 1-4번 발문/보기 확보, 그림/식/보기ㄱ/선택지 미확정로 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	p03(2면/선택형6/8/9/7)	transcribed	p03	vision 직접 판독. 코일/구리/열량계/환원 4문항/식/보기/선택지/배점 전수 확보. 학생 표식 관찰	high	refiner-ai
+2026-10-14	transcribe	p04(3면/선택형10-12)	transcribed	p04	vision 직접 판독. 금속 산화환원 3문항/식/표/보기/선택지/배점 전수 확보. 학생 표식 관찰	high	refiner-ai
+2026-10-14	transcribe	p05(4면/선택형13-15)	transcribed	p05	vision 직접 판독. 자연선택/후추나방/식물종 3문항/표/보기/선택지/배점 확보. 15번 3-E 수치 미확정. 학생 표식 관찰	medium	refiner-ai
+2026-10-14	transcribe	p06(5면/선택형16-18)	transcribed	p06	OCR 복원. 16-18번 발문 확보, 표/그림/보기 일부 미확정로 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	p08(7면/선택형24+단답형4)	transcribed	p08	OCR 복원. 24번/단답형1-4 발문/배점 확보, 단답형1 ㉣/단답형4 그림 미확정로 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	잔류 미확정	unreadable	p02/p06/p08	p02 식/보기ㄱ/선택지, p06 16번 표/보기ㄴ/선택지/17번 ㄱ/18번 ㄱ, 단답형1 ㉣/단답형4 그림/순서, 15번 3-E 수치. 이미지 대조 요망	medium	refiner-ai
+2026-10-14	transcribe	variant 판정	corrected	p03-p05	확인한 면 전면 필기구 풀이 흔적. 구 학생 필기 미검출 오판 정정. variant master에서 student로. ID는 유지(문면 동일)	high	refiner-ai
+2026-10-14	transcribe	scope	corrected	p01-p08	문항 귀속 전수 확보(선택형24+단답형4). scope partial에서 full로, BLOCKED 15에서 0으로. S3 분모=28 중 미확정 제외	medium	refiner-ai
+2026-10-14	adjudicate	사용자 판정2차 일괄적용(applied verbatim)	applied	fix 10건 p08:L277,p06:L244,p06:L228,p06:L219,p05:L205,p02:L64,p02:L58,p02:L41,p02:L40,p02:L35 / ok 1건 p08:L294 / 무판정 0건 	증거 output/261015/adjudication_261015_received2.json. 자사 주석토큰(⚠️/확인대기/vision복원[])만 제거, 본문은 verbatim.	medium	human(judge)+refiner-ai(recorder)
+2026-10-14	adjudicate	사용자 판정2차 일괄적용(applied verbatim)	applied	fix 8건 p08:L298,p08:L281,p06:L248,p06:L233,p06:L232,p06:L223,p05:L209,p02:L62 / ok 0건  / 무판정 0건 	증거 output/261015/adjudication_261015_received3.json. 자사 주석토큰(⚠️/확인대기/vision복원[])만 제거, 본문은 verbatim.	medium	human(judge)+refiner-ai(recorder)
+2026-10-14	adjudicate	사용자 판정 종결	closed	전수	미확정 19건 전수 판정·verbatim 적용, 잔류 0. 판정표 pending 0/83. confidence medium 유지 — 후속 독립검증(맹목풀이) 후 재평가.	medium	human(judge)+refiner-ai(recorder)
+2026-10-14	classify	선택1	assigned	transcript L32-37+p02	NEW-SC-f 에너지진술	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택2	assigned	transcript L39-46+p02	NEW-SC-i 핵융합질량결손(학생필기불일치)	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택3	assigned	transcript L48-54+p02	ER-05 탄소순환	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택4	assigned	transcript p02-image	NEW-SC-g 변인표(전사보기누락-실물근거)	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택5	assigned	transcript p02-image	NEW-SC-g 회전코일(전사번호누락-실물근거)	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택6	assigned	transcript L83-90+p03	NEW-SC-g Φ-t+역학	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택7	assigned	transcript L124-129+p03	NEW-SC-k 환원지목	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택8	assigned	transcript L93-105+p03	NEW-SC-k 탐구합답	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택9	assigned	transcript L107-122+p03	NEW-SC-x 열량계	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택10	assigned	transcript L137-150+p04	NEW-SC-m 이온수정량	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택11	assigned	transcript L152-159+p04	NEW-SC-l 이온모형	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택12	assigned	transcript L161-176+p04	NEW-SC-m 미지전하역산	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택13	assigned	transcript L186-200+p05	NEW-SC-n 모의실험(학생필기불일치)	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택14	assigned	transcript L202-211+p05	NEW-SC-n 후추나방	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택15	assigned	transcript L213-225+p05	NEW-SC-o 종다양성표	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택16	assigned	transcript L233-263+p06	NEW-SC-o AND게이트(확장제안)	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택17	assigned	transcript L265-271+p06	NEW-SC-p 도식귀속	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택18	assigned	transcript L273-280+p06	NEW-SC-p 사례귀속	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택19	assigned	transcript p07-image	NEW-SC-q 화석정의	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택20	assigned	transcript p07-image	NEW-SC-r 기온곡선	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택21	assigned	transcript p07-image	NEW-SC-r 사건화살표(배점4.0확정)	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택22	assigned	transcript p07-image	NEW-SC-q 지층공존	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택23	assigned	transcript p07-image	NEW-SC-r 생존막대	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택24	assigned	transcript L297-302+p08	NEW-SC-r 멸종비율	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답1	assigned	transcript L307-312+p08	NEW-SC-x 발열지목	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답2	assigned	transcript L314-316+p08	NEW-SC-o 유전적다양성	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답3	assigned	transcript L318-323+p08	ER-06 에너지연쇄	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답4	assigned	transcript L326-329+p08	NEW-SC-q 지질명칭	medium	type-proposer(astra-only,main-loop)
+2026-10-14	reverify	p02 4번보기+5번번호누락(전사병합)	memo	실물 p02.png 대조: 4번보기(ㄱㄴㄷ 3.8점) 및 5번(발전기 4.0점) 확인, 분류에 반영. transcript 정정은 refiner-ai 소관으로 이관.	medium	type-proposer(astra-only,main-loop)
+2026-10-14	reverify	p07 21·22·23번 배점 확정	memo	실물 p07.png: 19번 3.4점·20번 3.5점·21번 4.0점·22번 3.8점·23번 4.0점 확인. transcript 21번 배점미검출 해소.	medium	type-proposer(astra-only,main-loop)
+2026-10-15	reverify	Q2 선택지 복원	memo	실물 p02: ①ㄱ②ㄷ③ㄱㄷ④ㄴㄷ⑤ㄱㄴㄷ + 필기 ③○. transcript 선택지 누락 보완.	medium	type-proposer(astra-only,main-loop)
+2026-10-15	reverify	p02 4번보기+5번 분리 복원	memo	실물 p02: 4번보기(ㄱㄴㄷ)+①ㄱ②ㄷ③ㄱㄷ④ㄴㄷ⑤ㄱㄴㄷ(필기①○), 5번(발전기 4.0점) 분리. transcript 병합 해소.	medium	type-proposer(astra-only,main-loop)
+2026-10-15	reverify	17번 3.5→3.6 / 24번 3.2→3.8	memo	실물 p06/p08 확인. 선택합 90.0+단답10=100.0 확정.	high	type-proposer(astra-only,main-loop)
+2026-10-15	reverify	단답형 번호 정정(1↔3·2→3?)	memo	실물 p08: 단답형1=태양·단답형2=발열·단답형3=바나나로 정정. (ㄹ)→㉣, 태양 빈칸 OCR파편 삭제.	high	type-proposer(astra-only,main-loop)
+2026-10-15	blindsolve	선택2	confirmed-③	독립 맹목풀이(별도 컨텍스트): ㄱ○ㄴ×ㄷ○ → ③. 학생 필기 ③○와 일치. 종전 불일치 기재는 옵션 오독이었음(정정).	high	type-proposer(astra-only,main-loop)
+2026-10-15	blindsolve	선택13ㄴ	confirmed-○	독립 맹목풀이: 꺼내는 행위=포식 비유 ○. 학생 ×는 오답.	high	type-proposer(astra-only,main-loop)
+2026-10-15	blindsolve	선택16	confirmed-②	독립 풀이: 명제 진리표상 전건거짓→조건문 참. (추가확인)	medium	type-proposer(astra-only,main-loop)
+2026-10-15	blindsolve	선택24	confirmed-③	실물 p08: ㄱ○ㄴ×ㄷ○ → ③, 학생 ③○ 일치.	high	type-proposer(astra-only,main-loop)
+2026-10-15	tier	전단위 Tier two-key 1차키	arbiter-conditional-pass	rev-arbiter(astra-only clean context): 단답16 T4→T3·역사선택22 T3→T2 정정, 나머지 유지. 사용자 키 대기. 증거 output/261015/tier_proposal_261015.md.	medium	type-proposer(astra-only,main-loop)

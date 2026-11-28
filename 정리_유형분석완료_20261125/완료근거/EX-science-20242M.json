@@ -1,0 +1,17 @@
+[
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 53,
+    "text": "| 43 | 2024_2학기_1학년_중간/2024_2학기_중간_1학년_통합과학_고사원안.pdf | 2024-2중간-통과 | PDF(원안) | 분석완료 | 261007 | 이 회차 과학만 HWP 아님 — S1은 PyMuPDF 경로; corpus/EX-science-20242M 정제(260826)·감사 PASS(260914) + type-proposer 1차 분류 29/29 (output/261006/261006_22·24, 2015 개정 — 보조 근거); 261007 science.md 반영(261006_24, 사용자 승인 — ER-04 빈도·축 보강, 신규 후보 ID 미발부 등재, 결정요청 ⓗ·ⓝ 대기) |"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 45,
+    "text": "260902\tEX-science-20242M\tSCI-* 임시\t—\t—\t0\t[PROVISIONAL] 1차 분류: 29문항 provenance-first, p01~p07, output/260902 — 회람 대기"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 83,
+    "text": "261007\tEX-science-20242M\tNEW-SC-f·g·h·k·l·m·n·o·q·r (ID 미발부 — 접두어 귀속 결정요청 ⓗ 대기; s·t 관측 목록 미등재)\tER-04 +2024-2M 선택 19·서술 5 (1) (2015 개정, 보조 근거)\t—\t0\ttype-proposer 분류 261006_22 — 29/29 (2015 개정 — 보조 근거) / 261007 science.md 카탈로그 반영(사용자 승인, 261006_24 §1·§2; C1·C2 ⓝ 대기 미반영) — 260902 provisional 행의 후속"
+  }
+]

@@ -1,0 +1,648 @@
+[
+  {
+    "id": "선택1",
+    "lines": [
+      54,
+      64
+    ],
+    "stem": "**1.** 질량과 에너지에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (3.5점)",
+    "score": 3.5,
+    "page": "p02.png",
+    "shared_lines": [],
+    "type": "NEW-SC-i",
+    "given": "질량m 입자·반입자 소멸 진술",
+    "action": "총질량과 방출에너지 판정",
+    "solution": "두입자의 총질량2m→2mc²;핵융합 질량→에너지;ㄱ만①",
+    "trap": "m을계전체질량으로읽어mc²수용",
+    "thought": "카탈로그 질량결손형의 계 경계 하위구조",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p02.png"
+  },
+  {
+    "id": "선택2",
+    "lines": [
+      65,
+      75
+    ],
+    "stem": "**2.** 태양에너지의 생성과 순환에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (3.4점)",
+    "score": 3.4,
+    "page": "p02.png",
+    "shared_lines": [],
+    "type": "NEW-SC-f",
+    "given": "태양핵융합·지구에너지순환 진술",
+    "action": "입자수·순환원인 구분",
+    "solution": "수소핵4개→He;위도별수지차→순환;교과정답ㄴㄷ④,모든생명체 한정은별도유보",
+    "trap": "핵2개;전생명체를태양에너지로일반화",
+    "thought": "에너지기원·전달형;효율계산과하위구조분리",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p02.png"
+  },
+  {
+    "id": "선택3",
+    "lines": [
+      76,
+      86
+    ],
+    "stem": "**3.** 화석 연료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (3.0점)",
+    "score": 3.0,
+    "page": "p02.png",
+    "shared_lines": [],
+    "type": "NEW-SC-f",
+    "given": "화석연료 기원·사용 진술",
+    "action": "광합성저장과온난화 연결",
+    "solution": "태양→유기물→화석연료;석탄은고대식물기원;ㄱㄴㄷ⑤",
+    "trap": "연료에너지를지구내부에너지로",
+    "thought": "에너지전환경로의 역사적저장형",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p02.png"
+  },
+  {
+    "id": "선택4",
+    "lines": [
+      87,
+      99
+    ],
+    "stem": "**4.** 그림은 태양 전지에 빛을 비출 때 태양 전지에 연결된 전구에서 빛이 방출되는 것을 나타낸 것이다.",
+    "score": 3.2,
+    "page": "p02.png",
+    "shared_lines": [],
+    "type": "NEW-태양전지광전변환",
+    "given": "빛→태양전지→전구 도식",
+    "action": "재료와전환에너지 판정",
+    "solution": "반도체에서광흡수로전하운반자생성;빛→전기,열이아님;ㄱㄴ④",
+    "trap": "태양광과태양열혼동",
+    "thought": "GT-02의순방향판정보다 광전변환원리가핵심",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p02.png"
+  },
+  {
+    "id": "선택5",
+    "lines": [
+      100,
+      118
+    ],
+    "stem": "**5.** 다음은 발전 방식 A~D를 세 가지 기준에 따라 분류한 것을 나타낸 것이다. A~D는 각각 태양광 발전, 조력 발전, 풍력 발전, 파력 발전 중 하나이다.",
+    "score": 3.6,
+    "page": "p02.png",
+    "shared_lines": [],
+    "type": "NEW-발전방식속성분류",
+    "given": "교류·해양·날씨 3개이진분류표",
+    "action": "4가지발전방식 역식별",
+    "solution": "B태양광,C조력,D파력,A풍력;C해수면차;B전자기유도아님;ㄱㄴ③",
+    "trap": "재생발전은모두전자기유도",
+    "thought": "순차속성교집합으로장치식별",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p02.png"
+  },
+  {
+    "id": "선택6",
+    "lines": [
+      119,
+      131
+    ],
+    "stem": "**6.** 그림은 수소 연료 전지의 구조를 나타낸 것이다.",
+    "score": 3.3,
+    "page": "p03.png",
+    "shared_lines": [],
+    "type": "NEW-연료전지반응방향",
+    "given": "전해질·기체입출구·외부도선화살표",
+    "action": "연료와전자/전류방향 판정",
+    "solution": "A수소산화→전자왼쪽에서오른쪽;전류반대;B산소환원;ㄴ②",
+    "trap": "전자흐름=전류;양극수소환원",
+    "thought": "공급물과전극반응을회로에대응",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p03.png"
+  },
+  {
+    "id": "선택7",
+    "lines": [
+      132,
+      146
+    ],
+    "stem": "**7.** 그림은 수용액 (가)~(다)를 이온 모형으로 나타낸 것이다. (가)와 (나)는 각각 수산화 나트륨([unreadable: HWP EQED \"NaOH\" 유실 — 빈 괄호]) 수용액, 염화 나트륨([unreadable: HWP EQED \"NaCl\" 유실]) 수용액 중 하나이고, (가)와 (다)를 혼합한 용액의 액성은 중성이다.",
+    "score": 3.0,
+    "page": "p03.png",
+    "shared_lines": [],
+    "type": "NEW-산염기정성추론",
+    "given": "3용액 이온모형과중성혼합조건",
+    "action": "공통이온·액성·반응기체 식별",
+    "solution": "(가)NaOH,(나)NaCl,(다)산;△Na⁺♡OH⁻□Cl⁻☆H⁺;탄산염은CO₂;ㄴ②",
+    "trap": "산+탄산염의기체를H₂로",
+    "thought": "공통도형과반응전후소거로이온귀속",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p03.png"
+  },
+  {
+    "id": "선택8",
+    "lines": [
+      147,
+      167
+    ],
+    "stem": "**8.** 표는 서로 다른 3가지 용액 Ⅰ~Ⅲ 5 [unreadable: HWP EQED 단위 \"mL\" 유실 — 원문 \"5 mL\"]에 BTB 용액을 각각 2~3방울 떨어뜨린 후, 용액 [unreadable: HWP EQED 종류 미상 — 빈칸] 또는 [unreadable: 동일]를 5 [unreadable: \"mL\"]씩 첨가하기 전과 후의 자료이다.",
+    "score": 3.3,
+    "page": "p03.png",
+    "shared_lines": [],
+    "type": "NEW-산염기정성추론",
+    "given": "BTB 첨가전후 3×3색상표",
+    "action": "첨가용액과빈칸색 추론",
+    "solution": "중성III에A→노랑이므로A산,B→파랑이므로B염기;I+B파랑;I+A중화;⑤",
+    "trap": "중성에지시약색변화와중화반응혼동",
+    "thought": "지시약교차표의 기준용액 이용",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p03.png"
+  },
+  {
+    "id": "선택9",
+    "lines": [
+      168,
+      191
+    ],
+    "stem": "**9.** 다음은 중화 반응 실험이다.",
+    "score": 3.2,
+    "page": "p03.png",
+    "shared_lines": [],
+    "type": "NEW-중화이온정량",
+    "given": "같은농도 산V₂를세번순차첨가",
+    "action": "중화점으로초기부피·이온비 역산",
+    "solution": "II중성→V₁=2V₂;I Na:Cl=2:1;III Cl3,Na2,H1;ㄱㄴ③",
+    "trap": "반응이온만세고구경꾼이온누락",
+    "thought": "누적투입량을보존이온으로추적",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p03.png"
+  },
+  {
+    "id": "선택10",
+    "lines": [
+      192,
+      204
+    ],
+    "stem": "**10.** 그림은 묽은 염산([unreadable: \"HCl\" 유실])과 수산화 나트륨([unreadable: \"NaOH\" 유실]) 수용액의 부피를 달리하여 혼합한 용액 (가)~(다)에 대한 자료이다. 혼합 용액 (나)에 존재하는 이온의 종류는 2가지이다.",
+    "score": 3.4,
+    "page": "p04.png",
+    "shared_lines": [],
+    "type": "NEW-중화이온정량",
+    "given": "부피좌표3점과중성이온2종",
+    "action": "농도비·각혼합물액성 판정",
+    "solution": "나에서산30=염기10→염기농도3배;가염기성;가+다는염기75>산30;ㄴ①",
+    "trap": "부피합만비교;이온2종을농도같음으로",
+    "thought": "좌표자료→중화직선 기울기환산",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p04.png"
+  },
+  {
+    "id": "선택11",
+    "lines": [
+      205,
+      222
+    ],
+    "stem": "**11.** 표는 묽은 염산([unreadable: \"HCl\" 유실])과 수산화 나트륨([unreadable: \"NaOH\" 유실]) 수용액의 부피를 달리하여 혼합한 용액 (가)~(다)에 대한 자료이다. ㉠과 ㉡은 각각 [unreadable: 이온 농도/개수 기호 \"Na⁺, Cl⁻, H⁺, OH⁻\" 등 유실], , , 중 하나이고, (나)에서 [unreadable: 농도 비]이다.",
+    "score": 3.5,
+    "page": "p04.png",
+    "shared_lines": [],
+    "type": "NEW-중화이온정량",
+    "given": "Cl/H=4 조건과 익명이온비표",
+    "action": "농도비·기호·미지부피 역산",
+    "solution": "산농도a라면염기1.5a;가Cl/OH=2→기호확정;25/(1.5x-25)=5→x20;ㄱ①",
+    "trap": "산성이란가정고정;비의분자분모교체",
+    "thought": "부호분기후 익명이온비식별",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p04.png"
+  },
+  {
+    "id": "선택12",
+    "lines": [
+      223,
+      242
+    ],
+    "stem": "**12.** 다음은 중화 반응에 대한 실험이다.",
+    "score": 3.6,
+    "page": "p04.png",
+    "shared_lines": [],
+    "type": "NEW-중화이온정량",
+    "given": "일가산1종·염기2종,이온비1:2:3",
+    "action": "반응단계별 분기와결정가능성 검토",
+    "solution": "I산성/염기성모두검토;산성분기a:b=3:2,c∈[1,2) 가능;ㄷ은c에따라달라짐. 공식키Q=②③④복수허용;단일정답확정불가",
+    "trap": "주어지지않은I액성을가정;0으로나누는생성수비",
+    "thought": "과잉이온부호분기형;내용결함과유형판독구분",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p04.png"
+  },
+  {
+    "id": "선택13",
+    "lines": [
+      243,
+      261
+    ],
+    "stem": "**13.** 그림은 생태계를 구성하는 요소 사이의 상호 관계를, 표는 상호 관계 (가)~(다)의 예를 나타낸 것이다. (가)~(다)는 ㉠~㉢을 순서 없이 나타낸 것이다.",
+    "score": 3.4,
+    "page": "p04.png",
+    "shared_lines": [],
+    "type": "NEW-SC-p",
+    "given": "생물/환경 화살표와사례표",
+    "action": "작용방향과조직수준 구별",
+    "solution": "광합성산소증가=생물→환경㉢;연꽃구조는환경영향;동종개미분업은개체군내관계;ㄴ②",
+    "trap": "개체군사이와개체군내관계혼동",
+    "thought": "기존생태계상호관계 후보 보강",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p04.png"
+  },
+  {
+    "id": "선택14",
+    "lines": [
+      262,
+      280
+    ],
+    "stem": "**14.** 표는 생태계를 구성하는 생물 요소 (가)~(다)의 예를 나타낸 것이다. (가)~(다)는 분해자, 생산자, 소비자를 순서 없이 나타낸 것이다.",
+    "score": 3.2,
+    "page": "p05.png",
+    "shared_lines": [],
+    "type": "NEW-SC-p",
+    "given": "생산자·소비자·분해자 사례표",
+    "action": "영양역할과군집범위 판별",
+    "solution": "가소비자,나분해자,다생산자;미역은원생생물;학교키ㄱㄴ③,군집포함범위해석유보",
+    "trap": "생산자=식물;일부집단=군집전체",
+    "thought": "생태계구성요소의분류기준교차",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p05.png"
+  },
+  {
+    "id": "선택15",
+    "lines": [
+      281,
+      293
+    ],
+    "stem": "**15.** 그림은 어떤 식물에서 잎의 단면 구조를 나타낸 것이다. (가)와 (나)는 각각 강한 빛을 받는 잎과 약한 빛을 받는 잎 중 하나이다.",
+    "score": 3.0,
+    "page": "p05.png",
+    "shared_lines": [],
+    "type": "NEW-SC-p",
+    "given": "양엽/음엽 단면 울타리조직",
+    "action": "환경요인과구조적응 연결",
+    "solution": "가두꺼운울타리→강한빛;빛세기따라조직발달;ㄴㄷ④",
+    "trap": "두꺼우면빛부족보상이라고역추론",
+    "thought": "환경작용의 구조적응 하위형",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p05.png"
+  },
+  {
+    "id": "선택16",
+    "lines": [
+      294,
+      306
+    ],
+    "stem": "**16.** 그림은 어떤 생태계의 먹이 관계를 나타낸 것이다.",
+    "score": 3.3,
+    "page": "p05.png",
+    "shared_lines": [],
+    "type": "NEW-생태계평형먹이망",
+    "given": "다중먹이경로 방향그래프",
+    "action": "종제거·개체수변화·영양단계 추론",
+    "solution": "올빼미↑쥐↓;뱀의유일먹이개구리삭제→뱀소멸;참새먹이에따라단계다름;⑤",
+    "trap": "먹이화살표반대;종마다영양단계고정",
+    "thought": "국소경로와대체먹이유무를구별",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p05.png"
+  },
+  {
+    "id": "선택17",
+    "lines": [
+      307,
+      319
+    ],
+    "stem": "**17.** 그림은 어떤 안정한 생태계에서 먹이 관계를 형성하는 레밍과 쇠족제비의 개체 수 변화를 나타낸 것이다.",
+    "score": 3.5,
+    "page": "p05.png",
+    "shared_lines": [],
+    "type": "NEW-생태계평형먹이망",
+    "given": "레밍·포식자 이중로그축 시계열",
+    "action": "주기·시간지연·개체수 비교",
+    "solution": "피식자증가뒤포식자증가;동일세로위치도축눈금다름;ㄱㄷ③",
+    "trap": "선교차=개체수같음",
+    "thought": "그래프위상관계와축변환분리",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p05.png"
+  },
+  {
+    "id": "선택18",
+    "lines": [
+      320,
+      332
+    ],
+    "stem": "**18.** 그림 (가)는 어떤 생태계에서 1차 소비자의 개체 수가 증가한 후 이 생태계가 원래의 상태로 되돌아가는 과정에서 각 영양 단계의 에너지양 변화를, (나)의 Ⅰ~Ⅲ은 (가)의 ㉠~㉢을 순서 없이 나타낸 것이다.",
+    "score": 3.6,
+    "page": "p05.png",
+    "shared_lines": [],
+    "type": "NEW-생태계평형먹이망",
+    "given": "교란후3영양단계 피라미드3상태",
+    "action": "음성되먹임 회복순서 구성",
+    "solution": "1차증가→III(생산자↓2차↑)→II(1차↓생산자회복)→I(2차↓평형복귀);㉠III·㉡II·㉢I,ㄴ참→①. 학교키와일치",
+    "trap": "피라미드면적을시간순서로바로배열",
+    "thought": "구조는평형회복;도식대응불확실성을숨기지않음",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p05.png"
+  },
+  {
+    "id": "선택19",
+    "lines": [
+      333,
+      343
+    ],
+    "stem": "**19.** 기후 변화를 알아보는 방법에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? (3.0점)",
+    "score": 3.0,
+    "page": "p06.png",
+    "shared_lines": [],
+    "type": "NEW-고기후지표해석",
+    "given": "나이테·지진·빙하동위원소 진술",
+    "action": "기후대리지표와증감 구별",
+    "solution": "나이테는고기후자료;지진은기후예측근거아님;빙하간빙기18O비상승;ㄱ①",
+    "trap": "빙하와해저퇴적물동위원소방향혼동",
+    "thought": "지표매질을고정한신호방향판독",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p06.png"
+  },
+  {
+    "id": "선택20",
+    "lines": [
+      344,
+      356
+    ],
+    "stem": "**20.** 그림은 태평양의 표층 해류 A~E를 나타낸 것이다.",
+    "score": 3.2,
+    "page": "p06.png",
+    "shared_lines": [],
+    "type": "NEW-표층해류순환",
+    "given": "태평양지도5개해류",
+    "action": "난/한류·영양염·형성원인 판정",
+    "solution": "A난류B한류,D한류,E서풍대;A영양염낮음;B/D대륙편향과연결;⑤",
+    "trap": "흐름방향만으로온도판정",
+    "thought": "위치→해류→물성/바람의연쇄",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p06.png"
+  },
+  {
+    "id": "선택21",
+    "lines": [
+      357,
+      371
+    ],
+    "stem": "**21.** 그림 (가)와 (나)는 각각 지구가 자전하지 않는 경우와 자전하는 경우 북반구 지상에서 부는 바람을 나타낸 것이다.",
+    "score": 3.4,
+    "page": "p06.png",
+    "shared_lines": [],
+    "type": "NEW-대기대순환자료",
+    "given": "자전유무 북극중심바람도",
+    "action": "직접/간접순환·풍향 비교",
+    "solution": "무자전직접순환;양쪽고위도권계면낮음;중위도지상풍방향다름;ㄴ②",
+    "trap": "자전없는경우에도페렐순환적용",
+    "thought": "모형전제전환형",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p06.png"
+  },
+  {
+    "id": "선택22",
+    "lines": [
+      372,
+      384
+    ],
+    "stem": "**22.** 그림은 위도(A~D)에 따른 복사 에너지 분포와 대기 대순환으로 지표에서 부는 바람의 평균 풍향을 나타낸 것이다. ㉠과 ㉡은 각각 지구 복사 에너지의 방출량과 태양 복사 에너지의 입사량 중 하나이다.",
+    "score": 3.5,
+    "page": "p06.png",
+    "shared_lines": [],
+    "type": "NEW-대기대순환자료",
+    "given": "위도역순복사곡선+동서풍대",
+    "action": "위도·반구·에너지수송 판정",
+    "solution": "오른쪽입사증가→D저위도;동-서-동띠와서풍의남향성분→남반구;수송은국지수지차와같지않음;ㄷ③",
+    "trap": "x축왼쪽=적도;국지수지=누적수송",
+    "thought": "복사와바람두자료의교차복원",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p06.png"
+  },
+  {
+    "id": "선택23",
+    "lines": [
+      385,
+      397
+    ],
+    "stem": "**23.** 그림은 대기 대순환의 영향으로 지표 부근에 발생한 바람의 동서 방향의 연평균 풍속을 나타낸 것이며, (+)와 (-)는 각각 동쪽으로 향하는 방향과 서쪽으로 향하는 방향 중 하나이다.",
+    "score": 3.3,
+    "page": "p06.png",
+    "shared_lines": [],
+    "type": "NEW-대기대순환자료",
+    "given": "위도별동서풍속 부호곡선",
+    "action": "편서/무역풍과상하운동 대응",
+    "solution": "중위도+는동쪽진행,음은서쪽;30N하강,60S상승;ㄱㄴ④",
+    "trap": "풍향명과진행방향혼동;60도사막",
+    "thought": "축부호를기준위도로복원",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p06.png"
+  },
+  {
+    "id": "선택24",
+    "lines": [
+      398,
+      417
+    ],
+    "stem": "**24.** 그림은 2019년 10월부터 2020년 7월까지 태평양 적도 해역의 따뜻한 표층 해수(20℃) 등수온선의 깊이 편차(관측값-평년값)를 나타낸 것이다. ㉠과 ㉡은 각각 엘니뇨와 라니냐 시기 중 하나이다.",
+    "score": 3.6,
+    "page": "p07.png",
+    "shared_lines": [],
+    "type": "NEW-ENSO해양대기연계",
+    "given": "시간×경도 20℃등수온선깊이편차",
+    "action": "두시기상태와연동변수 비교",
+    "solution": "동태평양양편차㉠엘니뇨,음편차㉡라니냐;㉠압력서/동비↑·약층깊이↑·플랑크톤↓;ㄱㄴ④",
+    "trap": "등치선을수온값으로읽음;깊이와용승같은방향",
+    "thought": "깊이편차→대기/생산성 다단계추론",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p07.png"
+  },
+  {
+    "id": "단답1",
+    "lines": [
+      418,
+      421
+    ],
+    "stem": "**[단답형1]** 다음을 읽고, ㉠에 들어갈 알맞은 말을 쓰시오. (3점)",
+    "score": 3.0,
+    "page": "p07.png",
+    "shared_lines": [],
+    "type": "NEW-핵분열제어장치",
+    "given": "우라늄연쇄반응과중성자흡수 설명",
+    "action": "기능에맞는장치 명명",
+    "solution": "중성자흡수로반응속도조절→제어봉",
+    "trap": "감속재와흡수제혼동",
+    "thought": "질량결손정량이아닌장치기능명명",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p07.png"
+  },
+  {
+    "id": "단답2",
+    "lines": [
+      422,
+      435
+    ],
+    "stem": "**[단답형2]** 다음을 읽고, ㉠에 들어갈 알맞은 말을 쓰시오. (2점)",
+    "score": 2.0,
+    "page": "p07.png",
+    "shared_lines": [],
+    "type": "NEW-적정기술정의",
+    "given": "지역문화·경제와생명빨대/큐드럼",
+    "action": "정의와사례의공통용어 회수",
+    "solution": "현지사회조건에맞는기술→적정기술",
+    "trap": "최신고급기술=적정기술",
+    "thought": "빅데이터후보와달리사회적적합성정의",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p07.png"
+  },
+  {
+    "id": "단답3",
+    "lines": [
+      436,
+      437
+    ],
+    "stem": "[단답형3] (가)와 (나)에서 생성된 물 분자 수 비는? (2점) (가) : (나) = : [원문 빈칸 2개]",
+    "score": 2.0,
+    "page": "p07.png",
+    "shared_lines": [
+      428,
+      435
+    ],
+    "type": "NEW-중화이온정량",
+    "given": "공유표 전체이온4N/6N",
+    "action": "생성물분자비 역산",
+    "solution": "일가이온총수=2max(산,염기);산10=1.5N,염기30=2N;생성수1.5:2=3:4",
+    "trap": "전체이온수비=생성물수비",
+    "thought": "최댓값으로잔류이온,최솟값으로생성수구분",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p07.png"
+  },
+  {
+    "id": "단답4",
+    "lines": [
+      438,
+      441
+    ],
+    "stem": "[단답형4] 수산화 나트륨 수용액 9 [unreadable: \"mL\" 등 단위]에 묽은 염산 [unreadable: 부피 수치]를 혼합한 용액의 액성이 중성이 될 때, [unreadable: \"V\" 수치]는? (3점)",
+    "score": 3.0,
+    "page": "p07.png",
+    "shared_lines": [
+      428,
+      435
+    ],
+    "type": "NEW-중화이온정량",
+    "given": "같은공유표와염기9mL",
+    "action": "중성점미지부피 계산",
+    "solution": "농도염기=N/15,산=3N/20→9N/15=(3N/20)x→x4mL",
+    "trap": "부피비와농도비동일시",
+    "thought": "共有자료의농도비를새투입량에전이",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p07.png"
+  },
+  {
+    "id": "단답5",
+    "lines": [
+      442,
+      451
+    ],
+    "stem": "**[단답형5]** 표는 (가)~(다)의 특징을 나타낸 것이다. (가)~(다)는 군집, 개체군, 생태계를 순서 없이 나타낸 것이다.",
+    "score": 2.0,
+    "page": "p08.png",
+    "shared_lines": [],
+    "type": "NEW-SC-p",
+    "given": "생태계·개체군·군집 정의표",
+    "action": "배제후조직수준 명명",
+    "solution": "가생태계,나개체군→다군집",
+    "trap": "군집에비생물요인포함",
+    "thought": "동일구성요소후보의명칭회수형",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p08.png"
+  },
+  {
+    "id": "단답6",
+    "lines": [
+      452,
+      453
+    ],
+    "stem": "**[단답형6]** 생태계를 구성하는 생물의 종류와 개체 수, 에너지의 흐름이 급격히 변하지 않고 안정적으로 유지되는 상태를 무엇이라고 하는지 쓰시오. (3점)",
+    "score": 3.0,
+    "page": "p08.png",
+    "shared_lines": [],
+    "type": "NEW-생태계평형먹이망",
+    "given": "종수·개체수·에너지흐름의안정 정의",
+    "action": "동적평형 용어 명명",
+    "solution": "급격변화없이유지→생태계평형",
+    "trap": "평형=개체수가전혀변하지않음",
+    "thought": "먹이관계회복형의개념회수하위형",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p08.png"
+  },
+  {
+    "id": "단답7",
+    "lines": [
+      454,
+      459
+    ],
+    "stem": "**[단답형7]** 다음을 읽고, ㉠에 들어갈 알맞은 말을 쓰시오. (2점)",
+    "score": 2.0,
+    "page": "p08.png",
+    "shared_lines": [],
+    "type": "NEW-온난화기체기여",
+    "given": "GWP1·배출량많음 단서",
+    "action": "단위효과와총기여 구별",
+    "solution": "GWP기준물질CO₂,다른기체보다단위효과낮아도총기여큼",
+    "trap": "GWP최대기체=총기여최대",
+    "thought": "강도와총량의분리",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p08.png"
+  },
+  {
+    "id": "단답8",
+    "lines": [
+      460,
+      478
+    ],
+    "stem": "**[단답형8]** 그림은 태평양 적도 부근 해역의 엘니뇨 또는 라니냐 시기의 대기 순환을 나타낸 것이며, <보기>는 대화의 빈칸에 들어갈 단어를 표현한 단어 카드를 순서 없이 나타낸 것이다.",
+    "score": 3.0,
+    "page": "p08.png",
+    "shared_lines": [],
+    "type": "NEW-ENSO해양대기연계",
+    "given": "엘니뇨순환도·학생대화·5개단어카드",
+    "action": "순환약화와홍수지역 연결",
+    "solution": "동태평양강수↑→페루;물리설명상워커순환이나보기없음;학교키해들리/페루. 원문충돌공개,수정하지않음",
+    "trap": "워커동서순환과해들리남북순환혼동",
+    "thought": "ENSO상태에서지역기상으로정방향추론",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "status": "candidate",
+    "page_path": "corpus/_images/EX-science-20242F/p08.png"
+  }
+]

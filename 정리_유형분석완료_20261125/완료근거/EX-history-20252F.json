@@ -1,0 +1,12 @@
+[
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 52,
+    "text": "260902\tEX-history-20252F\tPROVISIONAL\t—\t—\t0\t[PROVISIONAL] 1차 분류: 29문항 provenance-first, output/260902/EX-history-20252F_classification.md (8EFF0F3) — 회람 대기"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 117,
+    "text": "261011\tEX-history-20252F\tNEW-HI-Eb(영역)\thistory:F-01·02·03·07·08,NEW-HI-1(15),NEW-HI-2(5·12·21),NEW-HI-3(1);F-07 헌법 판별 축(E-HI6)\t-\tpending_ID_curriculum_Tier\tcatalog_apply:261011_19;E-HI4~6;opus_analysis(D2 direct refine 261011);user_approved;not_independent_audit;ID_unissued"
+  }
+]

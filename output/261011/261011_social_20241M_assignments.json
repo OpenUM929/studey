@@ -1,0 +1,450 @@
+[
+ {
+  "id": "선택1",
+  "score": 2.8,
+  "lines": [
+   52,
+   62
+  ],
+  "page": "p02.png",
+  "type": "F-01",
+  "given": "행복한 삶에 대한 글 + 갑~무의 √ 체크표",
+  "action": "글의 기준에만 √ 한 학생",
+  "solution": "정신적 가치 추구·과도한 욕구 경계 → 병 ③",
+  "trap": "물질 기준 칸 체크 여부",
+  "answer": "③",
+  "num_lost": true
+ },
+ {
+  "id": "선택2",
+  "score": 2.3,
+  "lines": [
+   63,
+   70
+  ],
+  "page": "p02.png",
+  "type": "F-02",
+  "given": "소득과 행복(이스털린 역설류) 글",
+  "action": "<보기> 부합 있는 대로",
+  "solution": "소득 증가가 행복과 비례하지 않음 ㄷ·ㄹ → ⑤",
+  "trap": "소득-행복 정비례 진술",
+  "answer": "⑤",
+  "num_lost": true
+ },
+ {
+  "id": "선택3",
+  "score": 2.5,
+  "lines": [
+   71,
+   79
+  ],
+  "page": "p02.png",
+  "type": "F-02",
+  "given": "고대 그리스 행복관 글 ㉠",
+  "action": "빈칸 내용",
+  "solution": "이성적 사유·덕의 실천 ②",
+  "trap": "쾌락주의 진술",
+  "answer": "②",
+  "num_lost": true
+ },
+ {
+  "id": "선택4",
+  "score": 2.4,
+  "lines": [
+   80,
+   95
+  ],
+  "page": "p02.png",
+  "type": "F-03",
+  "given": "인구 고령화 학습 주제 + ㉠~㉤ 관점(공간·시간·사회·윤리·통합)",
+  "action": "관점별 질문 모두(복수 정답)",
+  "solution": "관점-질문 대응 ①④",
+  "trap": "시간·사회 관점 질문 교차",
+  "answer": "①④",
+  "num_lost": true
+ },
+ {
+  "id": "선택5",
+  "score": 2.6,
+  "lines": [
+   96,
+   104
+  ],
+  "page": "p02.png",
+  "type": "F-03",
+  "given": "기후 변화 협약 기사",
+  "action": "탐구 관점·내용 짝",
+  "solution": "사회적 관점 — 국가 간 의무 차이 등 ⑤",
+  "trap": "윤리·시간 관점 오대응",
+  "answer": "⑤",
+  "num_lost": true
+ },
+ {
+  "id": "선택6",
+  "score": 2.4,
+  "lines": [
+   105,
+   113
+  ],
+  "page": "p03.png",
+  "type": "F-02",
+  "given": "(가) 이집트 민주화 (나) 다른 사례 — 행복 실현 조건",
+  "action": "<보기> 바람직한 것",
+  "solution": "정치적 안정·민주주의·경제 성장 ㄱ·ㄷ 등 ③",
+  "trap": "조건 귀속 교차",
+  "answer": "③",
+  "num_lost": true
+ },
+ {
+  "id": "선택7",
+  "score": 2.5,
+  "lines": [
+   114,
+   128
+  ],
+  "page": "p03.png",
+  "type": "F-06",
+  "given": "툰드라 생활 형성 평가지(예/아니요 ㉠~㉣)",
+  "action": "옳게 표시된 것",
+  "solution": "㉡·㉣ 등 ④",
+  "trap": "고상 가옥·기후 특징 판단",
+  "answer": "④",
+  "num_lost": true
+ },
+ {
+  "id": "선택8",
+  "score": 2.3,
+  "lines": [
+   129,
+   135
+  ],
+  "page": "p03.png",
+  "type": "F-04",
+  "given": "세 지역 월평균 기온·월 강수량 그래프 (가)~(다)",
+  "action": "지역 설명 옳은 것",
+  "solution": "기후 그래프 판독 → ⑤",
+  "trap": "남반구 계절 역전",
+  "answer": "⑤",
+  "num_lost": true
+ },
+ {
+  "id": "선택9",
+  "score": 2.3,
+  "lines": [
+   136,
+   146
+  ],
+  "page": "p04.png",
+  "type": "F-04",
+  "given": "세 지역 기온·누적 강수량 그래프",
+  "action": "지역 설명 옳은 것",
+  "solution": "누적 강수 기울기로 우기·건기 판단 → ③",
+  "trap": "누적 그래프를 월 강수로 읽음",
+  "answer": "③",
+  "num_lost": true
+ },
+ {
+  "id": "선택10",
+  "score": 2.7,
+  "lines": [
+   147,
+   157
+  ],
+  "page": "p04.png",
+  "type": "F-05",
+  "given": "(가)(나) 글 + 세계 지도 A~D",
+  "action": "해당 지역 고르기",
+  "solution": "기후·생활 단서 → ①",
+  "trap": "위도·대륙 위치 혼동",
+  "answer": "①",
+  "num_lost": true
+ },
+ {
+  "id": "선택11",
+  "score": 2.7,
+  "lines": [
+   158,
+   162
+  ],
+  "page": "p04.png",
+  "type": "F-05",
+  "given": "열대 기후 학습 자료 + 지도 A~E",
+  "action": "지역 설명 부적절",
+  "solution": "④",
+  "trap": "열대 우림·사바나 구분",
+  "answer": "④",
+  "num_lost": true
+ },
+ {
+  "id": "선택12",
+  "score": 2.5,
+  "lines": [
+   163,
+   176
+  ],
+  "page": "p04.png",
+  "type": "F-05",
+  "given": "세 지역 농업 특징 표 + 지도 A~C",
+  "action": "(가)~(다) 지역 연결",
+  "solution": "혼합 농업·수목 농업·이동식 경작 위치 → ⑤",
+  "trap": "농업 유형-기후 대응",
+  "answer": "⑤",
+  "num_lost": true
+ },
+ {
+  "id": "선택13",
+  "score": 2.4,
+  "lines": [
+   177,
+   184
+  ],
+  "page": "p05.png",
+  "type": "F-02",
+  "given": "헌법 조문(기본권 유형 A·B)",
+  "action": "<보기> 옳은 것",
+  "solution": "①",
+  "trap": "자유권·사회권 성격 교차",
+  "answer": "①",
+  "num_lost": true
+ },
+ {
+  "id": "선택14",
+  "score": 2.6,
+  "lines": [
+   185,
+   192
+  ],
+  "page": "p05.png",
+  "type": "F-02",
+  "given": "권리 장전·인권 선언 등 제시문",
+  "action": "혁명의 사상적 배경",
+  "solution": "천부 인권·사회 계약설 ③",
+  "trap": "공리주의 연상",
+  "answer": "③",
+  "num_lost": true
+ },
+ {
+  "id": "선택15",
+  "score": 2.7,
+  "lines": [
+   193,
+   202
+  ],
+  "page": "p05.png",
+  "type": "F-02",
+  "given": "시민 혁명 (가) 영국 (나) 미국 (다) 프랑스 관련 문서",
+  "action": "<보기> 옳은 것",
+  "solution": "③",
+  "trap": "혁명 순서·문서 귀속",
+  "answer": "③",
+  "num_lost": true
+ },
+ {
+  "id": "선택16",
+  "score": 2.4,
+  "lines": [
+   203,
+   211
+  ],
+  "page": "p05.png",
+  "type": "NEW-SO-b",
+  "given": "기본권 (가)~(다) — 참정권·자유권·청구권 중 하나(정체 숨김)",
+  "action": "옳은 설명 모두(복수 정답)",
+  "solution": "정체 역추론 후 속성 ②③④",
+  "trap": "청구권·참정권 성격 교차",
+  "answer": "②③④",
+  "num_lost": true
+ },
+ {
+  "id": "선택17",
+  "score": 2.5,
+  "lines": [
+   212,
+   219
+  ],
+  "page": "p06.png",
+  "type": "F-02",
+  "given": "뉴스 기사 3편 — 강조되는 기본권 (가)~(다)",
+  "action": "<보기> 옳은 것",
+  "solution": "②",
+  "trap": "평등권·자유권 구분",
+  "answer": "②",
+  "num_lost": true
+ },
+ {
+  "id": "선택18",
+  "score": 2.4,
+  "lines": [
+   220,
+   227
+  ],
+  "page": "p06.png",
+  "type": "F-02",
+  "given": "(가)~(다) 사례와 기본권",
+  "action": "<보기> 옳은 것",
+  "solution": "⑤",
+  "trap": "사회권 범주",
+  "answer": "⑤",
+  "num_lost": true
+ },
+ {
+  "id": "선택19",
+  "score": 2.3,
+  "lines": [
+   228,
+   233
+  ],
+  "page": "p06.png",
+  "type": "F-02",
+  "given": "세계 도시 서술",
+  "action": "<보기> 옳은 것",
+  "solution": "④",
+  "trap": "최상위 세계 도시 지표",
+  "answer": "④",
+  "num_lost": true
+ },
+ {
+  "id": "선택20",
+  "score": 2.4,
+  "lines": [
+   234,
+   239
+  ],
+  "page": "p06.png",
+  "type": "F-02",
+  "given": "세계화·지역화",
+  "action": "옳은 설명 모두(복수 정답)",
+  "solution": "지역 브랜드·로컬 푸드 등 ④⑤",
+  "trap": "세계화의 획일화 반대 진술",
+  "answer": "④⑤",
+  "num_lost": true
+ },
+ {
+  "id": "선택21",
+  "score": 2.5,
+  "lines": [
+   240,
+   245
+  ],
+  "page": "p06.png",
+  "type": "F-02",
+  "given": "다국적 기업",
+  "action": "<보기> 옳은 것",
+  "solution": "본사·생산 공장 입지 분리 ③",
+  "trap": "생산 공장 입지 오인",
+  "answer": "③",
+  "num_lost": true
+ },
+ {
+  "id": "선택22",
+  "score": 2.5,
+  "lines": [
+   246,
+   254
+  ],
+  "page": "p07.png",
+  "type": "F-02",
+  "given": "세계화 문제 해결 방안 A(공정 여행) B(공정 무역)",
+  "action": "<보기> 옳은 것",
+  "solution": "②",
+  "trap": "A·B 대상 교차",
+  "answer": "②",
+  "num_lost": true
+ },
+ {
+  "id": "선택23",
+  "score": 2.6,
+  "lines": [
+   255,
+   263
+  ],
+  "page": "p07.png",
+  "type": "F-02",
+  "given": "세계 축제 A(삼바 등) B(색채 축제 등)",
+  "action": "<보기> 옳은 것",
+  "solution": "⑤",
+  "trap": "종교·계절 축제 구분",
+  "answer": "⑤",
+  "num_lost": true
+ },
+ {
+  "id": "선택24",
+  "score": 2.7,
+  "lines": [
+   264,
+   272
+  ],
+  "page": "p07.png",
+  "type": "F-02",
+  "given": "(가) 반전 기사 (나) 평화 시",
+  "action": "<보기> 옳은 분석",
+  "solution": "소극적·적극적 평화 구분 ①",
+  "trap": "구조적 폭력 귀속",
+  "answer": "①",
+  "num_lost": true
+ },
+ {
+  "id": "서술1",
+  "score": 10,
+  "lines": [
+   273,
+   279
+  ],
+  "page": "p08.png",
+  "type": "F-07",
+  "given": "(가) 도덕적 실천 ㉠ (나) 정주 환경 ㉡ (다) 행복 기준",
+  "action": "사자성어·용어·이유 서술",
+  "solution": "역지사지 / 용어 / 가치관·환경 차이 (작성자 모범답)",
+  "trap": "사자성어 오기",
+  "answer": "1) 역지사지 2) ㉡ 정주 환경 등(원문 빈칸 기준) 3) 개인의 가치관과 삶의 목적이 다르고, 시대·지역의 사회적 환경이 다르기 때문",
+  "num_lost": false
+ },
+ {
+  "id": "서술2",
+  "score": 10,
+  "lines": [
+   280,
+   283
+  ],
+  "page": "p08.png",
+  "type": "F-07",
+  "given": "지도 <가> A~E + 기후 그래프 <나>",
+  "action": "지역 기호·여름 기후·여름 농업 서술",
+  "solution": "지중해성 기후 고온 건조 → 수목 농업 (작성자 모범답)",
+  "trap": "서안 해양성과 혼동",
+  "answer": "1) 그래프 지역(지중해성 기후) — 여름 고온 건조 2) 수목 농업(올리브·포도)",
+  "num_lost": false
+ },
+ {
+  "id": "서술3",
+  "score": 10,
+  "lines": [
+   284,
+   293
+  ],
+  "page": "p08.png",
+  "type": "F-07",
+  "given": "헌법 제37조 2항 + 차티스트 운동 자료",
+  "action": "기본권 제한의 목적·형식 한계 + 운동의 의의·한계",
+  "solution": "국가 안전 보장·질서 유지·공공복리 / 법률로써 / 참정권 확대 / 여성 제외 (작성자 모범답)",
+  "trap": "헌법 정확한 단어 미사용",
+  "answer": "1) ① 국가 안전 보장·질서 유지·공공복리 ② 법률로써 제한 2) ① 참정권(선거권) 확대 요구 ② 여성 참정권 미포함",
+  "num_lost": false
+ },
+ {
+  "id": "서술4",
+  "score": 10,
+  "lines": [
+   294,
+   301
+  ],
+  "page": "p08.png",
+  "type": "F-07",
+  "given": "제조업 해외 생산 증가·산업 공동화 기사",
+  "action": "국내·유치국 실업률 변화 서술",
+  "solution": "국내 증가·유치국 감소 (작성자 모범답)",
+  "trap": "주어·서술어 불완전",
+  "answer": "① 국내 실업률은 증가한다. ② 투자 유치국의 실업률은 감소한다.",
+  "num_lost": false
+ }
+]

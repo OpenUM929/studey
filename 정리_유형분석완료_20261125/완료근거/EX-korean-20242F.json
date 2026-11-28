@@ -1,0 +1,17 @@
+[
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 167,
+    "text": "- EX-korean-20242F 30 · 20252F 31 = 61/61문항: 문항별 분석(261011_08·_09) → 갱신안 261011_17 → 사용자 승인(E-KO1·2) → korean.md append. 빈도 번호 기재, NEW-KO-A·C 기재 확인, NEW-KO-E 비교 대상 축, 후보 NEW-KO-F(매체 첫 관측). 신규 ID 0."
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 56,
+    "text": "260902\tEX-korean-20242F\tPROVISIONAL\t—\t—\t0\t[PROVISIONAL] 1차 분류: 30문항 provenance-first, output/260902/EX-korean-20242F_classification.md (CEDA76A) — 회람 대기"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 112,
+    "text": "261011\tEX-korean-20242F\t-\tkorean:K-03·05·06·07·08·09·10·12,NEW-KO-B(16);A(14)·C(5·7) 기재 확인\t-\tpending_ID_curriculum_Tier\tcatalog_apply:261011_17;opus_analysis(D2 direct refine 261011);user_approved;not_independent_audit;ID_unissued"
+  }
+]

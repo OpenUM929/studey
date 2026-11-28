@@ -1,0 +1,14 @@
+id: EX-math2-20252F
+title: "2025_2학기_기말_1학년_공통수학2_고사원안.hwp"
+grade: 1
+exam_code: "2025-2F"
+variant: master
+pages: 7 # 표지1+본문6 실측(261011)
+items: 23
+render_dpi: 160
+render_tool: "HWP CreatePageImage + Pillow PNG (261011, 전사는 hwp2md.py 260826)"
+transcribed_at: 2026-08-26
+method: "hwp2md.py(HWP)+HWP 레코드 EQED 스크립트 판독(180건)+LLM 전사; 261011 시스템 직접 정제(사용자 승인 D2) — 페이지 렌더·이미지 대조만, 본문 수정 0"
+confidence: high
+answer_key: "2학기 기말고사 정답 - 1학년.pdf"
+catalog_ref: null

@@ -1,0 +1,25 @@
+{
+ "unit": "EX-math1-20251M",
+ "N_meta": 22,
+ "M": 22,
+ "duplicates": [],
+ "score_total": "100.00",
+ "warnings": [],
+ "type_counts": {
+  "NEW-SM-A": 1,
+  "NEW-SM-B": 1,
+  "NEW-SM-C": 1,
+  "SM-01": 1,
+  "SM-02": 1,
+  "SM-04": 1,
+  "SM-05": 1,
+  "SM-06": 1,
+  "SM-07": 3,
+  "SM-08": 3,
+  "SM-09": 3,
+  "SM-10": 4,
+  "SM-11": 1
+ },
+ "independence": "author-selfcheck (Claude Opus 5.5)",
+ "pass": true
+}

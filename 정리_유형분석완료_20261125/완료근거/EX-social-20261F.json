@@ -1,0 +1,12 @@
+[
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 34,
+    "text": "260825\tEX-social-20261F\t-\t-\t〃\t〃\t〃"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 89,
+    "text": "261007\tEX-social-20261F\tNEW-SO-a NEW-SO-b NEW-SO-c NEW-SO-d (ID 미발부 — social.md 신규 후보 절)\t통합사회:F-01 통합사회:F-02 통합사회:F-05 통합사회:F-06 통합사회:F-07\t-\tID 발부 결정 대기; F-07 회차 구조 문안 결정 대기\t260910_07 분류 27/27 + 261006_04 재검토 / 261007 social.md 카탈로그 반영(사용자 승인, 261006_04 §1·§2) — F-06 ★★→★★★"
+  }
+]

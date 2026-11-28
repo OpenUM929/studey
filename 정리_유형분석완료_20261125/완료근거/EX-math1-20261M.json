@@ -1,0 +1,12 @@
+[
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 27,
+    "text": "260825\tEX-math1-20261M\t-\t-\t오답분석 대상(학생 필기)\t텍스트 전사 미완\t260825 origin_data/26_1_1/에서 이전(PRD A7) — variant=student(학생 응시본)"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 85,
+    "text": "261007\tEX-math1-20261M\tNEW-SM-A(ID 미발부 — 카탈로그 신규 후보 절)\tSM-01~11 출제 빈도·배점대 행(2024-1M†·2025-1M·2026-1M)\t단답 9·18·19 응시본 오답(학생 1인, 추정)\t0\ttype-proposer 분류 261006_10 — 24/24 배정, BLOCKED 0 / 261007 math1.md 카탈로그 반영(사용자 승인, 261006_13 §1·§2·§4) — SM-07 대표값 6→6/5 정정(정답지 미확인, 계산 근거); 별표 D3·2024-1M 단답 1 흡수 D5 대기 미반영"
+  }
+]

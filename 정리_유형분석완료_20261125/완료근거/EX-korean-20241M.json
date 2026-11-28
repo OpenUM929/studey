@@ -1,0 +1,17 @@
+[
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 182,
+    "text": "- EX-korean-20241M 27 · EX-korean-20241F 30 · EX-korean-20251M 29 · EX-korean-20251F 32 = 118/118문항: 문항별 분석(261011_28~31) → 갱신안 output/261011/261011_38 → 사용자 승인 261012(E-KO3·4) → korean.md 빈도 13·정정 2·경계 1·축 5·추세 절. 시나리오는 K-08 축(후보 신설 안 함). 신규 ID 0, 독립 감사 0."
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 3,
+    "text": "260825\tEX-korean-20241M\t-\t-\t-\t-\t소급 등록 — 레거시 위치 유지(origin_data/2024_1학기_1학년_중간/); 회차 공용 정답지 2건 동반"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 126,
+    "text": "261011\tEX-korean-20241M\t-\tkorean:1학기 문항별 빈도 기재(27)\t-\tpending_ID_curriculum_Tier\tcatalog_apply:261011_38;E-KO3·4;opus_analysis(D2 direct refine 261011);user_approved_261012;not_independent_audit;ID_unissued"
+  }
+]

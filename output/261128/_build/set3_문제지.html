@@ -1,0 +1,243 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><title>정보 기말고사 대비 세트 3</title><style>
+@page { size: A4; margin: 14mm 13mm; }
+body { font-family: 'Malgun Gothic', sans-serif; font-size: 10pt; line-height: 1.45; }
+h1 { font-size: 15pt; border-bottom: 2px solid #000; padding-bottom: 4px; }
+h2 { font-size: 12pt; background: #eee; padding: 3px 6px; margin-top: 16px; }
+.item { break-inside: avoid; margin: 8px 0 12px; }
+.q { margin: 0 0 4px; }
+.tag { color: #555; font-size: 8.5pt; font-weight: normal; }
+.sc { font-size: 9pt; }
+pre { font-family: Consolas, 'D2Coding', monospace; font-size: 9pt; border: 1px solid #999; padding: 5px 8px; margin: 4px 0; white-space: pre-wrap; }
+.box { border: 1px solid #666; padding: 5px 8px; margin: 4px 0; font-size: 9.5pt; }
+.ch { display: flex; flex-wrap: wrap; gap: 2px 18px; margin-left: 6px; }
+table { border-collapse: collapse; width: 100%; font-size: 8.8pt; }
+td, th { border: 1px solid #888; padding: 3px 5px; vertical-align: top; }
+th { background: #eee; }
+.cols pre { white-space: pre; font-size: 8pt; overflow: hidden; }
+.cols { column-count: 2; column-gap: 8mm; column-rule: 1px solid #bbb; }
+.cover { border: 1px solid #000; padding: 6px 10px; margin-bottom: 8px; font-size: 9.5pt; }
+</style></head><body><div class='cover'><b>정보 기말고사 대비 세트 3 — 고난도형(2025 기말·학습지 Quiz 14 이상 문항 중심)</b><br>2026학년도 2학기 정보 기말고사 대비 · 2025 기출 형식(선택형은 &#x27;가장 적절한 것은?&#x27; 단일 선택, 합답형 없음) · 선택형 18문항(70점) + 단답형 7문항(30점) = 100점 · 번호별 배점은 2025학년도 2학기 기말고사와 같음 · 정렬·탐색 횟수 문항은 문항마다 세는 기준을 밝힘<br>학번: ______ 이름: __________</div>
+<h2>선택형 문항</h2><div class='cols'>
+<div class='item'><p class='q'><b>1.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[4.1점]</span></p>
+<pre>a = 3
+b = 12
+if a &gt; 5 or b &lt; 10:
+    print(&quot;X&quot;)
+elif a &lt; 5 and b &gt; 10:
+    print(&quot;Y&quot;)
+else:
+    print(&quot;Z&quot;)</pre>
+<div class='ch'><span>① X</span><span>② Y</span><span>③ Z</span><span>④ X Y</span><span>⑤ 아무것도 출력되지 않는다.</span></div>
+</div>
+<div class='item'><p class='q'><b>2.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[3.4점]</span></p>
+<pre>s = 0
+c = 0
+for i in range(1, 20):
+    if i % 4 == 0:
+        continue
+    if s &gt; 20:
+        break
+    s += i
+    c += 1
+print(s, c)</pre>
+<div class='ch'><span>① 17 5</span><span>② 24 7</span><span>③ 33 7</span><span>④ 20 6</span><span>⑤ 24 6</span></div>
+</div>
+<div class='item'><p class='q'><b>3.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[4.2점]</span></p>
+<pre>a = [[1, 2], [3, 4], [5, 6]]
+print(len(a), len(a[0]), a[-1][-2])</pre>
+<div class='ch'><span>① 3 2 5</span><span>② 6 2 5</span><span>③ 3 2 6</span><span>④ 2 3 5</span><span>⑤ 3 3 5</span></div>
+</div>
+<div class='item'><p class='q'><b>4.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[4.1점]</span></p>
+<pre>a = [2, 5, 8, 11]
+for i in range(len(a)):
+    if i % 2 == 1:
+        a[i] = a[i] * 10
+print(a)</pre>
+<div class='ch'><span>① [20, 5, 80, 11]</span><span>② [2, 5, 8, 11]</span><span>③ [2, 50, 8, 110]</span><span>④ [20, 50, 80, 110]</span><span>⑤ [2, 50, 80, 110]</span></div>
+</div>
+<div class='item'><p class='q'><b>5.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[3.7점]</span></p>
+<pre>def show(n):
+    print(n, end=&#x27; &#x27;)
+    return n * 2
+x = show(3) + show(4)
+print(x)</pre>
+<div class='ch'><span>① 14</span><span>② 3 4 7</span><span>③ 6 8 14</span><span>④ 3 4</span><span>⑤ 3 4 14</span></div>
+</div>
+<div class='item'><p class='q'><b>6.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[3.3점]</span></p>
+<pre>s = &quot;AAABBCDDDD&quot;
+result = &quot;&quot;
+cnt = 1
+for i in range(1, len(s)):
+    if s[i] == s[i-1]:
+        cnt += 1
+    else:
+        result += f&quot;{s[i-1]}{cnt}&quot;
+        cnt = 1
+result += f&quot;{s[-1]}{cnt}&quot;
+print(result)</pre>
+<div class='ch'><span>① A3B2D4</span><span>② A3B2C1D3</span><span>③ A3B2C1D4</span><span>④ A2B2C1D4</span><span>⑤ AAABBCDDDD</span></div>
+</div>
+<div class='item'><p class='q'><b>7.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? (단, 파이썬에서 음수를 26으로 나눈 나머지(%)도 0 이상 25 이하의 값이 된다.) <span class='sc'>[3.8점]</span></p>
+<pre>cipher = &quot;ABC&quot;
+plain = &quot;&quot;
+for c in cipher:
+    plain += chr((ord(c) - 65 - 3) % 26 + 65)
+print(plain)</pre>
+<div class='ch'><span>① &gt;?@</span><span>② DEF</span><span>③ ZYX</span><span>④ XYZ</span><span>⑤ 오류 발생</span></div>
+</div>
+<div class='item'><p class='q'><b>8.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[3.2점]</span></p>
+<pre>word = &quot;Abz Y&quot;
+k = -1
+result = &quot;&quot;
+for ch in word:
+    if &#x27;A&#x27; &lt;= ch &lt;= &#x27;Z&#x27;:
+        result += chr((ord(ch) - 65 + k) % 26 + 65)
+    elif &#x27;a&#x27; &lt;= ch &lt;= &#x27;z&#x27;:
+        result += chr((ord(ch) - 97 + k) % 26 + 97)
+    else:
+        result += ch
+print(result)</pre>
+<div class='ch'><span>① Zaa X</span><span>② Bca Z</span><span>③ Zay X</span><span>④ Abz Y</span><span>⑤ Zay Y</span></div>
+</div>
+<div class='item'><p class='q'><b>9.</b> 다음은 선택 정렬로 데이터를 정렬하는 코드이다. 실행 후 data가 내림차순 [9, 7, 5, 3, 1]이 되도록 ( 가 )에 들어갈 것으로 가장 적절한 것은? <span class='sc'>[3.7점]</span></p>
+<pre>data = [3, 9, 1, 7, 5]
+n = len(data)
+for i in range(n - 1):
+    idx = i
+    for j in range(i + 1, n):
+        if ( 가 ):
+            idx = j
+    data[i], data[idx] = data[idx], data[i]</pre>
+<div class='ch'><span>① data[j] &lt; data[idx]</span><span>② data[j] &gt; data[j + 1]</span><span>③ data[idx] &gt; data[j]</span><span>④ data[j] == data[idx]</span><span>⑤ data[j] &gt; data[idx]</span></div>
+</div>
+<div class='item'><p class='q'><b>10.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[4.4점]</span></p>
+<pre>arr = [2, 1, 3, 5, 4]
+n = len(arr)
+passes = 0
+for i in range(n - 1):
+    swapped = False
+    for j in range(n - 1 - i):
+        if arr[j] &gt; arr[j + 1]:
+            arr[j], arr[j + 1] = arr[j + 1], arr[j]
+            swapped = True
+    passes += 1
+    if swapped == False:
+        break
+print(passes, arr)</pre>
+<div class='ch'><span>① 1 [1, 2, 3, 4, 5]</span><span>② 2 [1, 2, 3, 4, 5]</span><span>③ 4 [1, 2, 3, 4, 5]</span><span>④ 3 [1, 2, 3, 4, 5]</span><span>⑤ 2 [1, 2, 3, 5, 4]</span></div>
+</div>
+<div class='item'><p class='q'><b>11.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[3.6점]</span></p>
+<pre>s = &quot;Information&quot;
+t = s[-4:] + s[:2]
+print(t.upper(), t.count(&quot;n&quot;))</pre>
+<div class='ch'><span>① TIONIN 2</span><span>② TIONIN 1</span><span>③ TIONINF 2</span><span>④ tionIn 2</span><span>⑤ TIONIN 3</span></div>
+</div>
+<div class='item'><p class='q'><b>12.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[4점]</span></p>
+<pre>t = 3725
+h = t // 3600
+m = t % 3600 // 60
+s = t % 60
+print(f&quot;{h}:{m}:{s}&quot;)</pre>
+<div class='ch'><span>① 1:62:5</span><span>② 1:2:3725</span><span>③ 1:2.08:5</span><span>④ 1:2:5</span><span>⑤ 0:62:5</span></div>
+</div>
+<div class='item'><p class='q'><b>13.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[4.3점]</span></p>
+<pre>result = 1
+i = 1
+while i &lt; 20:
+    result *= i
+    if result &gt; 100:
+        break
+    i += 2
+print(i, result)</pre>
+<div class='ch'><span>① 5 15</span><span>② 9 945</span><span>③ 7 15</span><span>④ 6 105</span><span>⑤ 7 105</span></div>
+</div>
+<div class='item'><p class='q'><b>14.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[4.1점]</span></p>
+<pre>word = [&quot;P&quot;, &quot;Y&quot;, &quot;T&quot;, &quot;H&quot;, &quot;O&quot;, &quot;N&quot;]
+word[1], word[4] = word[4], word[1]
+print(word[0] + word[2] + word[4], word.index(&quot;Y&quot;))</pre>
+<div class='ch'><span>① PTO 4</span><span>② PTY 1</span><span>③ PTO 1</span><span>④ PTY 4</span><span>⑤ POY 4</span></div>
+</div>
+<div class='item'><p class='q'><b>15.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[3.4점]</span></p>
+<pre>stock = {&#x27;apple&#x27;: 5, &#x27;pear&#x27;: 0, &#x27;kiwi&#x27;: 7}
+for k in list(stock.keys()):
+    if stock[k] == 0:
+        stock.pop(k)
+stock[&#x27;kiwi&#x27;] -= 2
+print(stock, sum(stock.values()))</pre>
+<div class='ch'><span>① {&#x27;apple&#x27;: 5, &#x27;pear&#x27;: 0, &#x27;kiwi&#x27;: 5} 10</span><span>② {&#x27;apple&#x27;: 5, &#x27;kiwi&#x27;: 5} 10</span><span>③ {&#x27;apple&#x27;: 5, &#x27;kiwi&#x27;: 7} 12</span><span>④ {&#x27;apple&#x27;: 5, &#x27;kiwi&#x27;: 5} 12</span><span>⑤ {&#x27;kiwi&#x27;: 5} 5</span></div>
+</div>
+<div class='item'><p class='q'><b>16.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[4.2점]</span></p>
+<pre>d = {&#x27;a&#x27;: [1, 2], &#x27;b&#x27;: [3]}
+d[&#x27;b&#x27;].append(4)
+d[&#x27;c&#x27;] = []
+for x in d[&#x27;a&#x27;]:
+    d[&#x27;c&#x27;].append(x)
+for x in d[&#x27;b&#x27;]:
+    d[&#x27;c&#x27;].append(x * 10)
+print(len(d[&#x27;c&#x27;]), d[&#x27;c&#x27;][-1])</pre>
+<div class='ch'><span>① 4 40</span><span>② 4 4</span><span>③ 3 40</span><span>④ 4 30</span><span>⑤ 2 40</span></div>
+</div>
+<div class='item'><p class='q'><b>17.</b> &lt;보기&gt;의 세 상황에 NFC, 블루투스, 지그비를 하나씩 서로 다르게 배정하려고 한다. 교과서에 제시된 각 기술의 통신 가능 거리만으로 판단할 때, (가)~(다)에 배정한 것으로 가장 적절한 것은? <span class='sc'>[4.2점]</span></p>
+<div class='box'>(가) 약 5 cm 거리에서 스마트폰을 단말기에 대어 결제한다.<br>(나) 약 50 m 떨어진 창고 곳곳의 센서들을 무선으로 연결한다.<br>(다) 손목에 찬 기기와 약 1 m 떨어진 스마트폰을 연결한다.</div>
+<div class='ch'><span>① NFC – 블루투스 – 지그비</span><span>② NFC – 지그비 – 블루투스</span><span>③ 블루투스 – 지그비 – NFC</span><span>④ 지그비 – 블루투스 – NFC</span><span>⑤ 지그비 – NFC – 블루투스</span></div>
+</div>
+<div class='item'><p class='q'><b>18.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? (단, 슬라이싱에서 끝 인덱스가 문자열 길이를 넘으면 있는 데까지만 잘라 온다.) <span class='sc'>[4.3점]</span></p>
+<pre>plain = &quot;DATAKEY&quot;
+key = [3, 1, 2]
+result = &quot;&quot;
+for start in range(0, len(plain), 3):
+    block = plain[start:start+3]
+    for k in key:
+        if k &lt;= len(block):
+            result += block[k-1]
+print(result)</pre>
+<div class='ch'><span>① TDAEAK</span><span>② TDAEKAY</span><span>③ DATAKEY</span><span>④ TDAEAKY</span><span>⑤ TDAKEAY</span></div>
+</div>
+</div><h2>단답형 문항</h2><p>OMR 카드 뒷면에 볼펜으로 답을 작성하시오.</p><div class='cols'>
+<div class='item'><p class='q'><b>[단답형1].</b> &lt;보기&gt;의 상황 A~C에 가장 알맞은 기법의 이름을 순서대로 쓰고, C에서 쇼핑몰이 결제 정보를 복호화할 때 쓰는 키의 이름을 쓰시오. <span class='sc'>[4점]</span></p>
+<div class='box'>A: 웹 사이트는 회원의 비밀번호를 그대로 저장하지 않고 변환한 값만 저장해 두었다가, 로그인 때 입력값을 같은 방법으로 변환해 저장된 값과 같은지 비교한다.<br>B: 내 노트북의 대용량 사진 폴더를 내가 정한 키 하나로 빠르게 암호화하여 외장 하드에 보관한다.<br>C: 처음 이용하는 쇼핑몰이 누구나 받을 수 있게 공개한 키로 내 결제 정보를 암호화해 보내면, 쇼핑몰만 그 내용을 열어 볼 수 있다.</div>
+</div>
+<div class='item'><p class='q'><b>[단답형2].</b> 파이썬 코드의 출력 결과를 쓰시오. <span class='sc'>[4점]</span></p>
+<pre>s = &quot;AAAAAAAAAAAABBBC&quot;
+r = &quot;&quot;
+i = 0
+while i &lt; len(s):
+    j = i
+    while j &lt; len(s) and s[j] == s[i]:
+        j += 1
+    r += f&quot;{s[i]}{j - i}&quot;
+    i = j
+print(r, int((1 - len(r) / len(s)) * 100))</pre>
+</div>
+<div class='item'><p class='q'><b>[단답형3].</b> 평문 PYTHON을 단순 전치 암호화하였더니 암호문 YHNPTO가 되었다. 이 암호문을 같은 키로 한 번 더 암호화한 결과를 쓰시오. (단, 암호화 키의 i번째 수가 k이면 암호문의 i번째 글자는 평문의 k번째 글자이다.) <span class='sc'>[4점]</span></p>
+</div>
+<div class='item'><p class='q'><b>[단답형4].</b> 암호문 GFQE는 평문을 먼저 키 2인 카이사르 암호로 바꾼 뒤, 그 결과를 키 4-3-2-1로 단순 전치 암호화하여 만든 것이다. 원래 평문을 쓰시오. (단, 전치 키의 i번째 수가 k이면 암호문의 i번째 글자는 바꾸기 전 문자열의 k번째 글자이다.) <span class='sc'>[4점]</span></p>
+</div>
+<div class='item'><p class='q'><b>[단답형5].</b> 파이썬 코드의 출력 결과를 쓰시오. <span class='sc'>[4점]</span></p>
+<pre>data = [4, 7, 1, 9, 3]
+keys = [7, 2, 9]
+total = 0
+for key in keys:
+    for x in data:
+        total += 1
+        if x == key:
+            break
+print(total)</pre>
+</div>
+<div class='item'><p class='q'><b>[단답형6].</b> 파이썬 코드의 출력 결과를 쓰시오. <span class='sc'>[5점]</span></p>
+<pre>a = [3, 8, 2, 8, 5]
+b = sorted(a)
+a.sort(reverse=True)
+c = a.pop()
+print(a, b[c], a.index(8))</pre>
+</div>
+<div class='item'><p class='q'><b>[단답형7].</b> 파이썬 코드의 출력 결과를 쓰시오. <span class='sc'>[5점]</span></p>
+<pre>def func(n):
+    if n &lt;= 0:
+        return
+    print(n, end=&#x27;&#x27;)
+    func(n - 2)
+    func(n - 3)
+func(5)</pre>
+</div>
+</div></body></html>

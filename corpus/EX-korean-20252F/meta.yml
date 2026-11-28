@@ -1,0 +1,14 @@
+id: EX-korean-20252F
+title: "2025_2학기_기말_1학년_공통국어2_고사원안.hwp"
+grade: 1
+exam_code: "2025-2F"
+variant: master
+pages: 14 # 표지 포함 렌더 실측(261011)
+items: 31
+render_dpi: 160
+render_tool: "HWP CreatePageImage + Pillow PNG (261011)"
+transcribed_at: 2026-08-27
+method: "hwp2md.py 변환 텍스트 + HWP 모델(EQED 0건) 계측; 261011 시스템 직접 정제(사용자 승인 D2) — 페이지 렌더·이미지 대조, 본문 수정 0"
+confidence: medium
+answer_key: null
+catalog_ref: null

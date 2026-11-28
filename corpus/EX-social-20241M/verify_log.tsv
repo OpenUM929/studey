@@ -1,0 +1,32 @@
+date	step	target	decision	evidence	reason	confidence	actor
+2026-09-02	transcribe	전체 문항(선언 선택형 24·서답형 4)	transcribed	origin_data/2024_1학기_1학년_중간/2024_1학기_중간_1학년_통합사회_고사원안.hwp → corpus/EX-social-20241M/transcript.md	hwp2md.py(hwp5html)로 변환한 텍스트를 축자 보존해 전사했다. 배점 표식 실측 33건(참고값), 서답형 문두 4건, 이미지 참조 14회/고유 12건. 유형·정답 판단은 추가하지 않았다.	high	main-loop
+2026-09-02	transcribe	이미지 14회/12건	transcribed	corpus/_images/EX-social-20241M/bindata (12파일)	본문 마커와 추출 파일을 대조했다. 이미지 내용 판단은 하지 않는다.	high	main-loop
+2026-10-11	transcribe	페이지 이미지 p01~p08	transcribed	corpus/_images/EX-social-20241M/p01~p08.png; output/261011/render_EX-social-20241M.json(sha256)	사용자 승인 D2(261011) 시스템 직접 정제: HWP CreatePageImage 160dpi 8면 렌더 후 transcript 전 문항을 이미지와 대조. 본문 수정 0. 유형·정답 판단 없음	high	main-loop
+2026-10-11	classify	선택1	F-01 proposal	corpus/_images/EX-social-20241M/p02.png; transcript.md L52-62	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택2	F-02 proposal	corpus/_images/EX-social-20241M/p02.png; transcript.md L63-70	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택3	F-02 proposal	corpus/_images/EX-social-20241M/p02.png; transcript.md L71-79	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택4	F-03 proposal	corpus/_images/EX-social-20241M/p02.png; transcript.md L80-95	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택5	F-03 proposal	corpus/_images/EX-social-20241M/p02.png; transcript.md L96-104	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택6	F-02 proposal	corpus/_images/EX-social-20241M/p03.png; transcript.md L105-113	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택7	F-06 proposal	corpus/_images/EX-social-20241M/p03.png; transcript.md L114-128	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택8	F-04 proposal	corpus/_images/EX-social-20241M/p03.png; transcript.md L129-135	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택9	F-04 proposal	corpus/_images/EX-social-20241M/p04.png; transcript.md L136-146	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택10	F-05 proposal	corpus/_images/EX-social-20241M/p04.png; transcript.md L147-157	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택11	F-05 proposal	corpus/_images/EX-social-20241M/p04.png; transcript.md L158-162	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택12	F-05 proposal	corpus/_images/EX-social-20241M/p04.png; transcript.md L163-176	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택13	F-02 proposal	corpus/_images/EX-social-20241M/p05.png; transcript.md L177-184	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택14	F-02 proposal	corpus/_images/EX-social-20241M/p05.png; transcript.md L185-192	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택15	F-02 proposal	corpus/_images/EX-social-20241M/p05.png; transcript.md L193-202	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택16	NEW-SO-b proposal	corpus/_images/EX-social-20241M/p05.png; transcript.md L203-211	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택17	F-02 proposal	corpus/_images/EX-social-20241M/p06.png; transcript.md L212-219	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택18	F-02 proposal	corpus/_images/EX-social-20241M/p06.png; transcript.md L220-227	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택19	F-02 proposal	corpus/_images/EX-social-20241M/p06.png; transcript.md L228-233	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택20	F-02 proposal	corpus/_images/EX-social-20241M/p06.png; transcript.md L234-239	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택21	F-02 proposal	corpus/_images/EX-social-20241M/p06.png; transcript.md L240-245	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택22	F-02 proposal	corpus/_images/EX-social-20241M/p07.png; transcript.md L246-254	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택23	F-02 proposal	corpus/_images/EX-social-20241M/p07.png; transcript.md L255-263	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택24	F-02 proposal	corpus/_images/EX-social-20241M/p07.png; transcript.md L264-272	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	서술1	F-07 proposal	corpus/_images/EX-social-20241M/p08.png; transcript.md L273-279	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	서술2	F-07 proposal	corpus/_images/EX-social-20241M/p08.png; transcript.md L280-283	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	서술3	F-07 proposal	corpus/_images/EX-social-20241M/p08.png; transcript.md L284-293	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	서술4	F-07 proposal	corpus/_images/EX-social-20241M/p08.png; transcript.md L294-301	원본 직독;261011_32_type_analysis_EX-social-20241M.md;author-selfcheck;Claude Opus 5.5	high	type-proposer

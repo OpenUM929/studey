@@ -1,0 +1,17 @@
+[
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 63,
+    "text": "| 53 | 2025_2학기_1학년_중간/2025_2학기_중간_1학년_공통수학2_고사원안.hwp | 2025-2중간-수학 | HWP | 분석완료 | 261007 | Cycle-0 S1 Codex/OMX(260827): EX-math2-20252M 전사·meta·verify_log 완료; EQED 188건과 PARA_TEXT 66문단을 원본 순서로 대조, 유형 분석·카탈로그 반영은 Opus 제안/판정 전 미실행 / 261006 type-proposer 유형 분석(261006_25·26): 기존 15종 기출 확인, 신규 후보 2, 정답지 대조 단답 18/18 / 261007 math2.md 카탈로그 반영(사용자 승인 — 15종 검증 승격, 신규 후보 2종 ID 미발부 등재) |"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 61,
+    "text": "260902\tEX-math2-20252M\tPROVISIONAL\t—\t—\t0\t[PROVISIONAL] 1차 분류: 22문항 provenance-first, output/260902/EX-math2-20252M_classification.md (40410F0) — 회람 대기"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 80,
+    "text": "261007\tEX-math2-20252M\tNEW-SM2-A, NEW-SM2-B (ID 미발부 — 카탈로그 말미 후보 절)\tSM2-01·02·03·08·09·12·14·15·18·19·25·26·27·31·33 검증(부교재)→검증 (2025-2M)\t-\t0\ttype-proposer 261006_25/26 — 22문항 전수 해부, BLOCKED 0(260831 단답17 BLOCKED 해제: p07에 f 정의 확인), 정답지 단답 18/18 일치, Tier(§0) T1 4/T2 6/T3 11/T4 1; transcript L130-136 전사 정정 요청 / 261007 math2.md 카탈로그 반영(사용자 승인; 260902 PROVISIONAL 행의 후속)"
+  }
+]

@@ -1,0 +1,23 @@
+{
+ "unit": "EX-korean-20242F",
+ "N_meta": 30,
+ "M": 30,
+ "duplicates": [],
+ "score_total": "100.0",
+ "warnings": [],
+ "type_counts": {
+  "K-03": 3,
+  "K-05": 4,
+  "K-06": 6,
+  "K-07": 3,
+  "K-08": 1,
+  "K-09": 1,
+  "K-10": 2,
+  "K-12": 6,
+  "NEW-KO-A": 1,
+  "NEW-KO-B": 1,
+  "NEW-KO-C": 2
+ },
+ "independence": "author-selfcheck (Claude Opus 5.5)",
+ "pass": true
+}

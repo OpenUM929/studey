@@ -1,0 +1,27 @@
+date	step	target	decision	evidence	reason	confidence	actor
+2026-09-02	transcribe	전체 문항(선언 선택형 None·서답형 23)	transcribed	origin_data/2024_1학기_1학년_기말/2024_1학기_기말_1학년_수학_고사원안.hwp → corpus/EX-math1-20241F/transcript.md	hwp2md.py(hwp5html)로 변환한 텍스트를 축자 보존해 전사했다. 배점 표식 실측 23건(참고값), 서답형 문두 0건, 이미지 참조 2회/고유 2건. 유형·정답 판단은 추가하지 않았다.	high	main-loop
+2026-09-02	transcribe	이미지 2회/2건	transcribed	corpus/_images/EX-math1-20241F/bindata (2파일)	본문 마커와 추출 파일을 대조했다. 이미지 내용 판단은 하지 않는다.	high	main-loop
+2026-10-11	transcribe	페이지 이미지 p01~p07	transcribed	corpus/_images/EX-math1-20241F/p01~p07.png; output/261011/render_EX-math1-20241F.json(sha256)	사용자 승인 D2(261011) 시스템 직접 정제: HWP CreatePageImage 160dpi 7면 렌더 후 transcript 전 문항을 이미지와 대조. 본문 수정 0. 유형·정답 판단 없음	high	main-loop
+2026-10-11	classify	단답1	SM2-03 proposal	corpus/_images/EX-math1-20241F/p02.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답2	SM2-26 proposal	corpus/_images/EX-math1-20241F/p02.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답3	SM-14 proposal	corpus/_images/EX-math1-20241F/p02.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답4	SM2-21 proposal	corpus/_images/EX-math1-20241F/p02.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답5	SM2-07 proposal	corpus/_images/EX-math1-20241F/p02.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답6	NEW-SM-D proposal	corpus/_images/EX-math1-20241F/p02.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답7	SM2-01 proposal	corpus/_images/EX-math1-20241F/p03.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답8	SM2-21 proposal	corpus/_images/EX-math1-20241F/p03.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답9	SM2-08 proposal	corpus/_images/EX-math1-20241F/p03.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답10	SM-12 proposal	corpus/_images/EX-math1-20241F/p03.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답11	SM2-30 proposal	corpus/_images/EX-math1-20241F/p04.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답12	SM2-28 proposal	corpus/_images/EX-math1-20241F/p04.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답13	NEW-SM-E proposal	corpus/_images/EX-math1-20241F/p04.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답14	SM2-08 proposal	corpus/_images/EX-math1-20241F/p04.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답15	SM-13 proposal	corpus/_images/EX-math1-20241F/p05.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답16	NEW-SM-E proposal	corpus/_images/EX-math1-20241F/p05.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답17	SM2-25 proposal	corpus/_images/EX-math1-20241F/p05.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답18	SM2-33 proposal	corpus/_images/EX-math1-20241F/p05.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답19	SM2-11 proposal	corpus/_images/EX-math1-20241F/p06.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답20	SM2-06 proposal	corpus/_images/EX-math1-20241F/p06.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답21	SM2-18 proposal	corpus/_images/EX-math1-20241F/p06.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답22	SM2-19 proposal	corpus/_images/EX-math1-20241F/p07.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	단답23	SM2-18 proposal	corpus/_images/EX-math1-20241F/p07.png; transcript.md L40-40	원본 직독;261011_21_type_analysis_EX-math1-20241F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer

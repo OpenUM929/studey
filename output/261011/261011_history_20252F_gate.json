@@ -1,0 +1,21 @@
+{
+ "unit": "EX-history-20252F",
+ "N_meta": 29,
+ "M": 29,
+ "duplicates": [],
+ "score_total": "100.0",
+ "warnings": [],
+ "type_counts": {
+  "NEW-HI-1×현대(영역ID미발급)": 1,
+  "NEW-HI-2×현대(영역ID미발급)": 3,
+  "NEW-HI-3×일제강점기(영역ID미발급)": 1,
+  "한국사:F-01×일제강점기(영역ID미발급)": 1,
+  "한국사:F-01×현대(영역ID미발급)": 10,
+  "한국사:F-02×현대(영역ID미발급)": 2,
+  "한국사:F-03×현대(영역ID미발급)": 1,
+  "한국사:F-07×현대(영역ID미발급)": 4,
+  "한국사:F-08×현대(영역ID미발급)": 6
+ },
+ "independence": "author-selfcheck (Claude Opus 5.5)",
+ "pass": true
+}

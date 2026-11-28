@@ -1,0 +1,72 @@
+{
+ "source": "C:\\dev\\study\\origin_data\\2025_1학기_1학년_중간\\2025_1학기_중간_1학년_공통수학1_고사원안.hwp",
+ "page_count": 8,
+ "dpi": 160,
+ "tool": "HWP CreatePageImage + Pillow PNG",
+ "pages": [
+  {
+   "path": "C:/dev/study/corpus/_images/EX-math1-20251M/p01.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "0da822328a6fd063853a429f3ea9c202100489c8372ed2a2048abf99af23e920"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-math1-20251M/p02.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "c1114357d13db76c3801688308adab8536f242bbff8ac3cf32dca9bdfd1bf8b1"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-math1-20251M/p03.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "ad00d7b1c2081322429643ac331b00dda931101ff756e78d930c2f92d72e2de7"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-math1-20251M/p04.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "13d08c80a0008203720a3803f652b4d739dbbaaea7c585970f24c9abd2e858f0"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-math1-20251M/p05.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "a11eb4ae372455aaff3f9c6d9cfe2ad4061986a08a095145e9203fbeef328c72"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-math1-20251M/p06.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "96a06857a239002e3debb04a0f31265e7d01ec5a23fd76eb6dce7d9defc948aa"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-math1-20251M/p07.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "816565a3f86a0a472f9fe34740b311718d0f8394efe213b5bbcaff0c838775e1"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-math1-20251M/p08.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "2304cb1254e4415768c05d62ea1301b86e9ef795ef87d463875b4fd1aa3cd2aa"
+  }
+ ]
+}

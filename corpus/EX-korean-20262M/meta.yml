@@ -1,0 +1,18 @@
+id: EX-korean-20262M
+title: "1학년2학기_중간_공통국어2.pdf (2026학년도 2학기 공통국어2과 중간고사 문제지, 상산고등학교)"
+grade: 1                   # 기출(학생 풀이본) — CLAUDE.md 원칙 6
+exam_code: "2026-2M"       # 2026년 2학기 중간고사 (표지 인쇄 확인)
+variant: student           # 학생 풀이본 — 필기구 풀이 흔적 확인 (261014 재검증, 구 master 오판 정정)
+pages: 12                   # 물리쪽수(표지 포함). 표지 인쇄 선언 "총 11쪽"은 본문 쪽수
+items: 36                  # 인쇄 선언 합계 = 전사 ID, 대조 일치
+scope: full                # 문항 귀속 전수 확보 (261014 재검증) — BLOCKED 0, 잔류 미확정→0 (사용자 판정 12건 적용)
+                           #   S3 분모는 36 중 미확정 제외. 미확정은 미출제가 아니다.
+render_dpi: 160            # corpus/_images/EX-korean-20262M/pNN.png 12장, PyMuPDF 렌더
+render_tool: "PyMuPDF"     # + PIL 180도 회전 보정 (양면 스캔 뒷면=짝수면 뒤집힘, 261014, 내용 무변형)
+render_rotation: 180       # 짝수면 180도 회전 보정. 구 -90 기록은 오판이므로 정정
+transcribed_at: "2026-10-14"  # ISO 8601. vision 직접 판독 + OCR 교차 재검증 (아래 method)
+method: "PyMuPDF PNG(dpi160) + 짝수면 180도 보정 + vision 직접 판독(p05/p11) + Windows OCR(ko) 교차. 현대산문 2건 2-a. 261014 재검증"
+confidence: medium            # high|medium|low
+answer_key: null           # 동일 단위 내 정답지 없음
+catalog_ref: null          # 분류 전이므로 미발급
+adjudicated_at: "2026-10-14"  # 사용자 판정 12건 verbatim 적용, 잔류 미확정 0 (output/261015/resolved.json 83건)

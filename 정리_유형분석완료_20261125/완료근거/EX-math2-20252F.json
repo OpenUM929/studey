@@ -1,0 +1,17 @@
+[
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 160,
+    "text": "- EX-math2-20252F 23 · EX-math1-20242F 22 = 45/45문항: Opus 직접 정제(D2)·문항별 분석(261011_05·_14, 작성자 계산 키 일치 23/23·22/22) → 갱신안 output/261011/261011_15 → 사용자 승인(E-MA1~3) → math2.md +138줄(후보 NEW-SM2-C~N 12종, 머리 실측 1줄, 추세), math1.md +6줄(경우의 수 빈도 5, 이관 메모). D1(2024-2M 접두어)은 SM2 연장으로 종결."
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 60,
+    "text": "260902\tEX-math2-20252F\tPROVISIONAL\t—\t—\t0\t[PROVISIONAL] 1차 분류: 23문항 provenance-first, output/260902/EX-math2-20252F_classification.md (763C61D) — 회람 대기"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 108,
+    "text": "261011\tEX-math2-20252F\tNEW-SM2-C,D,E,F,G,H,I,J,K,L\tmath2:후보 블록 신설(2025-2F 23문항 전부)\t-\tpending_ID_curriculum_Tier\tcatalog_apply:261011_15 §2-a;E-MA1~3;opus_analysis(D2 direct refine 261011);user_approved;not_independent_audit;ID_unissued"
+  }
+]

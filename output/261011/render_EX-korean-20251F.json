@@ -1,0 +1,96 @@
+{
+ "source": "C:\\dev\\study\\origin_data\\2025_1학기_1학년_기말\\2025_1학기_기말_1학년_공통국어1_고사원안.hwp",
+ "page_count": 11,
+ "dpi": 160,
+ "tool": "HWP CreatePageImage + Pillow PNG",
+ "pages": [
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20251F/p01.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "5a4f117eb6200b7051170e022860177bda5b6401aaf4ead1608a0c06e8fe18ce"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20251F/p02.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "1ad97f5bd01c1039809b861ad1462b5489c81a3c8100c84c2a924c91c3a26b01"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20251F/p03.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "7fa20249fc0afc8ddad604b3ff85f619f3a67dc401f62037645044140a61fecd"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20251F/p04.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "10a563e3341f695a9ba67869887b3644951d202da3a3dcd213431b9db6e8eaa9"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20251F/p05.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "50d1b9ca12d216eb642a96baf76a49750f5d6c3767e0c42d64738d8db08c0515"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20251F/p06.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "5612344e6ed05cddfa1cb5d817fe405e5fba2fb201351d947d9c0365b46ad255"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20251F/p07.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "ef54c7eab21ddb7143a53b56b283c9fe17e8e08b59a747f4386d22ccfa931dab"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20251F/p08.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "228238921484adb62ed8fe5bbc66c3127cb0ce94f571a13578eff7b30267b23a"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20251F/p09.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "9cb2cae2df08b63b61f10610f18b106197b1c2354554962dab3ff0695ca99c6f"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20251F/p10.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "6fdd1b05bd2b5787cae9d77a1ec51c614d04c1859467dec44401daea6aee07c8"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-korean-20251F/p11.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "d3c33e0e9764f98a737b9e50801e6be6c9b9ebf2fbfc5fca9297aba5ab654141"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "unit": "EX-korean-20251M",
+ "N_meta": 29,
+ "M": 29,
+ "duplicates": [],
+ "score_total": "100.0",
+ "warnings": [],
+ "type_counts": {
+  "K-05": 2,
+  "K-06": 6,
+  "K-08": 4,
+  "K-09": 3,
+  "K-10": 6,
+  "K-12": 5,
+  "NEW-KO-A": 1,
+  "NEW-KO-C": 2
+ },
+ "independence": "author-selfcheck (Claude Opus 5.5)",
+ "pass": true
+}

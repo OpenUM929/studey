@@ -1,0 +1,2622 @@
+{
+  "author": "Codex/OMX",
+  "model": "gpt-6-astra",
+  "effort": "medium",
+  "host_session": "01a09d46-92a7-7b02-be59-45627fa277a3",
+  "host_turn": "01a09d50-f7a8-7be3-b5e2-1145f48705a1",
+  "round": 2,
+  "scope": "full",
+  "expected": [
+    "A/1",
+    "A/2",
+    "A/3",
+    "A/4",
+    "A/5",
+    "A/6",
+    "A/7",
+    "A/8",
+    "A/9",
+    "A/10",
+    "A/11",
+    "A/12",
+    "A/13",
+    "A/14",
+    "A/15",
+    "A/16",
+    "A/17",
+    "A/18",
+    "A/19",
+    "A/20",
+    "A/21",
+    "A/22",
+    "A/23",
+    "A/24",
+    "A/25",
+    "B/1",
+    "B/2",
+    "B/3",
+    "B/4",
+    "B/5",
+    "B/6",
+    "B/7",
+    "B/8",
+    "B/9",
+    "B/10",
+    "B/11",
+    "B/12",
+    "B/13",
+    "B/14",
+    "B/15",
+    "B/16",
+    "B/17",
+    "B/18",
+    "B/19",
+    "B/20",
+    "B/21",
+    "B/22",
+    "B/23",
+    "B/24",
+    "B/25"
+  ],
+  "observed": [
+    "A/20",
+    "A/22",
+    "B/7",
+    "B/11",
+    "B/13",
+    "B/18",
+    "A/1",
+    "A/2",
+    "A/3",
+    "A/4",
+    "A/5",
+    "A/6",
+    "A/7",
+    "A/8",
+    "A/9",
+    "A/10",
+    "A/11",
+    "A/12",
+    "A/13",
+    "A/14",
+    "A/15",
+    "A/16",
+    "A/17",
+    "A/18",
+    "A/19",
+    "A/21",
+    "A/23",
+    "A/24",
+    "A/25",
+    "B/1",
+    "B/2",
+    "B/3",
+    "B/4",
+    "B/5",
+    "B/6",
+    "B/8",
+    "B/9",
+    "B/10",
+    "B/12",
+    "B/14",
+    "B/15",
+    "B/16",
+    "B/17",
+    "B/19",
+    "B/20",
+    "B/21",
+    "B/22",
+    "B/23",
+    "B/24",
+    "B/25"
+  ],
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "author_check_warnings": [],
+  "author_checks": {
+    "A/20": {
+      "tested_inputs": 495,
+      "best": 90,
+      "winners": [
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "analytical_proof": "gap contributions, bounded integer equality, 3 cases",
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "A/22": {
+      "tested_inputs": 210,
+      "answers": [
+        "ABAACCBA"
+      ],
+      "without_top": [
+        "ABAACCBA",
+        "ABCCAABA",
+        "ACAABBCA",
+        "ACBBAACA"
+      ]
+    },
+    "B/7": {
+      "tested_inputs": 3480,
+      "answers": [
+        [
+          28,
+          [
+            "E",
+            "B",
+            "C",
+            "A",
+            "D"
+          ],
+          5
+        ],
+        [
+          28,
+          [
+            "E",
+            "B",
+            "C",
+            "D",
+            "A"
+          ],
+          5
+        ],
+        [
+          28,
+          [
+            "B",
+            "E",
+            "C",
+            "A",
+            "D"
+          ],
+          5
+        ],
+        [
+          28,
+          [
+            "B",
+            "E",
+            "C",
+            "D",
+            "A"
+          ],
+          5
+        ]
+      ]
+    },
+    "B/11": {
+      "tested_parameters": 100,
+      "tested_assignments": 1600,
+      "failures": [
+        [
+          3,
+          10,
+          9,
+          1
+        ],
+        [
+          4,
+          11,
+          9,
+          2
+        ],
+        [
+          5,
+          12,
+          9,
+          3
+        ]
+      ],
+      "general_proof": "answer document, not finite-test inference"
+    },
+    "B/13": {
+      "first_triples_tested": 216,
+      "answers": [
+        [
+          2,
+          5,
+          1,
+          4,
+          3,
+          6,
+          2,
+          4
+        ]
+      ],
+      "missing_checksum_candidates": [
+        [
+          [
+            1,
+            6,
+            1,
+            3,
+            4,
+            6,
+            1,
+            5
+          ],
+          1
+        ],
+        [
+          [
+            2,
+            5,
+            1,
+            4,
+            3,
+            6,
+            2,
+            4
+          ],
+          3
+        ],
+        [
+          [
+            3,
+            4,
+            1,
+            5,
+            2,
+            6,
+            3,
+            3
+          ],
+          0
+        ],
+        [
+          [
+            4,
+            3,
+            1,
+            6,
+            1,
+            6,
+            4,
+            2
+          ],
+          2
+        ]
+      ],
+      "enumeration_completeness": "first triple fixes every next cell by its window sum"
+    },
+    "B/18": {
+      "tested_inputs": 252,
+      "answers": [
+        [
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "A/1": {
+      "tested_integers": 900000,
+      "answers": [
+        156798,
+        193428,
+        523461
+      ],
+      "redundant_guard": "distinct digits removes no additional solution for this target; not counted as independent difficulty"
+    },
+    "A/2": {
+      "tested_inputs": 12870,
+      "answer": 0,
+      "termination_histogram": {
+        "9": 256,
+        "15": 6400,
+        "14": 3200,
+        "12": 832,
+        "13": 1536,
+        "11": 384,
+        "10": 192,
+        "5": 16,
+        "7": 32,
+        "6": 16,
+        "3": 4,
+        "2": 2
+      },
+      "removed_count_constraint_witness_steps": 8
+    },
+    "A/3": {
+      "tested_orders": 720,
+      "answer": 302,
+      "recurrence_rows": [
+        [
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          1,
+          11,
+          11,
+          1
+        ],
+        [
+          1,
+          26,
+          66,
+          26,
+          1
+        ],
+        [
+          1,
+          57,
+          302,
+          302,
+          57,
+          1
+        ]
+      ]
+    },
+    "A/4": {
+      "reachable_states": 14328,
+      "terminal_answers": [
+        "B",
+        "BAB",
+        "BABAB",
+        "BABABAB",
+        "BABABABAB",
+        "BABABABABAB",
+        "BABABABABABAB"
+      ],
+      "all_candidate_constructions": [
+        {
+          "t": 0,
+          "choices": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "output": [
+            "B"
+          ]
+        },
+        {
+          "t": 1,
+          "choices": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2
+          ],
+          "output": [
+            "B",
+            "A",
+            "B"
+          ]
+        },
+        {
+          "t": 2,
+          "choices": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            4
+          ],
+          "output": [
+            "B",
+            "A",
+            "B",
+            "A",
+            "B"
+          ]
+        },
+        {
+          "t": 3,
+          "choices": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            4,
+            6
+          ],
+          "output": [
+            "B",
+            "A",
+            "B",
+            "A",
+            "B",
+            "A",
+            "B"
+          ]
+        },
+        {
+          "t": 4,
+          "choices": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            2,
+            4,
+            6,
+            8
+          ],
+          "output": [
+            "B",
+            "A",
+            "B",
+            "A",
+            "B",
+            "A",
+            "B",
+            "A",
+            "B"
+          ]
+        },
+        {
+          "t": 5,
+          "choices": [
+            0,
+            1,
+            0,
+            0,
+            2,
+            4,
+            6,
+            8,
+            10
+          ],
+          "output": [
+            "B",
+            "A",
+            "B",
+            "A",
+            "B",
+            "A",
+            "B",
+            "A",
+            "B",
+            "A",
+            "B"
+          ]
+        },
+        {
+          "t": 6,
+          "choices": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12
+          ],
+          "output": [
+            "B",
+            "A",
+            "B",
+            "A",
+            "B",
+            "A",
+            "B",
+            "A",
+            "B",
+            "A",
+            "B",
+            "A",
+            "B"
+          ]
+        }
+      ]
+    },
+    "A/5": {
+      "answer": [
+        0,
+        60,
+        72,
+        75,
+        76,
+        77
+      ],
+      "minimum": 77,
+      "bounded_gap_solutions": [
+        [
+          0,
+          60,
+          72,
+          75,
+          76,
+          77
+        ]
+      ],
+      "direct_small_domain_tests": 8568,
+      "general_minimality": "answer proof; finite tests are not the proof"
+    },
+    "A/6": {
+      "tested_valid_inputs": 216,
+      "answers": [
+        [
+          6,
+          3,
+          5,
+          2
+        ]
+      ],
+      "without_capacity_one": [
+        [
+          1,
+          8,
+          5,
+          2
+        ],
+        [
+          6,
+          3,
+          5,
+          2
+        ],
+        [
+          8,
+          1,
+          5,
+          2
+        ]
+      ],
+      "without_capacity_six": [
+        [
+          3,
+          6,
+          5,
+          2
+        ],
+        [
+          6,
+          3,
+          5,
+          2
+        ]
+      ]
+    },
+    "A/7": {
+      "tested_column_assignments": 1296,
+      "valid_inputs": 28,
+      "minimum": 10,
+      "minimizer_count": 24,
+      "examples": [
+        [
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    "A/8": {
+      "tested_strings": 19683,
+      "answer": 72,
+      "unique_local_order_signatures": 72,
+      "example": "AABACBBCCA"
+    },
+    "A/9": {
+      "tested_inputs": 165,
+      "possible_lengths": [
+        2
+      ],
+      "example_indices": [
+        1,
+        5
+      ],
+      "universal_claim": "proved in answer; tested every specified input as additional check"
+    },
+    "A/10": {
+      "tested_valid_inputs": 2177,
+      "maximum": 9,
+      "all_maximizers": [
+        [
+          2,
+          4,
+          1,
+          6,
+          3,
+          8,
+          5,
+          10,
+          7,
+          9
+        ],
+        [
+          3,
+          1,
+          5,
+          2,
+          7,
+          4,
+          9,
+          6,
+          10,
+          8
+        ]
+      ],
+      "cycle_formula_checked": true
+    },
+    "A/11": {
+      "tested_inputs": 15,
+      "fixed_tests": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "all_observation_vectors": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          2
+        ]
+      ],
+      "adaptive_depth_three_possible": false,
+      "adaptive_states_tested": 207,
+      "allowed_test_subsets": 64,
+      "minimum_fixed_and_adaptive": 4
+    },
+    "A/12": {
+      "tested_inputs": 362880,
+      "compatible_inputs": 630,
+      "direct_code_checks": 1260,
+      "constructive_candidate_set_equal": true,
+      "possible_reverse_outputs": [
+        [
+          3,
+          3,
+          4,
+          4,
+          1,
+          2,
+          2,
+          3,
+          3,
+          2
+        ]
+      ],
+      "remaining_after_reverse": 630
+    },
+    "A/13": {
+      "tested_inputs": 252252,
+      "constrained_inputs": 2926,
+      "maximum": 24,
+      "optimal_strings": 162,
+      "optimal_signatures": 7,
+      "cases": [
+        {
+          "a": [
+            1,
+            3,
+            3,
+            3
+          ],
+          "c": [
+            3,
+            3,
+            2,
+            2
+          ],
+          "strings": 18
+        },
+        {
+          "a": [
+            1,
+            3,
+            3,
+            3
+          ],
+          "c": [
+            3,
+            3,
+            3,
+            1
+          ],
+          "strings": 9
+        },
+        {
+          "a": [
+            2,
+            2,
+            2,
+            4
+          ],
+          "c": [
+            3,
+            3,
+            2,
+            2
+          ],
+          "strings": 18
+        },
+        {
+          "a": [
+            2,
+            2,
+            2,
+            4
+          ],
+          "c": [
+            4,
+            2,
+            2,
+            2
+          ],
+          "strings": 9
+        },
+        {
+          "a": [
+            2,
+            2,
+            3,
+            3
+          ],
+          "c": [
+            3,
+            3,
+            2,
+            2
+          ],
+          "strings": 72
+        },
+        {
+          "a": [
+            2,
+            2,
+            3,
+            3
+          ],
+          "c": [
+            3,
+            3,
+            3,
+            1
+          ],
+          "strings": 18
+        },
+        {
+          "a": [
+            2,
+            2,
+            3,
+            3
+          ],
+          "c": [
+            4,
+            2,
+            2,
+            2
+          ],
+          "strings": 18
+        }
+      ],
+      "witness": "AACBCCBBAABACC",
+      "example": "AACCBBACBBAACC"
+    },
+    "A/14": {
+      "tested_inputs": 924,
+      "constrained_inputs": 58,
+      "time_distribution": {
+        "6": 25,
+        "7": 31,
+        "8": 2
+      },
+      "minimum": 6,
+      "minimum_inputs": 25,
+      "maximum": 8,
+      "maximum_inputs": 2,
+      "constructed_minimum_set_equal": true,
+      "formula_matches_all_inputs": true
+    },
+    "A/15": {
+      "tested_inputs": 12870,
+      "periodic_inputs": 2,
+      "maximum_total_changes": 42,
+      "optimal_inputs": 32,
+      "optimal_rounds": 6,
+      "constructed_optimal_set_equal": true,
+      "frozen_interval_formula_matches_all_terminating_inputs": true
+    },
+    "A/16": {
+      "tested_commuting_maps": 1944,
+      "compatible_inputs": 208,
+      "class_counts": {
+        "(1, 1, 1, 1)": 1,
+        "(1, 1, 2)": 18,
+        "(2, 2)": 27,
+        "(4,)": 162
+      },
+      "guaranteed_return_steps": 12,
+      "witness": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        1,
+        2,
+        0
+      ],
+      "completeness_basis": "commutation proof in author solution; not enumeration of all 12! permutations"
+    },
+    "A/17": {
+      "optimum": 60,
+      "optimal_inputs": 185,
+      "tested_optimal_deletions": 12210,
+      "reduced_inputs": 1688,
+      "reduced_deletions": 27006,
+      "reduced_test_bounds": "length 3..7, sorted values 1..6; explicit subset sums",
+      "counterexample": [
+        1,
+        1,
+        1,
+        2,
+        3,
+        4,
+        6,
+        9,
+        13,
+        19,
+        29,
+        41
+      ],
+      "counterexample_returns": [
+        60,
+        28
+      ],
+      "unbounded_completeness": "analytical prefix bound and equality proof in author solution",
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "A/18": {
+      "full_domain_count": 7884600938,
+      "minimum": 100000000999899999,
+      "class_counts": [
+        7881440712,
+        3160010,
+        216
+      ],
+      "reduced_actual_code_tests": 9999,
+      "verification": "digit-state DP over all 18-digit inputs vs run-class coefficient count; 9999 actual-code carry checks",
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "A/19": {
+      "minimum_cost": 4,
+      "optimal_keep_count": 51,
+      "keep_subsets_checked": 4096,
+      "optimal_constructive_code_tests": 663,
+      "containing_zero": 17,
+      "reduced_order_tests": 49920,
+      "closure_table": [
+        [
+          12,
+          4,
+          12
+        ],
+        [
+          12,
+          4,
+          4
+        ],
+        [
+          12,
+          12,
+          12
+        ],
+        [
+          12,
+          5,
+          12
+        ],
+        [
+          12,
+          4,
+          4
+        ],
+        [
+          5,
+          5,
+          4
+        ],
+        [
+          12,
+          5,
+          12
+        ],
+        [
+          12,
+          12,
+          12
+        ],
+        [
+          12,
+          12,
+          12
+        ]
+      ],
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "A/21": {
+      "feasible_inputs": [
+        {
+          "input": [
+            1,
+            2,
+            4,
+            8,
+            15,
+            30,
+            60
+          ],
+          "result": [
+            0,
+            106
+          ],
+          "double_positions": [
+            15,
+            30,
+            45,
+            60,
+            75,
+            90,
+            105
+          ]
+        },
+        {
+          "input": [
+            1,
+            2,
+            4,
+            8,
+            15,
+            31,
+            59
+          ],
+          "result": [
+            0,
+            110
+          ],
+          "double_positions": [
+            15,
+            46,
+            59,
+            60,
+            61,
+            74,
+            105
+          ]
+        },
+        {
+          "input": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            29,
+            60
+          ],
+          "result": [
+            0,
+            114
+          ],
+          "double_positions": [
+            29,
+            30,
+            31,
+            60,
+            89,
+            90,
+            91
+          ]
+        },
+        {
+          "input": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            30,
+            59
+          ],
+          "result": [
+            0,
+            114
+          ],
+          "double_positions": [
+            30,
+            31,
+            59,
+            60,
+            61,
+            89,
+            90
+          ]
+        },
+        {
+          "input": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            31,
+            58
+          ],
+          "result": [
+            0,
+            114
+          ],
+          "double_positions": [
+            31,
+            58,
+            59,
+            60,
+            61,
+            62,
+            89
+          ]
+        },
+        {
+          "input": [
+            1,
+            2,
+            4,
+            8,
+            16,
+            32,
+            57
+          ],
+          "result": [
+            0,
+            118
+          ],
+          "double_positions": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63
+          ]
+        }
+      ],
+      "subset_masks": 768,
+      "reduced_no_gap_checks": 210,
+      "minimum": 106,
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "A/23": {
+      "allowed_inputs_tested": 455,
+      "qualifying": [
+        {
+          "banned": [
+            1,
+            3,
+            6
+          ],
+          "calls": 473
+        },
+        {
+          "banned": [
+            1,
+            3,
+            16
+          ],
+          "calls": 1045
+        },
+        {
+          "banned": [
+            1,
+            4,
+            6
+          ],
+          "calls": 473
+        },
+        {
+          "banned": [
+            1,
+            4,
+            17
+          ],
+          "calls": 759
+        },
+        {
+          "banned": [
+            1,
+            14,
+            16
+          ],
+          "calls": 1331
+        },
+        {
+          "banned": [
+            1,
+            14,
+            17
+          ],
+          "calls": 1331
+        },
+        {
+          "banned": [
+            2,
+            4,
+            6
+          ],
+          "calls": 473
+        },
+        {
+          "banned": [
+            2,
+            4,
+            17
+          ],
+          "calls": 759
+        },
+        {
+          "banned": [
+            2,
+            15,
+            17
+          ],
+          "calls": 1045
+        },
+        {
+          "banned": [
+            12,
+            14,
+            16
+          ],
+          "calls": 1617
+        },
+        {
+          "banned": [
+            12,
+            14,
+            17
+          ],
+          "calls": 1617
+        },
+        {
+          "banned": [
+            12,
+            15,
+            17
+          ],
+          "calls": 1617
+        }
+      ],
+      "minimum": 473,
+      "winners": [
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ]
+      ],
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "A/24": {
+      "all_pair_partitions": 30,
+      "valid_inputs": [
+        [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            4,
+            6
+          ],
+          [
+            1,
+            2,
+            6
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            3,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            6
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            3,
+            4,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            2,
+            6
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            3,
+            6
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            4,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            4,
+            6
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            6
+          ],
+          [
+            2,
+            5,
+            6
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            1,
+            2,
+            6
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            4,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            6
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            3,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            6
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            2,
+            5,
+            6
+          ],
+          [
+            3,
+            4,
+            6
+          ]
+        ]
+      ],
+      "reference_overlap": {
+        "0": 8,
+        "1": 14,
+        "3": 7,
+        "7": 1
+      },
+      "single_row_mutants": 7140,
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "A/25": {
+      "minimum_starts": 3,
+      "winning_orders": 28640,
+      "combinatorial_table": {
+        "0,1": 7680,
+        "0,2": 6400,
+        "1,0": 7680,
+        "1,2": 240,
+        "2,0": 6400,
+        "2,1": 240
+      },
+      "dp_states": 6937,
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/1": {
+      "reverse_histories_checked": 4096,
+      "eligible_initial_pairs": 330,
+      "maximum": 185,
+      "winners": [
+        [
+          43,
+          142
+        ],
+        [
+          142,
+          43
+        ]
+      ],
+      "grouped_bounds": {
+        "2": 85,
+        "3": 108,
+        "4": 146,
+        "5": 164,
+        "6": 185,
+        "7": 182,
+        "8": 178,
+        "9": 150,
+        "10": 125
+      },
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/2": {
+      "all_inputs_checked": 924,
+      "first_check_pass": 174,
+      "least_rotation_counts": {
+        "12": 156,
+        "6": 12,
+        "4": 4,
+        "2": 2
+      },
+      "full_period_inputs": 156,
+      "rotation_classes": 13,
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/3": {
+      "permutations_tested": 40320,
+      "minimum": 26,
+      "winning_inputs": 40,
+      "winners": [
+        [
+          4,
+          2,
+          1,
+          3,
+          6,
+          8,
+          7,
+          5
+        ],
+        [
+          4,
+          2,
+          1,
+          6,
+          3,
+          8,
+          7,
+          5
+        ],
+        [
+          4,
+          2,
+          1,
+          6,
+          8,
+          3,
+          7,
+          5
+        ],
+        [
+          4,
+          2,
+          1,
+          6,
+          8,
+          7,
+          3,
+          5
+        ],
+        [
+          4,
+          2,
+          6,
+          1,
+          3,
+          8,
+          7,
+          5
+        ],
+        [
+          4,
+          2,
+          6,
+          1,
+          8,
+          3,
+          7,
+          5
+        ],
+        [
+          4,
+          2,
+          6,
+          1,
+          8,
+          7,
+          3,
+          5
+        ],
+        [
+          4,
+          2,
+          6,
+          8,
+          1,
+          3,
+          7,
+          5
+        ],
+        [
+          4,
+          2,
+          6,
+          8,
+          1,
+          7,
+          3,
+          5
+        ],
+        [
+          4,
+          2,
+          6,
+          8,
+          7,
+          1,
+          3,
+          5
+        ],
+        [
+          4,
+          6,
+          2,
+          1,
+          3,
+          8,
+          7,
+          5
+        ],
+        [
+          4,
+          6,
+          2,
+          1,
+          8,
+          3,
+          7,
+          5
+        ],
+        [
+          4,
+          6,
+          2,
+          1,
+          8,
+          7,
+          3,
+          5
+        ],
+        [
+          4,
+          6,
+          2,
+          8,
+          1,
+          3,
+          7,
+          5
+        ],
+        [
+          4,
+          6,
+          2,
+          8,
+          1,
+          7,
+          3,
+          5
+        ],
+        [
+          4,
+          6,
+          2,
+          8,
+          7,
+          1,
+          3,
+          5
+        ],
+        [
+          4,
+          6,
+          8,
+          2,
+          1,
+          3,
+          7,
+          5
+        ],
+        [
+          4,
+          6,
+          8,
+          2,
+          1,
+          7,
+          3,
+          5
+        ],
+        [
+          4,
+          6,
+          8,
+          2,
+          7,
+          1,
+          3,
+          5
+        ],
+        [
+          4,
+          6,
+          8,
+          7,
+          2,
+          1,
+          3,
+          5
+        ],
+        [
+          5,
+          3,
+          1,
+          2,
+          7,
+          8,
+          6,
+          4
+        ],
+        [
+          5,
+          3,
+          1,
+          7,
+          2,
+          8,
+          6,
+          4
+        ],
+        [
+          5,
+          3,
+          1,
+          7,
+          8,
+          2,
+          6,
+          4
+        ],
+        [
+          5,
+          3,
+          1,
+          7,
+          8,
+          6,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          7,
+          1,
+          2,
+          8,
+          6,
+          4
+        ],
+        [
+          5,
+          3,
+          7,
+          1,
+          8,
+          2,
+          6,
+          4
+        ],
+        [
+          5,
+          3,
+          7,
+          1,
+          8,
+          6,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          7,
+          8,
+          1,
+          2,
+          6,
+          4
+        ],
+        [
+          5,
+          3,
+          7,
+          8,
+          1,
+          6,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          7,
+          8,
+          6,
+          1,
+          2,
+          4
+        ],
+        [
+          5,
+          7,
+          3,
+          1,
+          2,
+          8,
+          6,
+          4
+        ],
+        [
+          5,
+          7,
+          3,
+          1,
+          8,
+          2,
+          6,
+          4
+        ],
+        [
+          5,
+          7,
+          3,
+          1,
+          8,
+          6,
+          2,
+          4
+        ],
+        [
+          5,
+          7,
+          3,
+          8,
+          1,
+          2,
+          6,
+          4
+        ],
+        [
+          5,
+          7,
+          3,
+          8,
+          1,
+          6,
+          2,
+          4
+        ],
+        [
+          5,
+          7,
+          3,
+          8,
+          6,
+          1,
+          2,
+          4
+        ],
+        [
+          5,
+          7,
+          8,
+          3,
+          1,
+          2,
+          6,
+          4
+        ],
+        [
+          5,
+          7,
+          8,
+          3,
+          1,
+          6,
+          2,
+          4
+        ],
+        [
+          5,
+          7,
+          8,
+          3,
+          6,
+          1,
+          2,
+          4
+        ],
+        [
+          5,
+          7,
+          8,
+          6,
+          3,
+          1,
+          2,
+          4
+        ]
+      ],
+      "lower_bounds": [
+        0,
+        0,
+        1,
+        2,
+        4,
+        6,
+        8,
+        10,
+        13
+      ],
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/4": {
+      "all_margin_constrained_matrices": 67950,
+      "zero_counter_matrices": 50400,
+      "structural_counts": {
+        "6": 43200,
+        "3+3": 7200
+      },
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/5": {
+      "all_multiset_words": 34650,
+      "accepted": 444,
+      "constructive_set_matches": true,
+      "outer_patterns": {
+        "AAA": 0,
+        "AAB": 20,
+        "AAC": 20,
+        "ABA": 20,
+        "ABB": 20,
+        "ABC": 14,
+        "ACA": 20,
+        "ACB": 14,
+        "ACC": 20,
+        "BAA": 20,
+        "BAB": 20,
+        "BAC": 14,
+        "BBA": 20,
+        "BBB": 0,
+        "BBC": 20,
+        "BCA": 14,
+        "BCB": 20,
+        "BCC": 20,
+        "CAA": 20,
+        "CAB": 14,
+        "CAC": 20,
+        "CBA": 14,
+        "CBB": 20,
+        "CBC": 20,
+        "CCA": 20,
+        "CCB": 20,
+        "CCC": 0
+      },
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/6": {
+      "parameter_values": 42,
+      "amounts_per_parameter": 500,
+      "good_b": [
+        13,
+        14,
+        19,
+        20,
+        21,
+        25,
+        26,
+        27,
+        28,
+        31,
+        32,
+        33,
+        34,
+        35,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "first_bad": {
+        "8": 14,
+        "9": 14,
+        "10": 14,
+        "11": 14,
+        "12": 14,
+        "15": 21,
+        "16": 21,
+        "17": 21,
+        "18": 21,
+        "22": 28,
+        "23": 28,
+        "24": 28,
+        "29": 35,
+        "30": 35,
+        "36": 42
+      },
+      "infinite_domain_basis": "written exchange inequality, not finite testing",
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/8": {
+      "parameter_samples": 102,
+      "all_split_trees": 14,
+      "boundary_counts": {
+        "1": 2,
+        "2": 5,
+        "3": 1,
+        "4": 2,
+        "5+": 1
+      },
+      "infinite_domain_basis": "polynomial dominance and boundary proof",
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/9": {
+      "order_types": 40320,
+      "original_comparisons": 13,
+      "repaired_comparisons": 9,
+      "lower_bound_basis": "written adversary/first-loss argument, not enumeration",
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/10": {
+      "valid_inputs_by_state_count": 199360,
+      "maximum": 8,
+      "maximizing_inputs": 32,
+      "constructive_examples_all_checked": true,
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/12": {
+      "all_valid_histories": 105,
+      "largest": 100,
+      "second": 96,
+      "second_histories": 36,
+      "construction_matches_exact_set": true,
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/14": {
+      "all_valid_histories": 2700,
+      "minimum": 51,
+      "first_pair_minima": {
+        "(1, 2)": 51,
+        "(1, 3)": 52,
+        "(1, 4)": 52,
+        "(1, 5)": 53,
+        "(1, 6)": 54,
+        "(2, 3)": 52,
+        "(2, 4)": 52,
+        "(2, 5)": 53,
+        "(2, 6)": 54,
+        "(3, 4)": 52,
+        "(3, 5)": 52,
+        "(3, 6)": 52,
+        "(4, 5)": 51,
+        "(4, 6)": 51,
+        "(5, 6)": 51
+      },
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/15": {
+      "binary_strings_through_length12": 8191,
+      "shortest_ambiguity": "000100010001",
+      "ways": 2,
+      "Y_complete_residual_graph": {
+        "00": [
+          "01",
+          "0100"
+        ],
+        "0100": [
+          "00"
+        ],
+        "01": [
+          "0000"
+        ],
+        "0000": []
+      },
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/16": {
+      "subsets_checked": 4096,
+      "per_keep_results": [
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "optimal_set_constructions_checked": 47,
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/17": {
+      "parity_choices_checked": 1024,
+      "minimum_ones": 6,
+      "minimum_operations": 4,
+      "minimum_operation_choices": 5,
+      "all_minimum_parity_choices": 10,
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/19": {
+      "all_order_inputs": 128,
+      "return_distribution": {
+        "5": 16,
+        "4": 88,
+        "3": 24
+      },
+      "global_optima": 24,
+      "nonlocal_optima": 8,
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/20": {
+      "capacity20": 853,
+      "capacity21": 1008,
+      "first_queries": [
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155
+      ],
+      "constructed_searches_checked": 8008,
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/21": {
+      "all_orders": 120,
+      "minimum_length": 15,
+      "optimal_orders": [
+        [
+          0,
+          4,
+          3,
+          5,
+          1,
+          2
+        ],
+        [
+          0,
+          5,
+          1,
+          2,
+          4,
+          3
+        ]
+      ],
+      "greedy_length": 16,
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/22": {
+      "permutations_checked": 40320,
+      "solutions": 32,
+      "constructive_set_matches": true,
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/23": {
+      "all_condition_orders": 720,
+      "representative_input_shapes": 40,
+      "safe_orders": 40,
+      "minimum_test_inputs": 4,
+      "tests_characterize_exact_safe_set": true,
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/24": {
+      "regular_inputs": 70,
+      "candidates": 7,
+      "all_three_distinct_entry_sets": 455,
+      "adaptive_worst": 3,
+      "fixed_minimum": 4,
+      "independent": false,
+      "highest_difficulty_certified": false
+    },
+    "B/25": {
+      "all_inputs_checked": 65536,
+      "equivalence": true,
+      "sum30_false": 1296,
+      "positive_false": 978,
+      "positive_distinct_false": 936,
+      "memoization": "pure recursive calls cached without changing return semantics",
+      "independent": false,
+      "highest_difficulty_certified": false
+    }
+  },
+  "whole_set_status": "BLOCKED: authoring complete; independent review and release absent",
+  "highest_difficulty": "UNVERIFIED for all 50",
+  "independent_review": false,
+  "source_sha256": "f7c186b444078e66bf1b42ac78e64dd1ae8c9fa9505c073636dde40a653a95f8",
+  "artifacts": [
+    {
+      "path": "output/260912/260912_18_info_a_redesign_partial_questions.md",
+      "bytes": 27891,
+      "sha256": "047990e9b3a58a428dfb3a9e88e9af978f23f5b830384aa2968173578241f6ce"
+    },
+    {
+      "path": "output/260912/260912_18_info_a_redesign_partial_answers.md",
+      "bytes": 126541,
+      "sha256": "dd141be4790616ea9d93cb771fe3414725769d67b509a5ea093c0c878d420e6c"
+    },
+    {
+      "path": "output/260912/260912_18_info_a_redesign_partial.md",
+      "bytes": 153003,
+      "sha256": "456532f351984f8ba1baf33592da388cc2cba6edec1b5acf82a758228eb5c05d"
+    },
+    {
+      "path": "output/260912/260912_18_info_a_redesign_partial.novelty.tsv",
+      "bytes": 29232,
+      "sha256": "2018824f7623989d5c14f94c13404e537ffcee6babdf6d9569cc6ead385fcb58"
+    },
+    {
+      "path": "output/260912/260912_19_info_b_redesign_partial_questions.md",
+      "bytes": 25672,
+      "sha256": "20c1d77126c0d914095219d8980ee498caf90f9695918c0fbbc17d0d3627a140"
+    },
+    {
+      "path": "output/260912/260912_19_info_b_redesign_partial_answers.md",
+      "bytes": 115724,
+      "sha256": "00e91e4d0abe0d1ea47c5e1296151d21c083eb1bcf3d4d1a2c337fbaf88254c9"
+    },
+    {
+      "path": "output/260912/260912_19_info_b_redesign_partial.md",
+      "bytes": 139967,
+      "sha256": "50c69ee2f71e3e59f6bd68a45498d9a4f9de7bc52f989cd227b3f46958ebf42e"
+    },
+    {
+      "path": "output/260912/260912_19_info_b_redesign_partial.novelty.tsv",
+      "bytes": 25513,
+      "sha256": "3ddf2cd73bb3b38bb13227674d2f9c777c42880f619e32b39ef4dbe35af86d83"
+    }
+  ]
+}

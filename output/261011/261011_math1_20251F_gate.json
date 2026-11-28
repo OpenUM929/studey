@@ -1,0 +1,28 @@
+{
+ "unit": "EX-math1-20251F",
+ "N_meta": 23,
+ "M": 23,
+ "duplicates": [],
+ "score_total": "100.00",
+ "warnings": [],
+ "type_counts": {
+  "NEW-SM-B": 2,
+  "NEW-SM-C": 1,
+  "NEW-SM-D": 1,
+  "NEW-SM-E": 1,
+  "NEW-SM-F": 3,
+  "NEW-SM-G": 1,
+  "NEW-SM-H": 1,
+  "NEW-SM-I": 1,
+  "NEW-SM-J": 2,
+  "NEW-SM-K": 1,
+  "SM-05": 1,
+  "SM-12": 1,
+  "SM-14": 2,
+  "SM-15": 1,
+  "SM-16": 1,
+  "SM-17": 3
+ },
+ "independence": "author-selfcheck (Claude Opus 5.5)",
+ "pass": true
+}

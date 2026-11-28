@@ -1,0 +1,22 @@
+[
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 54,
+    "text": "| 44 | 2024_2학기_1학년_중간/2024_2학기_중간_1학년_통합사회_고사원안.hwp | 2024-2중간-통사 | HWP | 분석완료 | 261007 | corpus/EX-social-20242M; 261006 type-proposer 28/28(261006_02, 2015 개정 — 보조 근거); 261007 social.md 반영(261006_04, 사용자 승인 — 신규 후보 e·f ID 미발부·범위 검토 필요로 등재, 2015 보조 근거 등재 방식 결정 대기). 종전 상태 `미착수`는 정제·감사 기록 누락분 |"
+  },
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 121,
+    "text": "  EX-social-20242M(28/28, 2015 개정), EX-social-20252M(25/25) + 2026-1F(260910_07) 재검토 → 통합 갱신안 output/261006/261006_04_catalog_update_SO.md를"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 66,
+    "text": "260902\tEX-social-20242M\tPROVISIONAL\t—\t—\t0\t[PROVISIONAL] 1차 분류: 28문항 provenance-first, output/260902/EX-social-20242M_classification.md (9436718) — 회람 대기"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 91,
+    "text": "261007\tEX-social-20242M\tNEW-SO-e NEW-SO-f (ID 미발부, 2015 개정 — social.md 신규 후보 절, 범위 검토 필요)\t통합사회:F-02 통합사회:F-05 통합사회:F-06 통합사회:F-07 NEW-SO-b NEW-SO-c\t-\t2015 개정 보조 근거 등재 방식 결정 대기\t28/28 / 261007 social.md 카탈로그 반영(사용자 승인, 261006_04)"
+  }
+]

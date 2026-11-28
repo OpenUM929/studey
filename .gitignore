@@ -1,0 +1,20 @@
+# 데이터 추적 정책 (260904~): 원본·렌더 이미지·정제물을 git 추적해
+# 다른 장소에서도 clone만으로 작업을 이어갈 수 있게 한다.
+# zip은 풀린 폴더와 내용이 중복되므로 제외
+*.zip
+
+# OS / 편집기
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node
+node_modules/
+
+# Shrimp Task Manager (세션 태스크 보드)
+.shrimp/

@@ -1,0 +1,26 @@
+﻿item_id	source_lines	rendered_evidence_status	assignment_or_BLOCKED	existing_type_or_decision_request	rationale	tier	tier_basis	observed_trap	confidence	generator_id
+EX-info-20252F-Q01	L42-L51	no pNN (bindata 1)	IN-19	IN-19	두 매개변수 함수 정의·호출의 반환값 출력 — IN-19 패턴(정의+호출→반환값)과 일치	T3	r=4.1/4.0 DIFFICULTY_RUBRIC	인자 하나를 반환값으로 읽음(오답 ③3·④4)	high	IN-19
+EX-info-20252F-Q02	L52-L63	no pNN (bindata 1)	GAP-IN-LOOPCTL	GAP-IN-LOOPCTL	break로 끝난 반복의 제어변수 값을 묻는다 — IN-06(누적)·IN-08(while 종료)과 요구 행동이 다르다	T1	r=3.4/4.0 DIFFICULTY_RUBRIC	break 직전 원소를 답함(오답 ④8)	high	GAP-IN-LOOPCTL
+EX-info-20252F-Q03	L64-L71	no pNN (bindata 1)	GAP-IN-CONCEPT	GAP-IN-CONCEPT	개념명 → 설명 선택(코드 없음). 기존 IN-17·18은 보안·CCL 한정이라 대상 외	T3	r=4.2/4.0 DIFFICULTY_RUBRIC	이진 탐색의 특성(정렬 필요 ③ · 중간부터 ⑤)을 오답에 섞음	high	GAP-IN-CONCEPT
+EX-info-20252F-Q04	L72-L82	no pNN (bindata 1)	GAP-IN-LOOPCTL	GAP-IN-LOOPCTL	break가 print보다 앞에 있어 4가 출력되지 않음을 판단 — 반복 제어 흐름 추적	T3	r=4.1/4.0 DIFFICULTY_RUBRIC	break 시점 값까지 출력한다고 봄(오답 ④ 1 2 3 4)	high	GAP-IN-LOOPCTL
+EX-info-20252F-Q05	L83-L86	no pNN (bindata 1)	IN-12	IN-12	기능 서술 → 이름 선택. IN-12 사용 용어에 `len(리스트)` 등재	T2	r=3.7/4.0 DIFFICULTY_RUBRIC	다른 단원 내장 함수(chr·ord는 암호 단원)를 오답에 배치	high	IN-12
+EX-info-20252F-Q06	L87-L99	no pNN (bindata 1)	GAP-IN-SEARCHCODE	GAP-IN-SEARCHCODE	순차 탐색 구현 코드가 찾은 위치(인덱스)를 출력 — 탐색 알고리즘 코드 추적	T1	r=3.3/4.0 DIFFICULTY_RUBRIC	인덱스 대신 1부터 센 위치를 답함(오답 ⑤4)	high	GAP-IN-SEARCHCODE
+EX-info-20252F-Q07	L100-L107	no pNN (bindata 1)	GAP-IN-CONCEPT	GAP-IN-CONCEPT	개념명 → 설명 선택 — Q03과 같은 골격	T2	r=3.8/4.0 DIFFICULTY_RUBRIC	다른 단원(압축) 설명을 오답에 배치(① 크기를 줄인다 · ③ 일부 삭제)	high	GAP-IN-CONCEPT
+EX-info-20252F-Q08	L108-L122	no pNN (bindata 1)	IN-21	IN-21	재귀 호출 결과 추적. 단 **재귀 본문에 조건 분기(elif/else)로 다른 재귀 호출**을 두는 구조는 IN-21 260911 이력에서 '코퍼스 실물 없음'으로 기각된 축의 첫 실물	T1	r=3.2/4.0 DIFFICULTY_RUBRIC	—	high	IN-21
+EX-info-20252F-Q09	L123-L137	no pNN (bindata 1)	GAP-IN-LOOPCTL	GAP-IN-LOOPCTL	continue로 건너뛰는 회차를 빼고 누적 — 증가가 검사보다 앞이라 7이 포함됨	T2	r=3.7/4.0 DIFFICULTY_RUBRIC	—	high	GAP-IN-LOOPCTL
+EX-info-20252F-Q10	L138-L150	no pNN (bindata 1)	IN-20	IN-20	같은 이름 지역·전역 변수 — 함수 안 지역 x 사용 판단	T4	r=4.4/4.0 DIFFICULTY_RUBRIC	전역 x를 씀(오답 ⑤7) · +2 누락(①3)	high	IN-20
+EX-info-20252F-Q11	L151-L159	no pNN (bindata 1)	GAP-IN-DICT	GAP-IN-DICT	정수 키 딕셔너리 조회 후 연산 — 리스트 인덱싱(IN-09)이 아니라 키 조회	T2	r=3.6/4.0 DIFFICULTY_RUBRIC	키를 값으로 씀(오답 ①44=14+30) · 다른 키의 값(③46=16+30)	high	GAP-IN-DICT
+EX-info-20252F-Q12	L160-L175	no pNN (bindata 1)	GAP-IN-CRYPTCODE	GAP-IN-CRYPTCODE	전치 암호 함수의 암호문 추적(키의 k → text[k-1])	T3	r=4.0/4.0 DIFFICULTY_RUBRIC	—	high	GAP-IN-CRYPTCODE
+EX-info-20252F-Q13	L176-L187	no pNN (bindata 1)	IN-21	IN-21	합 누적 재귀	T4	r=4.3/4.0 DIFFICULTY_RUBRIC	종료값 1을 빠뜨림(오답 ②5)	high	IN-21
+EX-info-20252F-Q14	L188-L201	no pNN (bindata 1)	IN-20	IN-20	global 선언으로 전역값이 바뀌었는지 판단	T3	r=4.1/4.0 DIFFICULTY_RUBRIC	global을 무시해 전역 x를 3으로 둠(오답 ② 3 5)	high	IN-20
+EX-info-20252F-Q15	L202-L210	no pNN (bindata 1)	GAP-IN-DICT	GAP-IN-DICT	values() 메서드 결과에 내장 함수 적용	T1	r=3.4/4.0 DIFFICULTY_RUBRIC	키 나열과 혼동(오답 ① abc)	high	GAP-IN-DICT
+EX-info-20252F-Q16	L211-L225	no pNN (bindata 1)	GAP-IN-SORTCODE	GAP-IN-SORTCODE	정렬 구현 코드의 교환 횟수 카운터 추적	T3	r=4.2/4.0 DIFFICULTY_RUBRIC	—	high	GAP-IN-SORTCODE
+EX-info-20252F-Q17	L226-L239	no pNN (bindata 1)	IN-20	IN-20	global 갱신과 매개변수 연산이 함께 있는 식 — 호출 뒤 v 값 반영	T3	r=4.2/4.0 DIFFICULTY_RUBRIC	갱신 전 전역값 10을 더함(오답 ③27)	high	IN-20
+EX-info-20252F-Q18	L240-L257	no pNN (bindata 1)	GAP-IN-LOOPCTL	GAP-IN-LOOPCTL	continue와 elif 가중 누적이 한 반복 안에 결합	T4	r=4.3/4.0 DIFFICULTY_RUBRIC	—	high	GAP-IN-LOOPCTL
+EX-info-20252F-S1	L260-L267	no pNN (bindata 1)	GAP-IN-DICT	GAP-IN-DICT	기존 키 값 수정 후 조회	T3	r=4.0/4.0 DIFFICULTY_RUBRIC	수정 전 값(5)을 씀	high	GAP-IN-DICT
+EX-info-20252F-S2	L268-L277	no pNN (bindata 1)	IN-21	IN-21	곱 누적 재귀, 종료값이 1이 아닌 2	T3	r=4.0/4.0 DIFFICULTY_RUBRIC	—	high	IN-21
+EX-info-20252F-S3	L278-L291	no pNN (bindata 1)	GAP-IN-DICT	GAP-IN-DICT	update·pop·values 연쇄 뒤 상태와 반환값을 함께 추적	T3	r=4.0/4.0 DIFFICULTY_RUBRIC	—	high	GAP-IN-DICT
+EX-info-20252F-S4	L292-L301	no pNN (bindata 1)	IN-21	IN-21	이중 재귀 호출(피보나치). IN-21 금지·주의 '손으로 추적 가능한 깊이(≤5)'·'fibo는 학습지 예시로만'과 **기출이 충돌**	T3	r=4.0/4.0 DIFFICULTY_RUBRIC	—	high	IN-21
+EX-info-20252F-S5	L302-L314	no pNN (bindata 1)	GAP-IN-LOOPCTL	GAP-IN-LOOPCTL	안쪽 break가 안쪽 반복만 끝냄을 추적	T3	r=4.0/4.0 DIFFICULTY_RUBRIC	—	high	GAP-IN-LOOPCTL
+EX-info-20252F-S6	L315-L325	no pNN (bindata 1)	IN-19	IN-19	함수 안 반복 누적 반환. 함수 이름과 지역 변수 이름이 같음(s)	T4	r=5.0/4.0 DIFFICULTY_RUBRIC	—	high	IN-19
+EX-info-20252F-S7	L326-L342	no pNN (bindata 1)	GAP-IN-SORTCODE	GAP-IN-SORTCODE	정렬 코드 카운터 — 위치가 실제로 바뀔 때만 셈	T4	r=5.0/4.0 DIFFICULTY_RUBRIC	—	high	GAP-IN-SORTCODE

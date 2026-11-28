@@ -1,0 +1,17 @@
+[
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 65,
+    "text": "| 55 | 2025_2학기_1학년_중간/2025_2학기_중간_1학년_정보_고사원안.hwp | 2025-2중간-정보 | HWP | 분석완료 | 260907 | Cycle-0 S1 Codex/OMX(260827): EX-info-20252M 전사·meta·verify_log 완료; 유형 분석·카탈로그 반영은 Opus 제안/판정 전 미실행. 정보 과목 최초 유입 — IN-nn 신설(RQ-2 조건부 승인); 260907 IN-01~18 신설 반영 · 260914 intake PASS · 261006 type-proposer 재독 분석(261006_27) · 261007 갱신안 261006_28 §A1~A8 info.md 반영(사용자 승인, §A9 보류). ⚠ 선택 7 ③ `4 ea` 공백 판독 불일치(HWP 텍스트 vs 렌더) |"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 55,
+    "text": "260902\tEX-info-20252M\tPROVISIONAL\t—\t—\t0\t[PROVISIONAL] 1차 분류: 25문항 provenance-first, output/260902/EX-info-20252M_classification.md (FC554B1) — 회람 대기"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 79,
+    "text": "261006\tEX-info-20252M\t-\t-\t-\t0\ttype-proposer 재독 분류 25/25 (BLOCKED 0, 신규 0, T1 13·T2 9·T3 3·T4 0): output/261006/261006_27_type_analysis_EX-info-20252M.md · 카탈로그 diff 9건 제안 261006_28_catalog_update_IN.md — 260902 PROVISIONAL 행 대체 · 261007 info.md §A1~A8 반영(사용자 승인, §A9 보류)"
+  }
+]

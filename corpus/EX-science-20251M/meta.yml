@@ -1,0 +1,14 @@
+id: EX-science-20251M
+title: "2025_1학기_중간_1학년_통합과학1_고사원안.hwp"
+grade: 1
+exam_code: "2025-1M"
+variant: master
+pages: 10
+items: 32
+render_dpi: 160
+render_tool: "PyMuPDF source PDF 160dpi"
+transcribed_at: 2026-10-08
+method: "기존본문 보존 + PDF10면 직접대조 + HWP EQEDIT107개 및 문항번호 보완; Codex/OMX gpt-6-astra, 사용자 정제 승인"
+confidence: high
+answer_key: null
+catalog_ref: null

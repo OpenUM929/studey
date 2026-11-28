@@ -1,0 +1,12 @@
+[
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 58,
+    "text": "260902\tEX-korean-20252F\tPROVISIONAL\t—\t—\t0\t[PROVISIONAL] 1차 분류: 31문항 provenance-first, output/260902/EX-korean-20252F_classification.md (61C7307) — 회람 대기"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 113,
+    "text": "261011\tEX-korean-20252F\tNEW-KO-F\tkorean:K-02(9~17),K-04(1~5·8),K-07·09·11·12,NEW-KO-E(20~22, 축 확장)\t-\tpending_ID_curriculum_Tier\tcatalog_apply:261011_17;E-KO1·2;opus_analysis(D2 direct refine 261011);user_approved;not_independent_audit;ID_unissued"
+  }
+]

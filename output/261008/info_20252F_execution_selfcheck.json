@@ -1,0 +1,138 @@
+{
+  "runs": [
+    {
+      "id": "선택1",
+      "code": "def add(a, b):\n    return a + b\nprint(add(3, 4))",
+      "output": "7\n",
+      "code_sha256": "7a44df5a57a48352469031ea005adb347cf50cb49e3a2094e9f65c44ccfd5057"
+    },
+    {
+      "id": "선택2",
+      "code": "numbers = [2, 4, 6, 8, 9, 10]\nfor i in numbers:\n    if i % 2 == 1:\n        break\nprint(i)",
+      "output": "9\n",
+      "code_sha256": "9af5b3d95ca7e062367d1e7abdb38d271870148a9696c531fa2eceef6d4d4cc0"
+    },
+    {
+      "id": "선택4",
+      "code": "for i in range(1, 6):\n    if i == 4:\n        break\n    print(i, end=' ')",
+      "output": "1 2 3 ",
+      "code_sha256": "ba68f6cc784c5f39a597e226101df7cde60b5a76ba1826f7411034acf2bb4c39"
+    },
+    {
+      "id": "선택6",
+      "code": "arr = [3, 8, 1, 7, 9]\ntarget = 7\nfor i in range(len(arr)):\n    if arr[i] == target:\n        print(i)\n        break",
+      "output": "3\n",
+      "code_sha256": "d4a7d8149e22818d2db48811a47ccb3c771edeccd7e6950b43137cbd3914b0a4"
+    },
+    {
+      "id": "선택8",
+      "code": "def mystery(n):\n   if n <= 1:\n      return n\n   elif n % 2 == 0:\n      return n + mystery(n - 2)\n   else:\n      return n + mystery(n // 2)\nprint(mystery(17) + mystery(15))",
+      "output": "63\n",
+      "code_sha256": "0789f5ce2fbf92140733e57dc351e726d08829303529857ac52d339115fc7f55"
+    },
+    {
+      "id": "선택9",
+      "code": "i = 0\ntotal = 0\nwhile i < 7:\n    i += 1\n    if i % 3 == 0:\n        continue\n    total += i\nprint(total)",
+      "output": "19\n",
+      "code_sha256": "d32570568d81d6804e313191c0d649578d5b7fb85389181c8ab6da0cc9d2044f"
+    },
+    {
+      "id": "선택10",
+      "code": "x = 7\ndef func():\n    x = 3\n    return x + 2\na=func()\nprint(a)",
+      "output": "5\n",
+      "code_sha256": "7b444175bdc717384e24c3b8857b4803894149a385299e981fd244d92aca0e59"
+    },
+    {
+      "id": "선택11",
+      "code": "d = {17: 16, 14: 15}\nprint(d[14] + 30)",
+      "output": "45\n",
+      "code_sha256": "dd8d6e9f55512087c5148de10a228606189d684b8a9bc506f67fba6bfa89b8b2"
+    },
+    {
+      "id": "선택12",
+      "code": "def encrypt(text, key):\n    result = \"\"\n    for k in key:\n        result = result + text[k-1]\n    return result\nplain = \"mouse\"\nkey = [5, 1, 3, 2, 4]\ncipher = encrypt(plain, key)\nprint(cipher)",
+      "output": "emuos\n",
+      "code_sha256": "e6103c3abc5f32442bdefb5a30b127f91db39841366aa3905f70189fcd149daf"
+    },
+    {
+      "id": "선택13",
+      "code": "def f(n):\n    if n == 1:\n        return 1\n    return n + f(n-1)\nprint(f(3))",
+      "output": "6\n",
+      "code_sha256": "db7f9b2e7f5139228784275b003494e2b5c7a0bf7f1c60b81a40f64177c19897"
+    },
+    {
+      "id": "선택14",
+      "code": "x = 3\ndef fc():\n    global x\n    x = x + 2\n    return x\nb=fc()\nprint(x,b)",
+      "output": "5 5\n",
+      "code_sha256": "5caed1a7ce919e39c1de66c2c75ccd423fbd4e8482d67198269fd217b74374e0"
+    },
+    {
+      "id": "선택15",
+      "code": "d = {\"a\": 3, \"b\": 5, \"c\": 2}\nprint(sum(d.values()))",
+      "output": "10\n",
+      "code_sha256": "437a8c7f9d57805d893ab6c6bc102bdd3a140d7b3d6492bddc2a18a212f0c4ca"
+    },
+    {
+      "id": "선택16",
+      "code": "arr = [5, 1, 4, 2, 8]\ncount = 0\nfor i in range(len(arr)-1):\n    for j in range(len(arr)-1-i):\n        if arr[j] > arr[j+1]:\n            arr[j], arr[j+1] = arr[j+1], arr[j]\n            count += 1\nprint(count)",
+      "output": "4\n",
+      "code_sha256": "b9d6eb19e595a8eff20912cdeed43388eb99b66c5b12a7ee88b1e68280f244dd"
+    },
+    {
+      "id": "선택17",
+      "code": "v = 10\ndef calc(n):\n    global v\n    v = v + 2\n    n = n + v\n    return n\nprint(calc(5)+v)",
+      "output": "29\n",
+      "code_sha256": "550560a8a64f9beffb429afb9d3447003bc85deb111424e235edcecbd195e114"
+    },
+    {
+      "id": "선택18",
+      "code": "s = 0\nfor i in range(1, 11):\n    if i % 3 == 0:\n        continue\n    elif i % 5 == 0:\n        s += i * 2\n    else:\n        s += i\nprint(s)",
+      "output": "52\n",
+      "code_sha256": "1b6551d6c8105fcdce26c3332aa0e45512c162fc30382c258fe94b78fce6057e"
+    },
+    {
+      "id": "단답1",
+      "code": "fruit = {'사과': 3, '바나나': 5, '포도': 2}\nfruit['바나나'] = 7\nprint(fruit['바나나'])",
+      "output": "7\n",
+      "code_sha256": "4756e500c4d643f27a2a66c106210592dac4c99cfa08d256db3c118166afd616"
+    },
+    {
+      "id": "단답2",
+      "code": "def recur(n):\n    if n == 0:\n        return 2\n    return (n + 1) * recur(n - 1)\nprint(recur(4))",
+      "output": "240\n",
+      "code_sha256": "e61ebf81479f0edeb85d7628206e088798e8e03b16f09fa8f7a10035f9583867"
+    },
+    {
+      "id": "단답3",
+      "code": "a = {1 : 2, 2 : 3, 3 : 4, 'a': 3}\nb = {\n     6 : 13,\n     5 : 3\n}\na.update(b)\nc = a.pop(3)\nc += 3\nprint(sum(a.values()) + c)",
+      "output": "31\n",
+      "code_sha256": "0844ed8aca21f36ce5b69344fde14ef96a40877aff45fe1f9a9da49544c802bf"
+    },
+    {
+      "id": "단답4",
+      "code": "def f(n):\n    if n <= 1:\n        return n\n    return f(n-1) + f(n-2)\nprint(f(7))",
+      "output": "13\n",
+      "code_sha256": "e91ea6f143656a57b49f254aca7840a4c656fdd9855365fd4f75204bf541634f"
+    },
+    {
+      "id": "단답5",
+      "code": "sum_val = 0\nfor i in range(3):\n    for j in range(3):\n        if i + j == 3:\n            break\n        else:\n            sum_val += (i * 10) + j\nprint(sum_val)",
+      "output": "44\n",
+      "code_sha256": "7bd82b6a11177772de2313608e61cbd58c4c72c5fa8ab909c54c007d611b5b28"
+    },
+    {
+      "id": "단답6",
+      "code": "def s(n):\n    s = 0\n    for i in range(1, n+1):\n        s = s + i\n    return s\nprint(s(5))",
+      "output": "15\n",
+      "code_sha256": "83fb1a5f0afa7875eaccc7ed7a80a885dc09f9ccde6a1ad3eec358031c605f10"
+    },
+    {
+      "id": "단답7",
+      "code": "arr = [6, 3, 4, 1, 5, 2]\ncount = 0\nn = len(arr)\nfor i in range(n-1):\n    min_idx = i\n    for j in range(i+1, n):\n        if arr[j] < arr[min_idx]:\n            min_idx = j\n    if min_idx != i:\n        arr[i], arr[min_idx] = arr[min_idx], arr[i]\n        count += 1\nprint(count)",
+      "output": "4\n",
+      "code_sha256": "1298b6dc9312e161ee01d8e4902e20636c54fce9e743d528974162d3500b4dfe"
+    }
+  ],
+  "code_count": 22,
+  "independence": "author-selfcheck"
+}

@@ -1,0 +1,868 @@
+{
+  "moves": [
+    {
+      "source": "260825_session_report.md",
+      "destination": "output/260825/260825_03_session_report.md",
+      "source_sha256": "ad2af5a7b74cfdea4859d78ddb392b8ce8b0e119b0cfa5bd97fc5930a53fe2d4",
+      "destination_sha256": "945d886f807792624de78b4d605cf5444c9019a39a7b715e7db16aa15988528d",
+      "changes": "relative Markdown links only"
+    },
+    {
+      "source": "260825_group_p_application_report.md",
+      "destination": "output/260825/260825_04_group_p_application_report.md",
+      "source_sha256": "f4686d5f86264e42b4f9fad7abd67cea103425f46ceeb77bb5e68457606b3c8b",
+      "destination_sha256": "256e56b1bba1e59f2dcf0c45e1dcf7561cf8cbaa4f09896538af29fc03c8ab36",
+      "changes": "relative Markdown links only"
+    },
+    {
+      "source": "AGENT_AUDIT_260826.md",
+      "destination": "analysis/rev/260826_03_agent_definition_audit.md",
+      "source_sha256": "21ac1a20dd095b76c31b0a79cc51fd2fafd247b85c6a91e420a4b3ccfa95f347",
+      "destination_sha256": "21ac1a20dd095b76c31b0a79cc51fd2fafd247b85c6a91e420a4b3ccfa95f347",
+      "changes": "none"
+    }
+  ],
+  "metadata_fixes": [
+    "260910_astra_fallback_policy_proposal.md",
+    "mainloop_260907_info_onboarding.md",
+    "mainloop_261006_propose_backlog.md",
+    "RESUME.md",
+    "type-proposer_261006_info_type_analysis.md",
+    "type-proposer_261006_science_2M.md"
+  ],
+  "deleted": [
+    {
+      "path": ".omx/repair-logs/omx-doctor-20260910-170211.txt",
+      "bytes": 271,
+      "sha256": "cde866ce8bbe61fd743af431fcc3b56388b1598d7f9824bf39085d2f9f3b4e0b"
+    },
+    {
+      "path": ".omx/repair-logs/omx-repair-20260908-125530.log",
+      "bytes": 7718,
+      "sha256": "b70c1e5686515e150bce41e2adf1940d47cb7b4168b250e3efeb82e8b3e12332"
+    },
+    {
+      "path": ".omx/repair-logs/omx-repair-20260909-130748.log",
+      "bytes": 7718,
+      "sha256": "5848e8e8f6bc71fff6a864b896be97d164a4988bee7f284934e709ac61a65a89"
+    },
+    {
+      "path": ".omx/repair-logs/omx-repair-20260910-163231.log",
+      "bytes": 6451,
+      "sha256": "3686f599dda6710f09c067ca5dd880b3b4fe2c8db042c7f5929248bc32e64cde"
+    },
+    {
+      "path": ".omx/repair-logs/omx-repair-20260910-165228.log",
+      "bytes": 856,
+      "sha256": "c5fabcc2c5ab10e2297d75ef3493a014a103517ecf6d80d9840ec7c2306bd450"
+    },
+    {
+      "path": ".omx/repair-logs/omx-repair-20260910-165302.log",
+      "bytes": 856,
+      "sha256": "202f47f24d289d36c15c599fbedfcd12f9a36271c2e4c8cf0d9bc261d99ef5e0"
+    },
+    {
+      "path": ".omx/repair-logs/omx-repair-20260910-165322.log",
+      "bytes": 856,
+      "sha256": "4145a0e730532817d579713da8d290ac69a0caaf19c3e280bd19c584a926ae87"
+    },
+    {
+      "path": ".omx/repair-logs/omx-repair-20260910-170036.log",
+      "bytes": 1182,
+      "sha256": "a0cb793e18aecd728e8b18b2ca5aea84d465df60a7754b54a88db56508d21c28"
+    },
+    {
+      "path": ".omx/repair-logs/omx-repair-20260910-170053.log",
+      "bytes": 970,
+      "sha256": "f20202050a9feb28f32150a52bc5624066ae20fda523d06bcf256f2f4bec2d11"
+    },
+    {
+      "path": ".omx/repair-logs/omx-repair-20260910-170211.log",
+      "bytes": 1091,
+      "sha256": "590a937772b4122fced9c0341c670efc435c187c0aa1389afd35296b690faea5"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/session.json",
+      "bytes": 466,
+      "sha256": "14a8476f6e5777eee80f408cc1d311b4d062b4d5e19a2a4888b7869f1a86282c"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/session.json.stale-20260908-125530.bak",
+      "bytes": 332,
+      "sha256": "dd89a671d041bc86dd89f8674b03439bf6061f47a277ff8656b360b40a5d33b8"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/session.json.stale-20260909-130748.bak",
+      "bytes": 332,
+      "sha256": "2a70c01dd3fc31628609a82b43cbd39a3c21494214b3190b5d69aa0a0697f3b6"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/sessions/01a0416d-f6ac-7322-8a64-f104cea87081/session-owner.json",
+      "bytes": 326,
+      "sha256": "9be68e7aee09fc4eb900cc28a5ff1b2e9e9e7e8940c82479ac7a539d7390f34b"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/sessions/01a041a3-ae78-7372-8020-00817ea77b39/session-owner.json",
+      "bytes": 326,
+      "sha256": "10545a73b7b123bb8283c56a234617889673000cbf23c32c2a0ea43599cb7fa9"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/sessions/01a07b5e-0dc5-7c11-9de8-04fa94c29370/session-owner.json",
+      "bytes": 326,
+      "sha256": "ed3c4c456e9739411f50e398aae370df0f78b4896d469871489651c1275022f5"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/sessions/01a08a58-2f49-7ba0-9d87-b972c4b9aeb2/session-owner.json",
+      "bytes": 326,
+      "sha256": "13940fa543a21c53e92d260327c17e0caf1f3319767463f834e14f06e323650e"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/sessions/omx-1787804085279-c056cr/AGENTS.md",
+      "bytes": 23812,
+      "sha256": "fe67a97c0740d2d7490d2a3844395adb47f0b46ad4a3a893cf7a3330dc765bd6"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/sessions/omx-1787807638994-mictzq/AGENTS.md",
+      "bytes": 31806,
+      "sha256": "0474e11def08f1f03d5fc48b94df530d865876fceed96b914775dd0eead19641"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/sessions/omx-1787879548189-kwy3xs/AGENTS.md",
+      "bytes": 37389,
+      "sha256": "53a7209720cf3680c5e6d63993e452598b866c01c160d067bfb570290c3d1c01"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/sessions/omx-1787879548189-kwy3xs/hud-state.json",
+      "bytes": 144,
+      "sha256": "401619e04a67bf53b095b81926510ee8b64f19716310287f914353ac8c9e237a"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/sessions/omx-1788776152079-wit8jr/AGENTS.md",
+      "bytes": 48639,
+      "sha256": "7f69e046e2f81efbd94179fe0fcc4177f063fb409fd2a0fdda1415984648aabc"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/sessions/omx-1788776152079-wit8jr/hud-state.json",
+      "bytes": 144,
+      "sha256": "3a5b26e47b599feabd44d4689822d14ed3e7d796546082baf4309fd0ae89ac13"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/sessions/omx-1788839747354-jg3dg7/AGENTS.md",
+      "bytes": 50017,
+      "sha256": "41b02cc5ae9d04229d3c294e7195bd180d1825178b561e0d7c41646cdc9ab539"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/sessions/omx-1788839747354-jg3dg7/hud-state.json",
+      "bytes": 144,
+      "sha256": "2a88dfb1aa75a6fba6611045609a3dd013ca39fc83d52e581b73429842e7999d"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/sessions/omx-1788926938836-6pinyl/AGENTS.md",
+      "bytes": 50017,
+      "sha256": "28e1f3633c5947f222b5a08ce5d73f7c4554f73555fdf6a7a1c6c460117703c0"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/sessions/omx-1789010101984-llgw1l/AGENTS.md",
+      "bytes": 51846,
+      "sha256": "124f85077d35c21ad2ce45c9ea0c145b5d68d4a767660fb4b5688c63b93f69c7"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/sessions/omx-1789010101984-llgw1l/astra-audit-state.json",
+      "bytes": 1198,
+      "sha256": "28cebe761be6a0cf4e7a44b97180e9c85129e217aa4208e7244ada770df554c3"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/sessions/omx-1789010101984-llgw1l/hud-state.json",
+      "bytes": 144,
+      "sha256": "f7ca95fe5810c09282cf47daef408a27601cbd068cec9b91f7155a8a4e749a08"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/skill-active-state.json.lock.released-856-1789102291360-31ab76f545421a12c4541d56",
+      "bytes": 42,
+      "sha256": "7c04a3a14a99abb8088f189634c08100dff673278ed7beb7edf7192effc4808d"
+    },
+    {
+      "path": ".omx/state-backup-20260914-091615/update-check.json",
+      "bytes": 86,
+      "sha256": "96040c3ca5598eb7d3180a6961510ebd52df56e6dc1a4a68f7e539d3a69e0d5d"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/current-task-baseline.json",
+      "bytes": 240,
+      "sha256": "19805bcb91ff3c19c77f652dea4ccf25aca6317b2ec487572fa9f5be4b46566e"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/native-stop-state.json",
+      "bytes": 1375,
+      "sha256": "74a5fd8fc8b02b0c009281091fa482f1e4fb2cd6ac1043cb2aa181caa0eb1563"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/session.json",
+      "bytes": 452,
+      "sha256": "1a247f73342d7684fe5c410059482063c15ade6158727fee4cd5181408578819"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/session.json.bak-20260914-095034",
+      "bytes": 332,
+      "sha256": "1272d2ccd2024c58b43e7a5ee11b471229c8d10386c04b44cb3f219e0ba22a52"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/session.json.stale-20260908-125530.bak",
+      "bytes": 332,
+      "sha256": "dd89a671d041bc86dd89f8674b03439bf6061f47a277ff8656b360b40a5d33b8"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/session.json.stale-20260909-130748.bak",
+      "bytes": 332,
+      "sha256": "2a70c01dd3fc31628609a82b43cbd39a3c21494214b3190b5d69aa0a0697f3b6"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/01a0416d-f6ac-7322-8a64-f104cea87081/session-owner.json",
+      "bytes": 326,
+      "sha256": "9be68e7aee09fc4eb900cc28a5ff1b2e9e9e7e8940c82479ac7a539d7390f34b"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/01a041a3-ae78-7372-8020-00817ea77b39/session-owner.json",
+      "bytes": 326,
+      "sha256": "10545a73b7b123bb8283c56a234617889673000cbf23c32c2a0ea43599cb7fa9"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/01a07b5e-0dc5-7c11-9de8-04fa94c29370/session-owner.json",
+      "bytes": 326,
+      "sha256": "ed3c4c456e9739411f50e398aae370df0f78b4896d469871489651c1275022f5"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/01a08a58-2f49-7ba0-9d87-b972c4b9aeb2/session-owner.json",
+      "bytes": 326,
+      "sha256": "13940fa543a21c53e92d260327c17e0caf1f3319767463f834e14f06e323650e"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/01a09d46-92a7-7b02-be59-45627fa277a3/session-owner.json",
+      "bytes": 446,
+      "sha256": "bf62c362356a6f575cba7df04e255a007a68d975dc21fbd565d39f0d8c581c3b"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/01a09fd0-f3ab-73c0-8123-b3285c2a44cf/session-owner.json",
+      "bytes": 446,
+      "sha256": "a80609d05cf83edf1b66f5be5125618f412df02620a75c3791fed6cd7d4eed00"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/omx-1787804085279-c056cr/AGENTS.md",
+      "bytes": 23812,
+      "sha256": "fe67a97c0740d2d7490d2a3844395adb47f0b46ad4a3a893cf7a3330dc765bd6"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/omx-1787807638994-mictzq/AGENTS.md",
+      "bytes": 31806,
+      "sha256": "0474e11def08f1f03d5fc48b94df530d865876fceed96b914775dd0eead19641"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/omx-1787879548189-kwy3xs/AGENTS.md",
+      "bytes": 37389,
+      "sha256": "53a7209720cf3680c5e6d63993e452598b866c01c160d067bfb570290c3d1c01"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/omx-1787879548189-kwy3xs/hud-state.json",
+      "bytes": 144,
+      "sha256": "401619e04a67bf53b095b81926510ee8b64f19716310287f914353ac8c9e237a"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/omx-1788776152079-wit8jr/AGENTS.md",
+      "bytes": 48639,
+      "sha256": "7f69e046e2f81efbd94179fe0fcc4177f063fb409fd2a0fdda1415984648aabc"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/omx-1788776152079-wit8jr/hud-state.json",
+      "bytes": 144,
+      "sha256": "3a5b26e47b599feabd44d4689822d14ed3e7d796546082baf4309fd0ae89ac13"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/omx-1788839747354-jg3dg7/AGENTS.md",
+      "bytes": 50017,
+      "sha256": "41b02cc5ae9d04229d3c294e7195bd180d1825178b561e0d7c41646cdc9ab539"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/omx-1788839747354-jg3dg7/hud-state.json",
+      "bytes": 144,
+      "sha256": "2a88dfb1aa75a6fba6611045609a3dd013ca39fc83d52e581b73429842e7999d"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/omx-1788926938836-6pinyl/AGENTS.md",
+      "bytes": 50017,
+      "sha256": "28e1f3633c5947f222b5a08ce5d73f7c4554f73555fdf6a7a1c6c460117703c0"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/omx-1789010101984-llgw1l/AGENTS.md",
+      "bytes": 51846,
+      "sha256": "124f85077d35c21ad2ce45c9ea0c145b5d68d4a767660fb4b5688c63b93f69c7"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/omx-1789010101984-llgw1l/astra-audit-state.json",
+      "bytes": 1198,
+      "sha256": "28cebe761be6a0cf4e7a44b97180e9c85129e217aa4208e7244ada770df554c3"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/omx-1789010101984-llgw1l/hud-state.json",
+      "bytes": 144,
+      "sha256": "f7ca95fe5810c09282cf47daef408a27601cbd068cec9b91f7155a8a4e749a08"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/omx-1789345039652-36me2d/AGENTS.md",
+      "bytes": 54287,
+      "sha256": "6cf28bf3435293283f287e0dbb37bda356ef757d26476d1ce324adb7645fdc29"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/omx-1789345039652-36me2d/hud-state.json",
+      "bytes": 144,
+      "sha256": "21a5a3e2ebc6a07a096bb80ea6e1bcb480a85a454bc8031275a279d8a0f6f4c7"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/omx-1789347075952-ah9x3y/AGENTS.md",
+      "bytes": 49981,
+      "sha256": "b38520073155a78aec372c785efd71ccbaf167bf4590b16af47c58aedd5b37b2"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/omx-1789347075952-ah9x3y/hud-state.json",
+      "bytes": 357,
+      "sha256": "43d4a2cf539260ed329d6bd077f3a9ce42e1d633482d2d4120b214d0bb143cb6"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/omx-1789347075952-ah9x3y/notify-hook-state.json",
+      "bytes": 1117,
+      "sha256": "0d8f622ba5ffb92e6e65c013ae2eec42cea24c616e1c735f2e074a349591be3e"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/sessions/omx-1789347075952-ah9x3y/prompt-routing-state.json",
+      "bytes": 362,
+      "sha256": "b15e81229d4533dafc2b85c87c7737cf230f959b1dd46045e759ada8cddaa543"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/skill-active-state.json.lock.released-8484-1789347072707-1f3ce99fa49d5ad0ad6078d6",
+      "bytes": 43,
+      "sha256": "a1b3917ed5cba7344befb176facc0636867ecd148400866522b6aad78ed83b19"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/subagent-tracking.json",
+      "bytes": 1692,
+      "sha256": "9d3c009625bde26ddaddc342061401ce4613ebbd8e0537cda03d3242f94264e8"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/tmux-hook-state.json",
+      "bytes": 201,
+      "sha256": "8c46e7e8e53684cd029269c8c868b7aab44582832dd28b9121812d4af9ae47e8"
+    },
+    {
+      "path": ".omx/state-backup-20260915-104600/update-check.json",
+      "bytes": 86,
+      "sha256": "96040c3ca5598eb7d3180a6961510ebd52df56e6dc1a4a68f7e539d3a69e0d5d"
+    },
+    {
+      "path": "analysis/wip/__pycache__/260910_info_composite_author.cpython-313.pyc",
+      "bytes": 64284,
+      "sha256": "8a6e01ea572e810857182ef345aeaf5bbde1646da40bf2dc4587b3d597fcb6e7"
+    },
+    {
+      "path": "analysis/wip/__pycache__/260910_info_revision3_review.cpython-313.pyc",
+      "bytes": 16853,
+      "sha256": "1eaea6edb444938eea044367c08603477974ae06bae1323306e733db5e5157df"
+    },
+    {
+      "path": "output/261011/__pycache__/apply_lib.cpython-313.pyc",
+      "bytes": 4824,
+      "sha256": "edb54de75512e4a4c7bf8cc798774dace3d545e4b66bfe71fc1c92716f357937"
+    },
+    {
+      "path": "tools/__pycache__/build_catalog_index.cpython-313.pyc",
+      "bytes": 12256,
+      "sha256": "6c38c45e7d4e211106dc9e8a6874cac7ed02f8b49f55c6d04f06bec8dc39fc0a"
+    },
+    {
+      "path": "tools/__pycache__/build_mastery.cpython-313.pyc",
+      "bytes": 9131,
+      "sha256": "798ffcf182dbf7a187154d3a10f8d9512b1d5e3c54a35c3334b5086e2fd3de2c"
+    },
+    {
+      "path": "tools/__pycache__/check_assurance_contract.cpython-313.pyc",
+      "bytes": 4018,
+      "sha256": "a24340529725b76e6abca803c984dabbf34597a143747271ac9d2abea9aefb54"
+    },
+    {
+      "path": "tools/__pycache__/check_novelty_ledger.cpython-313.pyc",
+      "bytes": 14663,
+      "sha256": "0a2836ef97e4e047e46e4380d1dc9a2897825b4222beb9d10e24c8735f21e658"
+    },
+    {
+      "path": "tools/__pycache__/hwp2md.cpython-313.pyc",
+      "bytes": 8412,
+      "sha256": "053f40223df898d571394889056542e2f307c88d705bcb169660f7ca50370279"
+    },
+    {
+      "path": "tools/__pycache__/import_grading.cpython-313.pyc",
+      "bytes": 17884,
+      "sha256": "373f1af4d432cc9ff5040b1242c90dc147e6c787221a118815054194cc17ea66"
+    },
+    {
+      "path": "tools/__pycache__/md2quiz.cpython-313.pyc",
+      "bytes": 17753,
+      "sha256": "f27633fe535dbcf250fad1426178704a3ebde4a1071ede566c7baf1da8bba051"
+    },
+    {
+      "path": "tools/__pycache__/measure_score_bands.cpython-313.pyc",
+      "bytes": 19603,
+      "sha256": "8eb460256c2b5617761692ed411e1c548abbf8c9b4523c2bb58bbc8eeb02ad76"
+    },
+    {
+      "path": "tools/__pycache__/regen_rubric_values.cpython-313.pyc",
+      "bytes": 33157,
+      "sha256": "c3fb03494e93bc19b658e135240d7c323ee9f2fc825a63696840768502378298"
+    },
+    {
+      "path": "tools/__pycache__/render_hwp_pages.cpython-313.pyc",
+      "bytes": 7065,
+      "sha256": "057fe77e519d9edd75851795660061afe525d39a0e2a49c72b0d394c75548d41"
+    },
+    {
+      "path": "tools/__pycache__/sync_global_continuity_guidance.cpython-313.pyc",
+      "bytes": 4942,
+      "sha256": "51f03f113674a5361dcf0d4e97eda558d8d1a574e6149575850d88f214827e50"
+    },
+    {
+      "path": "tools/__pycache__/textpatch.cpython-313.pyc",
+      "bytes": 19337,
+      "sha256": "48df0ff87a2f59582e90c92cd1b16a8eb2c10198d0b085c7374cd786333599dd"
+    }
+  ],
+  "asset_links": [
+    {
+      "path": "corpus/_images/EX-english-20241F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-english-20241F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-english-20241M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-english-20241M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-english-20242F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-english-20242F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-english-20242M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-english-20242M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-english-20251F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-english-20251F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-english-20251M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-english-20251M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-english-20252F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-english-20252F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-english-20252M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-english-20252M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-english-20261M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-english-20261M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-english-20262M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-english-20262M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-history-20241F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-history-20241F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-history-20241M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-history-20241M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-history-20242F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-history-20242F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-history-20242M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-history-20242M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-history-20251F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-history-20251F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-history-20251M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-history-20251M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-history-20252F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-history-20252F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-history-20252M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-history-20252M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-history-20261F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-history-20261F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-history-20261M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-history-20261M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-history-20262M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-history-20262M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-info-20252F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-info-20252F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-info-20252M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-info-20252M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-info-20262M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-info-20262M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-korean-20241F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-korean-20241F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-korean-20241M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-korean-20241M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-korean-20242F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-korean-20242F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-korean-20242M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-korean-20242M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-korean-20251F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-korean-20251F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-korean-20251M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-korean-20251M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-korean-20252F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-korean-20252F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-korean-20252M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-korean-20252M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-korean-20261F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-korean-20261F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-korean-20262M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-korean-20262M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-math1-20241F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-math1-20241F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-math1-20241M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-math1-20241M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-math1-20242F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-math1-20242F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-math1-20242M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-math1-20242M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-math1-20251F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-math1-20251F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-math1-20251M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-math1-20251M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-math1-20261F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-math1-20261F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-math1-20261M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-math1-20261M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-math2-20252F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-math2-20252F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-math2-20252M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-math2-20252M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-math2-20262M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-math2-20262M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-science-20241F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-science-20241F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-science-20241M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-science-20241M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-science-20242F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-science-20242F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-science-20242M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-science-20242M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-science-20251F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-science-20251F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-science-20251M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-science-20251M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-science-20252F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-science-20252F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-science-20252M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-science-20252M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-science-20262M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-science-20262M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-social-20241F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-social-20241F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-social-20241M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-social-20241M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-social-20242F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-social-20242F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-social-20242M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-social-20242M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-social-20251F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-social-20251F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-social-20251M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-social-20251M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-social-20252F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-social-20252F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-social-20252M",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-social-20252M",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/EX-social-20261F",
+      "target": "정리_유형분석완료_20261125/이미지데이터/EX-social-20261F",
+      "type": "junction",
+      "physical_copies": 1
+    },
+    {
+      "path": "corpus/_images/SUP-math2-2026",
+      "target": "정리_유형분석완료_20261125/이미지데이터/SUP-math2-2026",
+      "type": "junction",
+      "physical_copies": 1
+    }
+  ],
+  "preserved": [
+    "analysis/catalog/DIFFICULTY_RUBRIC.md",
+    "tools/measure_score_bands.py",
+    "tools/regen_rubric_values.py"
+  ],
+  "deferred": [
+    "analysis/wip/260910_info_astra_pilot_questions.md is a hashed blind-input artifact; content and historical path preserved.",
+    "Four retired Sol adapter checks remain in the assurance checker; gate code is not modified.",
+    "Ruler gate defects need separate authority; protected files remain byte-identical.",
+    "Active runtime state, prior WIP conclusions, new original ZIPs, bindata .tmp and meaningful gate evidence remain preserved."
+  ],
+  "baseline_assurance_failures": 19,
+  "protected_hashes": {
+    "analysis/catalog/DIFFICULTY_RUBRIC.md": "93535b70c6f55ea2a27b23a28abb73d8c1fdd252eb0389b28a78300680db95a2",
+    "tools/measure_score_bands.py": "0cf91284e2c1f7b1be4d94a09d641996614d65fa88fdf8444b9f9daa3958fe24",
+    "tools/regen_rubric_values.py": "259bbfdfc3a6520efd7c2cf21c0d90ca1b24101e23db0d347300d9794a0ba975"
+  },
+  "deleted_bytes": 988842,
+  "validation": {
+    "manifest_files_checked": 1208,
+    "missing": [],
+    "hash_mismatch": [],
+    "original_source_files_remaining": [],
+    "junctions_checked": 64,
+    "junction_errors": [],
+    "protected_changes": [],
+    "report_move_errors": [],
+    "commands": [
+      {
+        "command": "C:\\Program Files\\Python313\\python.exe -X utf8 tools/check_assurance_contract.py",
+        "exit_code": 1,
+        "output": "FAIL .codex/agents/assessment-author-sol.toml: invalid TOML: [Errno 2] No such file or directory: 'C:\\\\dev\\\\study\\\\.codex\\\\agents\\\\assessment-author-sol.toml'\r\nFAIL .codex/agents/assessment-evidence-auditor-sol.toml: invalid TOML: [Errno 2] No such file or directory: 'C:\\\\dev\\\\study\\\\.codex\\\\agents\\\\assessment-evidence-auditor-sol.toml'\r\nFAIL .codex/agents/assessment-adversarial-critic-sol.toml: invalid TOML: [Errno 2] No such file or directory: 'C:\\\\dev\\\\study\\\\.codex\\\\agents\\\\assessment-adversarial-critic-sol.toml'\r\nFAIL .codex/agents/assessment-gatekeeper-sol.toml: invalid TOML: [Errno 2] No such file or directory: 'C:\\\\dev\\\\study\\\\.codex\\\\agents\\\\assessment-gatekeeper-sol.toml'\r\nFAIL analysis/wip/260910_info_astra_pilot_questions.md: no status: field (CLAUDE.md 규격 ②)\r\nFAIL analysis/wip/260910_info_astra_pilot_questions.md: no NEXT: line — cannot be resumed\r\nFAIL ruler gate: regen_rubric_values.py exit=1 (expected 0)\r\nFAIL ruler gate: detector did not prove its own detection power (원칙 12-d)\r\nFAIL ruler gate: ruler is stale -- ?\r\nassurance-contract: 9 failure(s)\r\n"
+      },
+      {
+        "command": "C:\\Program Files\\Python313\\python.exe -X utf8 tools/build_catalog_index.py --check",
+        "exit_code": 0,
+        "output": "[OK] index.tsv matches regeneration (157 rows)\r\n"
+      }
+    ],
+    "root_files": [
+      ".gitignore",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "LINE_ENDING_POLICY.md",
+      "README.md"
+    ]
+  }
+}

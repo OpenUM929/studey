@@ -1,0 +1,58 @@
+date	step	target	decision	evidence	reason	confidence	actor
+2026-10-14	transcribe	p01(표지)	transcribed	p01	인쇄 선언(총 4쪽·선택형18·서답형7)·OMR 앞뒷면·유의사항 1~5·학교명 전부 확인. 고사반영 비율 수치 일부 파편이나 문항 수·쪽수는 확정	high	refiner-ai
+2026-10-14	transcribe	p02(1면)	unreadable	p02	OCR 68행 전부 코드·표 파편으로 손상. 문항 경계·발문·선택지 복원 불가 — 선택형 1~8번 추정 전체 BLOCKED	high	refiner-ai
+2026-10-14	transcribe	9번	transcribed	p03	발문·[3.7점] 확인, 코드 8행 중 7행 판독. 선택지 ①~⑤ 문면은 파편 수준이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	9번 선택지	unreadable	p03	"대구/울산/부산/뉴욕" 파편만 관측, 번호·전체 문면 복원 불가	high	refiner-ai
+2026-10-14	transcribe	10번	transcribed	p03	발문·[3.6점] 확인. 코드·선택지는 파편 수준이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	10번 코드·선택지	unreadable	p03	"print(sports[l:])" 외 나머지는 파편, 귀속 불확실	high	refiner-ai
+2026-10-14	transcribe	12번	transcribed	p03	발문(㉠ 빈칸)·[4점] 확인. 코드·실행결과·선택지는 파편 수준이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	12번 코드·선택지	unreadable	p03	for 이중 루프 파편만 관측, 인자·실행결과·선택지 복원 불가	high	refiner-ai
+2026-10-14	transcribe	11번	transcribed	p03	발문·[4.4점] 확인. 코드·선택지는 파편 수준이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	11번 코드·선택지	unreadable	p03	"space/'태양'" 파편만 관측, 13번 코드와 뒤섞였을 수 있어 귀속 미확정	high	refiner-ai
+2026-10-14	transcribe	13번	transcribed	p03	발문·[4.3점] 확인. 코드·선택지는 파편 수준이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	13번 코드·선택지	unreadable	p03	range/if-else 파편만 관측, 들여쓰기·선택지 복원 불가	high	refiner-ai
+2026-10-14	transcribe	p04(3면)	unreadable	p04	OCR 64행 전부 연산자·코드 파편으로 손상. 문항 경계·발문·선택지 복원 불가 — 선택형 14~17번 추정 전체 BLOCKED	high	refiner-ai
+2026-10-14	transcribe	18번	transcribed	p05	발문·[4.2점] 확인. 코드·선택지는 파편 수준이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	18번 코드·선택지	unreadable	p05	함수 정의 파편만 관측, 변수명·선택지 ①~⑤ 문면 복원 불가	high	refiner-ai
+2026-10-14	transcribe	서답형 7문항	transcribed	p05	7개 코드 블록 존재·배점([4점]×5·[5점]×2 추정) 확인. 코드부 파편·번호 대응 미확정이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	서답형 코드부·번호대응	unreadable	p05	2단 뒤섞임으로 [단답형N] 번호와 코드 블록 대응 확정 불가, 인덱스·연산자 파편 다수	high	refiner-ai
+2026-10-14	transcribe	p06(백면)	transcribed	p06	OCR 0행, 백면 확인	high	refiner-ai
+2026-10-14	transcribe	전사 방식	corrected	p01~p06	로컬 OCR(Windows OCR ko, upright 240dpi) + 현 세션 모델 조립, vision 미검증. 사용자 명시 지시(261014) MODEL_MODE_POLICY §2(c) 예외. actor=refiner-ai, 모델명=Muse Spark 1.3 (harness runtime) + Windows OCR ko	const medium	refiner-ai
+2026-10-14	reorient	p02/p04	corrected	p02/p04	짝수면(양면 스캔 뒷면) 180도 뒤집힘 확인: vision 실물 판독 + OCR 한글량 대조. PIL 180도 회전 저장. 구 기록 90도 회전 보정은 오판이므로 정정	high	refiner-ai
+2026-10-14	transcribe	p02(1면/선택형1-8)	transcribed	p02	바로잡은 이미지 vision 직접 판독 + Windows OCR ko 교차. 발문/코드 8문항/선택지/배점 전수 확보. 학생 풀이 필기(동그라미/체크/필산) 관찰, 문면과 분리 기록	high	refiner-ai
+2026-10-14	transcribe	p04(3면/선택형14-17)	transcribed	p04	바로잡은 이미지 vision 직접 판독. while/함수/2중루프 코드 4문항/선택지/배점 전수 확보. 학생 trace table 필기 관찰, 문면과 분리 기록	high	refiner-ai
+2026-10-14	transcribe	p03/p05	transcribed	p03/p05	재판독으로 선택지/코드/단답형 번호대응(단답형1-7) 전수 확정. 구 부분/번호 미확정 기록은 폐기(원행은 보존)	high	refiner-ai
+2026-10-14	transcribe	5번 역슬래시	unreadable	p02	코드/선택지의 역슬래시 개수 vision 판독 한계. 바이트 미확정 태그 후 이미지 대조 요망. 당해 1건만 unreadable 잔류	medium	refiner-ai
+2026-10-14	transcribe	variant 판정	corrected	p02-p05	전면 필기구 풀이 흔적 확인. 구 학생 필기 미검출 오판 정정. variant master에서 student로. ID는 유지(문면 동일)	high	refiner-ai
+2026-10-14	transcribe	scope	corrected	p01-p06	전수 확보(선택형18+서답형7). scope partial에서 full로, BLOCKED 13에서 0으로. S3 분모=25	high	refiner-ai
+2026-10-14	adjudicate	Q5 코드·선택지(사용자 fix + 4x크롭 검증)	partially-resolved	p02	사용자 JSON 2건 수령. 확정적용: ④앞 `"`추가, ⑤앞 `\`2개·끝 `"`없음 확정. 사용자 기재 6개는 크롭 증거와 불일치(최대 4획)로 미적용. 잔류: 코드앞·③앞 개수 3vs4(펜겹침) 사용자 최종판정 대기. crops2/q5_*.png	medium	human+refiner-ai
+2026-10-14	adjudicate	Q5 사용자 fix문구 verbatim 적용	applied	p02	코드앞 \ 5개·③앞 5개·④앞 `"`추가·⑤앞 2개를 사용자 판정대로 전사. vision 이견: 크롭상 코드앞·③앞은 3~4획(펜겹침)으로 5획과 불일치. 정합성 시뮬레이션: 코드(5) 출력은任一 선택지와도 불일치 — 후속 독립검증(맹목풀이) 요. crops2/q5_*.png	medium	human(judge)+refiner-ai(recorder)
+2026-10-14	adjudicate	사용자 판정 종결	closed	전수	미확정 2건 전수 판정·verbatim 적용, 잔류 0. 판정표 pending 0/83. confidence medium 유지 — 후속 독립검증(맹목풀이) 후 재평가.	medium	human(judge)+refiner-ai(recorder)
+2026-10-14	classify	선택1	assigned	transcript L43-48 + p02	IN-01: %와 +의 2결합 출력 계산	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택2	assigned	transcript L50-56 + p02	NEW-IN-a(제안): type() 자료형 식별, 카탈로그 없음	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택3	assigned	transcript L58-60 + p02	IN-16: 적법 변수명 찾기(묻는 방향 축)	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택4	assigned	transcript L62-72 + p02	IN-04: int/str 비교 개입 elif 사슬 실행가지	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택5	assigned	transcript L74-77 + p02/crops2	NEW-IN-g(제안): 이스케이프 출력 개수 세기(판정값 기준)	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택6	assigned	transcript L79-83 + p02	IN-05: range(5,0,-2) 음수증감	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택7	assigned	transcript L85-91 + p02	NEW-IN-b(제안): 추상화/자동화 개념 매칭	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택8	assigned	transcript L93-106 + p02	IN-04: 4갈래 경계 money=13500	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택9	assigned	transcript L114-122 + p03	IN-11: insert/대입/remove/del 연쇄 후 인덱싱	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택10	assigned	transcript L124-128 + p03	IN-10: [1:] 슬라이스	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택11	assigned	transcript L130-140 + p03	IN-11: 5조작+len/슬라이스 질의 결합	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택12	assigned	transcript L142-156 + p03	IN-07: 이중for 출력→인자 역추적(축확장 제안)	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택13	assigned	transcript L158-167 + p03	IN-06: if/else 가감 누적 -4	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택14	assigned	transcript L177-190 + p04	IN-08: while+continue+이중조건 →33(축확장 제안)	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택15	assigned	transcript L192-205 + p04	IN-08: while+break →(6,13)	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택16	assigned	transcript L207-218 + p04	IN-19: 함수반환+후연산 →27	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택17	assigned	transcript L220-245 + p04	IN-22: 2차원 이중분기+중간보정 →12	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택18	assigned	transcript L253-265 + p05	IN-20: global+return 결합 →72	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답1	assigned	transcript L270-274 + p05	IN-15: a[1][2]*b[0][4]=12	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답2	assigned	transcript L276-279 + p05	IN-14: 슬라이스 결합 tosawel	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답3	assigned	transcript L281-289 + p05	IN-20: global+return →38(학생기입 48은 오답)	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답4	assigned	transcript L291-304 + p05	IN-08: 3변수회전+복합break →36	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답5	assigned	transcript L306-315 + p05	IN-07: 이중for 조건가감 →21	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답6	assigned	transcript L317-323 + p05	IN-21: 재귀거듭제곱 →32	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	단답7	assigned	transcript L325-334 + p05	IN-06: 자릿수분해+짝수누적 →12(학생기입 21은 오답, 축확장 제안)	high	type-proposer(astra-only,main-loop)
+2026-10-15	blindsolve	단답3	corrected-29	독립 맹목풀이(별도 컨텍스트): a=19, num=func(9)=10 → 29. 종전 내 풀이 38 정정(반환값 오독), 학생 48 오답.	high	type-proposer(astra-only,main-loop)
+2026-10-15	blindsolve	단답7	confirmed-12	독립 맹목풀이: 6+4+2=12. 학생 21 오답.	high	type-proposer(astra-only,main-loop)
+2026-10-15	tier	전단위 Tier two-key 1차키	arbiter-conditional-pass	rev-arbiter(astra-only clean context): 단답16 T4→T3·역사선택22 T3→T2 정정, 나머지 유지. 사용자 키 대기. 증거 output/261015/tier_proposal_261015.md.	medium	type-proposer(astra-only,main-loop)

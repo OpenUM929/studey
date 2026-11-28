@@ -1,0 +1,12 @@
+[
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 18,
+    "text": "260825\tEX-science-20251M\t-\t-\tWK-01(E5) 기원(중간 9번 SM-11)\t-\t〃 + 통합과학 스캔 중복본 동반(구 #17)"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 99,
+    "text": "261011\tEX-science-20251M\t-\tscience:UN-02(서술2),BI-04(서술5),MC-02(서술7),MC-03(서술8),BI-07(관측 서술6)\t-\tpending_ID_curriculum_Tier\tcatalog_apply:261011_02 §1;accepted_astra_analysis(D1 261011);opus_reconsolidated;not_independent_audit;ID_unissued"
+  }
+]

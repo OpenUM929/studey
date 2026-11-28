@@ -1,0 +1,27 @@
+{
+  "existing_supplements": [
+    "F-01",
+    "F-02",
+    "F-03",
+    "F-04",
+    "F-05",
+    "F-07",
+    "F-08"
+  ],
+  "candidates": [
+    "NEW-HI-1",
+    "NEW-HI-2",
+    "NEW-HI-3",
+    "NEW-HI-4",
+    "NEW-HI-5"
+  ],
+  "new_ids": 0,
+  "old_prefix_preserved": true,
+  "independent_audit": false,
+  "source": "output/261006/261006_09_catalog_update_HI.md",
+  "index_check": "exit 0; matches regeneration; 157 rows",
+  "remaining": "IDs, curriculum, importance, retrospective intake, confirmed Tier",
+  "harvest_append_rows": 4,
+  "extraction_trace": "appended #34/#35/#45/#58",
+  "attribution_hold": "resolved; earlier hold withdrawn"
+}

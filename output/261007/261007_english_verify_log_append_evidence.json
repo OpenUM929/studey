@@ -1,0 +1,34 @@
+[
+  {
+    "path": "corpus/EX-english-20242M/verify_log.tsv",
+    "added_classify": 30,
+    "old_bytes": 2960,
+    "old_sha256": "f8c0169906c58e95614c2addedf48d06c21aa5676b07c0a6bccf09cc49ddb931",
+    "prefix_preserved": true,
+    "new_bytes": 17505
+  },
+  {
+    "path": "corpus/EX-english-20252M/verify_log.tsv",
+    "added_classify": 32,
+    "old_bytes": 3004,
+    "old_sha256": "9710e9bc775acd29dd11595c5c09598d5e1e6f607d827fac87adc2fb75c2c28f",
+    "prefix_preserved": true,
+    "new_bytes": 19191
+  },
+  {
+    "path": "corpus/EX-english-20261M/verify_log.tsv",
+    "added_classify": 28,
+    "old_bytes": 5656,
+    "old_sha256": "fb4c403576fe4e56112d0675595f17fd4a4dad3cbb0713b1040d89c6fec42ad7",
+    "prefix_preserved": true,
+    "new_bytes": 19583
+  },
+  {
+    "path": "corpus/EX-english-20261F/verify_log.tsv",
+    "added_classify": 30,
+    "old_bytes": 5491,
+    "old_sha256": "72e04d6b05a59bab4ec458c9a2f425f4c6ff989d5b642cc9d6d57be59eaf95d8",
+    "prefix_preserved": true,
+    "new_bytes": 20315
+  }
+]

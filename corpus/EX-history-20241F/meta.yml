@@ -1,0 +1,14 @@
+id: EX-history-20241F
+title: "2024_1학기_기말_1학년_한국사_고사원안.hwp"
+grade: 1
+exam_code: "2024-1F"
+variant: master
+pages: 7 # 표지1+본문6 실측
+items: 26
+render_dpi: 160
+render_tool: "HWP CreatePageImage + Pillow PNG"
+transcribed_at: 2026-10-08
+method: "hwp2md.py(hwp5html) 변환 텍스트 축자 보존 + build_corpus_unit.py 수율 대조"
+confidence: high
+answer_key: null
+catalog_ref: null

@@ -1,0 +1,477 @@
+[
+  {
+    "id": "선택1",
+    "lines": [
+      42,
+      51
+    ],
+    "stem": "1. 파이썬 코드의 출력 결과로 가장 적절한 것은? [4.1점]",
+    "score": 4.1,
+    "page": "p02.png",
+    "type": "IN-19",
+    "given": "두인수add 함수·호출",
+    "action": "인수전달과반환값 계산",
+    "solution": "a3,b4→return7→print7(⑤)",
+    "trap": "정의만보고호출인수누락",
+    "thought": "단순산술보다호출-반환이핵심",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p02.png"
+  },
+  {
+    "id": "선택2",
+    "lines": [
+      52,
+      63
+    ],
+    "stem": "2. 파이썬 코드의 출력 결과로 가장 적절한 것은? [3.4점]",
+    "score": 3.4,
+    "page": "p02.png",
+    "type": "NEW-반복중단제어",
+    "given": "리스트순회·홀수break·루프밖print",
+    "action": "최초중단시점 변수값 추적",
+    "solution": "2,4,6,8통과→9에서break→i9출력⑤",
+    "trap": "마지막원소10까지진행",
+    "thought": "종료조건과출력위치결합",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p02.png"
+  },
+  {
+    "id": "선택3",
+    "lines": [
+      64,
+      71
+    ],
+    "stem": "3. 다음 중 순차 탐색의 설명으로 가장 적절한 것은? [4.2점]",
+    "score": 4.2,
+    "page": "p02.png",
+    "type": "NEW-순차탐색",
+    "given": "탐색설명5개",
+    "action": "알고리즘 정의 식별",
+    "solution": "앞에서하나씩검색②;정렬필수아님",
+    "trap": "이진탐색의정렬전제혼입",
+    "thought": "정의형과실행형6을동일알고리즘에통합",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p02.png"
+  },
+  {
+    "id": "선택4",
+    "lines": [
+      72,
+      82
+    ],
+    "stem": "4. 파이썬 코드의 출력 결과로 가장 적절한 것은? [4.1점]",
+    "score": 4.1,
+    "page": "p02.png",
+    "type": "NEW-반복중단제어",
+    "given": "range1~5·4에서break·본문print",
+    "action": "중단직전 출력열 작성",
+    "solution": "1,2,3출력,4는print도달전break→③",
+    "trap": "중단원소4도출력",
+    "thought": "선택2의루프밖출력과대조되는축",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p02.png"
+  },
+  {
+    "id": "선택5",
+    "lines": [
+      83,
+      86
+    ],
+    "stem": "5. 다음 중 리스트의 길이를 반환하는 파이썬 표현으로 가장 적절한 것은? [3.7점]",
+    "score": 3.7,
+    "page": "p02.png",
+    "type": "IN-12",
+    "given": "리스트길이기능·함수이름선택",
+    "action": "len 식별",
+    "solution": "원소개수반환len→①",
+    "trap": "chr/ord형변환함수와혼동",
+    "thought": "기존함수기능식별;실행문len()자체는인수필요",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p02.png"
+  },
+  {
+    "id": "선택6",
+    "lines": [
+      87,
+      99
+    ],
+    "stem": "6. 파이썬 코드의 출력 결과로 가장 적절한 것은? [3.3점]",
+    "score": 3.3,
+    "page": "p02.png",
+    "type": "NEW-순차탐색",
+    "given": "target7을인덱스순회검색",
+    "action": "일치위치출력 추적",
+    "solution": "0부터검색,arr[3]=7→3출력④",
+    "trap": "검색값7과인덱스3혼동",
+    "thought": "정의형3에코드실행하위형추가",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p02.png"
+  },
+  {
+    "id": "선택7",
+    "lines": [
+      100,
+      107
+    ],
+    "stem": "7. 치환형 암호화 기법의 설명으로 가장 적절한 것은? [3.8점]",
+    "score": 3.8,
+    "page": "p02.png",
+    "type": "NEW-치환암호정의",
+    "given": "암호화설명5개",
+    "action": "치환과압축/삭제 구별",
+    "solution": "문자나기호를다른문자기호로교체⑤",
+    "trap": "압축과암호화혼동",
+    "thought": "IN-17보안요소식별과요구행동다름",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p02.png"
+  },
+  {
+    "id": "선택8",
+    "lines": [
+      108,
+      122
+    ],
+    "stem": "8. 파이썬 코드의 출력 결과로 가장 적절한 것은? [3.2점]",
+    "score": 3.2,
+    "page": "p02.png",
+    "type": "IN-21",
+    "given": "홀짝에따라인자감소가다른재귀2회호출",
+    "action": "호출경로별 누적후합산",
+    "solution": "17→8→6→4→2→0=37;15→7→3→1=26;합63④",
+    "trap": "최초홀짝가지를끝까지고정",
+    "thought": "분기별감소규칙전환의숨은하위구조",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p02.png"
+  },
+  {
+    "id": "선택9",
+    "lines": [
+      123,
+      137
+    ],
+    "stem": "9. 파이썬 코드의 출력 결과로 가장 적절한 것은? [3.7점]",
+    "score": 3.7,
+    "page": "p02.png",
+    "type": "IN-08",
+    "given": "while i<7·먼저증가·3배수continue",
+    "action": "종료값과누적누락 추적",
+    "solution": "1,2,4,5,7합19④;continue때도i갱신됨",
+    "trap": "continue를break로;7미포함",
+    "thought": "조건검사시점+중간건너뜀 확장",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p02.png"
+  },
+  {
+    "id": "선택10",
+    "lines": [
+      138,
+      150
+    ],
+    "stem": "10. 파이썬 코드의 출력 결과로 가장 적절한 것은? [4.4점]",
+    "score": 4.4,
+    "page": "p03.png",
+    "type": "IN-20",
+    "given": "전역x7·지역x3·returnx+2",
+    "action": "지역/전역바인딩 구별",
+    "solution": "지역3으로반환5,전역7유지;출력5③",
+    "trap": "함수안대입이전역을덮음",
+    "thought": "기존지역변수유효범위의기출확인",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p03.png"
+  },
+  {
+    "id": "선택11",
+    "lines": [
+      151,
+      159
+    ],
+    "stem": "11. 파이썬 코드의 출력 결과로 가장 적절한 것은? [3.6점]",
+    "score": 3.6,
+    "page": "p03.png",
+    "type": "NEW-딕셔너리상태연산",
+    "given": "정수키딕셔너리조회+30",
+    "action": "키/값대응 추적",
+    "solution": "키14의값15+30=45②",
+    "trap": "숫자키를인덱스로해석",
+    "thought": "IN-09리스트인덱스와별도자료구조",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p03.png"
+  },
+  {
+    "id": "선택12",
+    "lines": [
+      160,
+      175
+    ],
+    "stem": "12. 파이썬 코드의 출력 결과로 가장 적절한 것은? [4점]",
+    "score": 4.0,
+    "page": "p03.png",
+    "type": "NEW-전치암호순열",
+    "given": "문자열·1기반키배열·누적함수",
+    "action": "키순서대로문자재배열",
+    "solution": "5,1,3,2,4→e,m,u,o,s→emuos①",
+    "trap": "키를암호문목적위치로역적용",
+    "thought": "IN-14인덱싱보조,순열의방향이핵심",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p03.png"
+  },
+  {
+    "id": "선택13",
+    "lines": [
+      176,
+      187
+    ],
+    "stem": "13. 파이썬 코드의 출력 결과로 가장 적절한 것은? [4.3점]",
+    "score": 4.3,
+    "page": "p03.png",
+    "type": "IN-21",
+    "given": "n-1선형재귀·기저1",
+    "action": "되돌아오며합 누적",
+    "solution": "f3=3+2+1=6③",
+    "trap": "기저값1누락",
+    "thought": "선택8분기형과달리단일감소형",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p03.png"
+  },
+  {
+    "id": "선택14",
+    "lines": [
+      188,
+      201
+    ],
+    "stem": "14. 파이썬 코드의 출력 결과로 가장 적절한 것은? [4.1점]",
+    "score": 4.1,
+    "page": "p03.png",
+    "type": "IN-20",
+    "given": "global x·return후쌍출력",
+    "action": "전역갱신과반환동기화",
+    "solution": "x3→5,b5→5 5④",
+    "trap": "반환만5고전역3으로유지",
+    "thought": "함수부작용과반환값동시관측",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p03.png"
+  },
+  {
+    "id": "선택15",
+    "lines": [
+      202,
+      210
+    ],
+    "stem": "15. 파이썬 코드의 출력 결과로 가장 적절한 것은? [3.4점]",
+    "score": 3.4,
+    "page": "p03.png",
+    "type": "NEW-딕셔너리상태연산",
+    "given": "문자열키·values·sum",
+    "action": "값뷰의합 계산",
+    "solution": "3+5+2=10⑤",
+    "trap": "키문자열abc를합으로",
+    "thought": "딕셔너리조회에서전체값집계로변형",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p03.png"
+  },
+  {
+    "id": "선택16",
+    "lines": [
+      211,
+      225
+    ],
+    "stem": "16. 파이썬 코드의 출력 결과로 가장 적절한 것은? [4.2점]",
+    "score": 4.2,
+    "page": "p03.png",
+    "type": "NEW-정렬교환횟수",
+    "given": "버블정렬·if내count",
+    "action": "실제인접교환 횟수 계산",
+    "solution": "첫패스3회,둘째1회,이후0→4③",
+    "trap": "비교횟수·패스수와교환수혼동",
+    "thought": "알고리즘상태변화사건을계수",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p03.png"
+  },
+  {
+    "id": "선택17",
+    "lines": [
+      226,
+      239
+    ],
+    "stem": "17. 파이썬 코드의 출력 결과로 가장 적절한 것은? [4.2점]",
+    "score": 4.2,
+    "page": "p03.png",
+    "type": "IN-20",
+    "given": "global v갱신+인수n+호출뒤v",
+    "action": "표현식평가순서와부작용 추적",
+    "solution": "v12,n17,return17후v12조회→29④",
+    "trap": "오른쪽v를호출전10으로계산",
+    "thought": "같은식내호출전후시점분리",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p03.png"
+  },
+  {
+    "id": "선택18",
+    "lines": [
+      240,
+      259
+    ],
+    "stem": "18. 파이썬 코드의 출력 결과로 가장 적절한 것은? [4.3점]",
+    "score": 4.3,
+    "page": "p04.png",
+    "type": "IN-06",
+    "given": "for·3배수continue·5배수2배누적",
+    "action": "분기별가중합 계산",
+    "solution": "전체55-3-6-9+5+10=52③",
+    "trap": "continue다음elif도실행한다고생각",
+    "thought": "조건부누적에건너뜀과배가중치결합",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p04.png"
+  },
+  {
+    "id": "단답1",
+    "lines": [
+      260,
+      267
+    ],
+    "stem": "[단답형1] 파이썬 코드의 출력 결과를 쓰시오. [4점]",
+    "score": 4.0,
+    "page": "p04.png",
+    "type": "NEW-딕셔너리상태연산",
+    "given": "기존키바나나에재대입",
+    "action": "원소값갱신후조회",
+    "solution": "5를7로교체→7",
+    "trap": "같은키가추가되어두개존재",
+    "thought": "키유일성에따른대입형",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p04.png"
+  },
+  {
+    "id": "단답2",
+    "lines": [
+      268,
+      277
+    ],
+    "stem": "[단답형2] 파이썬 코드의 출력 결과를 쓰시오. [4점]",
+    "score": 4.0,
+    "page": "p04.png",
+    "type": "IN-21",
+    "given": "기저2·(n+1)곱재귀",
+    "action": "기저와곱인자 포함계산",
+    "solution": "5×4×3×2×2=240",
+    "trap": "일반팩토리얼4!=24로대체",
+    "thought": "기저값과곱범위를동시에변경",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p04.png"
+  },
+  {
+    "id": "단답3",
+    "lines": [
+      278,
+      291
+    ],
+    "stem": "[단답형3] 파이썬 코드의 출력 결과를 쓰시오. [4점]",
+    "score": 4.0,
+    "page": "p04.png",
+    "type": "NEW-딕셔너리상태연산",
+    "given": "update·pop·별도변수누적",
+    "action": "구조변경과반환값 이중추적",
+    "solution": "추가후키3의값4를꺼내삭제,c7;남은합24+7=31",
+    "trap": "pop은삭제만/반환만한다고판단",
+    "thought": "객체상태와반환값을분리하는하위구조",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p04.png"
+  },
+  {
+    "id": "단답4",
+    "lines": [
+      292,
+      301
+    ],
+    "stem": "[단답형4] 파이썬 코드의 출력 결과를 쓰시오. [4점]",
+    "score": 4.0,
+    "page": "p04.png",
+    "type": "IN-21",
+    "given": "피보나치이중재귀·n<=1",
+    "action": "두기저·중복호출 결과 합성",
+    "solution": "f0=0,f1=1→1,2,3,5,8,13→f7=13",
+    "trap": "선형재귀로한가지호출만더함",
+    "thought": "단일호출/이중호출관측축추가",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p04.png"
+  },
+  {
+    "id": "단답5",
+    "lines": [
+      302,
+      314
+    ],
+    "stem": "[단답형5] 파이썬 코드의 출력 결과를 쓰시오. [4점]",
+    "score": 4.0,
+    "page": "p04.png",
+    "type": "IN-07",
+    "given": "이중for·i+j==3에서break",
+    "action": "안쪽루프만잘리는누적 계산",
+    "solution": "i0:0+1+2=3;i1:10+11=21;i2:20;합44",
+    "trap": "break로바깥도종료;else를for-else로",
+    "thought": "내부중단이만드는비직사각순회영역",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p04.png"
+  },
+  {
+    "id": "단답6",
+    "lines": [
+      315,
+      325
+    ],
+    "stem": "[단답형6] 파이썬 코드의 출력 결과를 쓰시오. [5점]",
+    "score": 5.0,
+    "page": "p04.png",
+    "type": "IN-19",
+    "given": "함수명s와지역누적변수s",
+    "action": "호출후지역상태와반환 추적",
+    "solution": "함수진입후지역s0→1+2+3+4+5=15",
+    "trap": "함수명과변수명같으면정의오류라고판단",
+    "thought": "이름재사용은합법;반복누적반환형",
+    "status": "assigned",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p04.png"
+  },
+  {
+    "id": "단답7",
+    "lines": [
+      326,
+      348
+    ],
+    "stem": "[단답형7] 파이썬 코드의 출력 결과를 쓰시오. [5점]",
+    "score": 5.0,
+    "page": "p04.png",
+    "type": "NEW-정렬교환횟수",
+    "given": "선택정렬·최솟값위치·조건교환",
+    "action": "실제서로다른자리교환만 계수",
+    "solution": "패스별교환1,1,1,1,0→4",
+    "trap": "매패스반드시교환으로5",
+    "thought": "버블의인접교환과선택의패스당교환대조",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 미완",
+    "page_path": "corpus/_images/EX-info-20252F/p04.png"
+  }
+]

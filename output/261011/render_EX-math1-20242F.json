@@ -1,0 +1,64 @@
+{
+ "source": "C:\\dev\\study\\origin_data\\2024_2학기_1학년_기말\\2024_2학기_기말_1학년_수학_고사원안.hwp",
+ "page_count": 7,
+ "dpi": 160,
+ "tool": "HWP CreatePageImage + Pillow PNG",
+ "pages": [
+  {
+   "path": "C:/dev/study/corpus/_images/EX-math1-20242F/p01.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "a163ee52c33a57fdf5be0ffffa03e402ac9a92098ddc07403fc0f6df0a82fea2"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-math1-20242F/p02.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "508002e7124399a00e4969810a93850591635df3ad6311fab206e1ee4ef0ea14"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-math1-20242F/p03.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "efb1274cb139be778918bf5cfbadc09aa28e325884cef7cf4b196db77358b7de"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-math1-20242F/p04.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "8962789ae8cb32acd361654fc94760b6bee59bc05dcacfaaeee905b0f39f3c78"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-math1-20242F/p05.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "3f82d02f8162dfe5e599a0a055e625c6dcde8f5cc4946f48a1f868f500be5ff6"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-math1-20242F/p06.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "7c83e4b0830c080dd291ea0a6cfac25f29ce2c1d34b242749a93115ea3377bb1"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-math1-20242F/p07.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "b376a00aaa447b71d2b6943ad65e11f2327c650a6a46ee84fdeb107e05cab602"
+  }
+ ]
+}

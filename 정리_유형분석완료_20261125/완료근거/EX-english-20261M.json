@@ -1,0 +1,22 @@
+[
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 38,
+    "text": "| 28 | 26_1_1/1학년1학기_공통영어1_중간.pdf | 2026-1중간-영어 | PDF스캔(학생본) | 분석완료 | 261007 | extracted/2026/중간/영어/, 〃; 261007 EX-english-20261M: 전수 분석 후 기존형 24문항 정본 빈도 부분 반영, 확장/후보 4문항 미반영. 전수 분석완료 상태로 승격하지 않음; 같은 날 후속 관측형 반영으로 누적 28문항 정본 기록. 전수 유형 기록 완료(난도·재사용축 인증과 별개) |"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 29,
+    "text": "260825\tEX-english-20261M\t-\t-\t〃\t〃\t〃"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 74,
+    "text": "261007\tEX-english-20261M\t0\t기존형24문항 빈도 부분 반영\t-\t서술형 1, 서술형 3, 서술형 5, 서술형 6\tCodex/OMX gpt-6-astra main-loop; 120문항 중 부분 반영; 독립감사 아님; analysis/catalog/english.md 261007 표"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 78,
+    "text": "261007\tEX-english-20261M\t0\t관측 하위형 4문항 추가; 누적 28문항\t-\t확정 Tier 및 하위형 재사용축 미결\t원문 조건 대조 후 메인 루프 후속 반영; 앞선 부분 행을 누적 갱신; 독립 판정 아님"
+  }
+]

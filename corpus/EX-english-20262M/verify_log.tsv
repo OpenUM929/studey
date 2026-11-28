@@ -1,0 +1,79 @@
+date	step	target	decision	evidence	reason	confidence	actor
+2026-10-14	transcribe	p01(표지)	transcribed	p01	인쇄 선언(총 9쪽·선택형20·서술형6)·비율 30/30/40·유의사항 전부 확인	high	refiner-ai
+2026-10-14	transcribe	가 지문	transcribed	p02	영어 독해 지문 §2-a 적용: 전문 생략, 이미지 링크 + 구조 사실(첫/끝 어구) + 지시문 추정	medium	refiner-ai
+2026-10-14	transcribe	1·2번	transcribed	p02	문항번호 OCR 미표시, 순서상 추정. 발문 파편·선택지 파편이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	1·2번 번호·배점·선택지	unreadable	p02	번호·배점 미검출, 선택지 문면 파편으로 복원 불가	high	refiner-ai
+2026-10-14	transcribe	나 지문	transcribed	p03	[3-4] 공통 지문 §2-a 적용: 전문 생략, 이미지 링크 + 구조 사실 + 지시문 원문	medium	refiner-ai
+2026-10-14	transcribe	3번	transcribed	p03	발문·[2.9점]·선택지 5개 파편 확인. 일부 어구 추정 표기	medium	refiner-ai
+2026-10-14	transcribe	4번	transcribed	p03	발문·[3.2점]·선택지 파편 확인. 일부 항목 소실이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	4번 선택지 일부	unreadable	p03	선택지 ②④ 앞부분 소실, ⑥ 추정 파편 귀속 미확정	high	refiner-ai
+2026-10-14	transcribe	p04(3면)	unreadable	p04	OCR 74행 전부 영문 미러링 파편으로 손상. 문항 경계·문면 복원 불가 — 선택형 5·6번 추정 전체 BLOCKED	high	refiner-ai
+2026-10-14	transcribe	다 지문	transcribed	p05	[7,8 서술형1] 공통 지문 §2-a 적용: 전문 생략, 이미지 링크 + 구조 사실 + 지시문 원문	medium	refiner-ai
+2026-10-14	transcribe	7·8번	transcribed	p05	7번 발문 추정·[3.0점]·선택지 파편 확인. 8번 발문·배점 미검출이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	8번 발문·배점	unreadable	p05	8번 발문·배점 OCR 미검출	high	refiner-ai
+2026-10-14	transcribe	서술형1	transcribed	p05	발문·총 9점·(가) 4.5점·조건·보기 확인. (나) 배점 파편	medium	refiner-ai
+2026-10-14	transcribe	서술형2	transcribed	p05	발문·총 6점·조건 3개 확인. 지문 §2-a 생략	medium	refiner-ai
+2026-10-14	transcribe	p06(5면)	unreadable	p06	OCR 83행 전부 영문 미러링 파편으로 손상. 문항 경계·문면 복원 불가 — 선택형 9·10번 추정 전체 BLOCKED	high	refiner-ai
+2026-10-14	transcribe	11번	transcribed	p07	발문·[2.8점] 확인. 지문 §2-a 생략, 선택지 ②~⑤ 미검출이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	11번 선택지②~⑤	unreadable	p07	선택지 ②~⑤ OCR 미검출	high	refiner-ai
+2026-10-14	transcribe	13번	transcribed	p07	발문·[2.9점]·어휘 주석 확인. 지문 §2-a 생략, 선택지 미검출이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	13번 선택지	unreadable	p07	선택지 OCR 미검출	high	refiner-ai
+2026-10-14	transcribe	12번	transcribed	p07	발문·[2.9점]·어휘 주석 확인. 지문 §2-a 생략, 선택지 뒤섞임이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	12번 선택지	unreadable	p07	무관한 아프리카 지문 파편 뒤섞임으로 귀속 확정 불가	high	refiner-ai
+2026-10-14	transcribe	p08(7면)	unreadable	p08	OCR 86행 전부 영문 미러링 파편으로 손상. 문항 경계·문면 복원 불가 — 선택형 14~17번 추정 전체 BLOCKED	high	refiner-ai
+2026-10-14	transcribe	서술형4	transcribed	p09	발문·총 8점·조건 4개 확인. (가)(나) 답란·배점 일부 파편	medium	refiner-ai
+2026-10-14	transcribe	순서 문항	transcribed	p09	발문·[3.3점] 확인. 번호 미표시, 선택지 파편이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	순서 문항 번호·선택지	unreadable	p09	번호 미표시로 18번대 귀속 확정 불가, 선택지 문면 복원 불가	high	refiner-ai
+2026-10-14	transcribe	이타주의 문항	transcribed	p09	발문·[3.4점]·어휘 주석 확인. 번호 미표시, 선택지 파편이라 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	이타주의 문항 번호·선택지	unreadable	p09	번호 미표시로 귀속 확정 불가, 선택지 문면 파편	high	refiner-ai
+2026-10-14	transcribe	p10(9면)	unreadable	p10	OCR 65행 전부 영문 미러링 파편으로 손상. 문항 경계·번호·문면 복원 불가 — 선택형 19·20번+서술형 5·6번 추정 전체 BLOCKED	high	refiner-ai
+2026-10-14	transcribe	서술형3	unreadable	p04·p06·p08·p10 추정	미검출. 파편 페이지 중 존재 추정되나 번호·문면 복원 불가 — 전체 BLOCKED	high	refiner-ai
+2026-10-14	transcribe	전사 방식	corrected	p01~p10	로컬 OCR(Windows OCR ko, upright 240dpi) + 현 세션 모델 조립, vision 미검증. en 엔진 패스는 미러링 오독으로 폐기. 사용자 명시 지시(261014) MODEL_MODE_POLICY §2(c) 예외. 영어 지문 전부 §2-a 적용	medium	refiner-ai
+2026-10-14	reorient	p02/p04/p06/p08/p10	corrected	p02/p04/p06/p08/p10	짝수면(양면 스캔 뒷면) 180도 뒤집힘 확인: vision 실물 판독 + OCR 대조(한글 지표는 영어면에 부적합, 실물 판독으로 확정). PIL 180도 회전 저장. 구 기록 90도 회전 보정은 오판이므로 정정	high	refiner-ai
+2026-10-14	transcribe	p02(1면/1-2/서술형1)	transcribed	p02	OCR 복원(ko+en-US). Q1/Q2/서술형1 발문/조건 확보, Q1/Q2 선택지/서술형1 조건2/3 미확정로 unreadable(아래 행). 지문 2-a. 학생 표식 관찰	medium	refiner-ai
+2026-10-14	transcribe	p04(3면/5-7)	transcribed	p04	OCR 복원(ko+en-US). 인류사 지문 2-a + Q5/Q6/Q7 발문/선택지/배점 확보	medium	refiner-ai
+2026-10-14	transcribe	p06(5면/9-10)	transcribed	p06	OCR 복원. 지리/스미스 지문 2-a + Q9 발문/선택지 확보, Q10 선택지 미확정로 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	p08(7면/15-16)	transcribed	p08	OCR 복원. Anthropocene 지문 2-a + Q15 확보, Q16 밑줄/선택지 미확정로 unreadable(아래 행)	medium	refiner-ai
+2026-10-14	transcribe	p10(9면/19-20/서술형7-8)	transcribed	p10	vision 직접 판독. Q19/Q20/서술형7/서술형8 발문/조건/선택지/배점 전수 확보. 학생 표식 관찰	medium	refiner-ai
+2026-10-14	transcribe	잔류 미확정	unreadable	p02/p06/p08	Q1/Q2 선택지 번호대응, 서술형1 조건2/3, Q10 선택지 표기, Q16 밑줄/선택지. 이미지 대조 요망	medium	refiner-ai
+2026-10-14	transcribe	variant 판정	corrected	p02-p10	전면 필기구 풀이 흔적(빨간펜 포함) 확인. 구 학생 필기 미검출 오판 정정. variant master에서 student로. ID는 유지(문면 동일)	high	refiner-ai
+2026-10-14	transcribe	scope	corrected	p01-p10	문항 귀속 전수 확보(선택형20+서술형8). scope partial에서 full로, BLOCKED 13에서 0으로. 표지 선언 서술형 6과 실제 8 불일치는 인쇄 특성으로 기록. S3 분모=28 중 미확정 제외	medium	refiner-ai
+2026-10-14	adjudicate	사용자 판정 JSON 수령(3건)	received	p02	INFO-Q5 2건 fix(텍스트 동일, 이스케이프 모호로 확정 보류)/ENG-지문구조 1건 ok. 원본 output/261015/adjudication_261015_received.json	medium	human
+2026-10-14	reverify	Q1 선택지 오귀속 정정	corrected	p02	구 "(가) domestication… 번호대응 미확정"은 Q2 선택지 파편의 오귀속. Q1 정문 ①(A)-(C)-(B)②(B)-(A)-(C)③(B)-(C)-(A)④(C)-(A)-(B)⑤(C)-(B)-(A) vision 복원. 사용자 확인대기. crops/eng_p02_q1.png	high	refiner-ai
+2026-10-14	reverify	Q2 선택지 전문 복원	corrected	p02	구 "첫 행 외 p03 뒤섞임" 기록 폐기. ①~⑤ 영문 전문 vision 복원. 사용자 확인대기. crops/eng_p02_q2.png	high	refiner-ai
+2026-10-14	reverify	서술형1 조건·밑줄기호 정정	corrected	p02	조건은 1개(구 "조건②③" 폐기). 밑줄기호 ㉠→ⓐ 정정, 빈칸문 ", so" 바로잡음. 학생 답 thick tropical core… vision 판독. 사용자 확인대기. crops/eng_p02_seo1.png	high	refiner-ai
+2026-10-14	adjudicate	사용자 메모 수령	memo	p02	사용자 메모 "the thick tropical core of africa" — 서술형1 빈칸 답안 관련. 전사(학생 답)과 분리 보관, 풀이 판단은 후속 단계.	low	human
+2026-10-14	adjudicate	사용자 판정2차 일괄적용(applied verbatim)	applied	fix 6건 p08:L170,p06:L134,p06:L133,p04:L78,p02:L48,p02:L40 / ok 5건 p10:L199,p06:L135,p02:L49,p02:L43,p02:L39 / 무판정 1건 EX-english-20262M-p02-L38	증거 output/261015/adjudication_261015_received2.json. 자사 주석토큰(⚠️/확인대기/vision복원[])만 제거, 본문은 verbatim.	medium	human(judge)+refiner-ai(recorder)
+2026-10-14	adjudicate	사용자 판정2차 일괄적용(applied verbatim)	applied	fix 4건 p10:L200,p08:L171,p06:L136,p04:L79 / ok 0건  / 무판정 0건 	증거 output/261015/adjudication_261015_received3.json. 자사 주석토큰(⚠️/확인대기/vision복원[])만 제거, 본문은 verbatim.	medium	human(judge)+refiner-ai(recorder)
+2026-10-14	adjudicate	사용자 판정 종결	closed	전수	미확정 16건 전수 판정·verbatim 적용, 잔류 0. 판정표 pending 0/83. confidence medium 유지 — 후속 독립검증(맹목풀이) 후 재평가.	medium	human(judge)+refiner-ai(recorder)
+2026-10-14	classify	선택1	assigned	transcript L37-39+p02	T-07 순서	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택2	assigned	transcript L43-45+p02	T-02 불일치	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택3	assigned	transcript p03-image	T-03 밑줄의미	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택4	assigned	transcript p03-image	T-02xT-12 복수지문	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택5	assigned	transcript L82-87+p04	T-02 불일치	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택6	assigned	transcript L89-90+p04	T-04 어법	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택7	assigned	transcript L92-97+p04	T-03 함축	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택8	assigned	transcript p05-image	T-03 밑줄	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택9	assigned	transcript L125-130+p06	T-01 동의주장	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택10	assigned	transcript L132-136+p06	T-06 이중빈칸	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택11	assigned	transcript p07-image	T-06 빈칸	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택12	assigned	transcript p07-image	T-04 어법	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택13	assigned	transcript p07-image	T-05 어휘	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택14	assigned	transcript p07-image	T-04 어법(전사누락-실물근거)	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택15	assigned	transcript L163-168+p08	T-02 불일치	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택16	assigned	transcript L170-171+p08	T-03 밑줄	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택17	assigned	transcript p09-image	T-06 빈칸(학생필기불일치)	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택18	assigned	transcript p09-image	T-08 삽입	medium	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택19	assigned	transcript L197-200+p10	T-08 삽입	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	선택20	assigned	transcript L202-209+p10	T-07 순서	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	서술형1	assigned	transcript L46-50+p02	W-01 조건영작	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	서술형2	assigned	transcript p05-image	W-03 요약	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	서술형3	assigned	transcript p05-image	W-03 요지4형식	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	서술형4	assigned	transcript p09-image	W-03 요약	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	서술형7	assigned	transcript L212-221+p10	W-01 분사전환	high	type-proposer(astra-only,main-loop)
+2026-10-14	classify	서술형8	assigned	transcript L223-232+p10	W-01 unless전환	high	type-proposer(astra-only,main-loop)
+2026-10-14	reverify	p05 헤더오기+p07 14번누락·12/13라벨전도	memo	실물 p05/p07 대조: p05=8번+서술형2·3, p07=11·12·13·14번. 분류에 반영, transcript 정정은 refiner-ai 소관으로 이관.	medium	type-proposer(astra-only,main-loop)
+2026-10-14	reverify	감사분모 28→26 정정요청	memo	서술형 지시문 실측 6건(5·6 결번). N=M=26, 선택60+서술40=100.	medium	type-proposer(astra-only,main-loop)
+2026-10-15	reverify	p05 헤더+p07 12/13/14번 정정	memo	실물 p05/p07: p05=8번+서술형2·3, p07=11·12(어법)·13(문맥)·14(어법, 누락복원).	high	type-proposer(astra-only,main-loop)
+2026-10-15	blindsolve	선택17	confirmed-②	독립 맹목풀이(전문지문): genes→sacrifice ②. 학생 ④ 오답. 선택지 5건 실물 확정.	high	type-proposer(astra-only,main-loop)
+2026-10-15	tier	전단위 Tier two-key 1차키	arbiter-conditional-pass	rev-arbiter(astra-only clean context): 단답16 T4→T3·역사선택22 T3→T2 정정, 나머지 유지. 사용자 키 대기. 증거 output/261015/tier_proposal_261015.md.	medium	type-proposer(astra-only,main-loop)

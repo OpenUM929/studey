@@ -1,0 +1,64 @@
+{
+ "source": "C:\\dev\\study\\origin_data\\2025_1학기_1학년_중간\\2025_1학기_중간_1학년_통합사회1_고사원안.hwp",
+ "page_count": 7,
+ "dpi": 160,
+ "tool": "HWP CreatePageImage + Pillow PNG",
+ "pages": [
+  {
+   "path": "C:/dev/study/corpus/_images/EX-social-20251M/p01.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "8019ac0a6919fdb75c96268909801ddb94d11595c45caa3c78c7b577b4bfd734"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-social-20251M/p02.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "fad3658635fb64531692d1d6ec3334b2abe0afed8084fe25e94b548ed23c030d"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-social-20251M/p03.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "6b7f0ca16d187e056eeb30365fa731528023eaf3fa2b13e28b5a4660526e5d9a"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-social-20251M/p04.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "70d46a71f5d0c63a1c79c5b010ce6d5624b7e15f0b088851abb22f601fc9c22e"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-social-20251M/p05.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "ac0c5158b6edead0ba6b0acab07523b5ec2547e75b5a2a7697f515b23f636b4b"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-social-20251M/p06.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "3d6552cc62a1f5aa8ac835adf0f50790e68e3c5c533d9f4a693ce090836b0863"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-social-20251M/p07.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "2ba86a1a942fc035f36f400bb037902d24a836819f3dd1c7b60724f79eac500a"
+  }
+ ]
+}

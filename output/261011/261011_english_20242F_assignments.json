@@ -1,0 +1,437 @@
+[
+ {
+  "id": "선택1",
+  "score": 2.6,
+  "lines": [
+   51,
+   62
+  ],
+  "page": "p02.png",
+  "type": "T-03",
+  "given": "항생제 내성균 대책 글 끝 문장 밑줄",
+  "action": "밑줄 문장의 함축 의미",
+  "solution": "앞의 대책 나열 → \"The alternative\"=대책을 안 할 경우 → ⑤",
+  "trap": "\"alternative\"를 대안적 사고로 직역(③)",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택2",
+  "score": 3.1,
+  "lines": [
+   63,
+   75
+  ],
+  "page": "p02.png",
+  "type": "T-02",
+  "given": "슈퍼버그 2단락 설명문",
+  "action": "불일치 선택지(환언형 긴 선택지)",
+  "solution": "선택지별 단락 대응 → 신약 발견 \"tapered off\" ↔ \"accelerated\" → ④",
+  "trap": "37,000명을 \"hundreds of thousands\"로 바꾼 ②도 오류처럼 보이나 키 ④ — 선택지 내 수치 왜곡 2개(관측: 학교 키 단일 ④)",
+  "answer": "④"
+ },
+ {
+  "id": "선택3",
+  "score": 2.7,
+  "lines": [
+   76,
+   87
+  ],
+  "page": "p03.png",
+  "type": "T-06",
+  "given": "창의성·정신질환 공통 행동 연구",
+  "action": "빈칸(행동 특성 명사구)",
+  "solution": "뒤 \"In other words\" 환언(과제 중 추가 정보 차단 불가) → ④",
+  "trap": "정반대 ③(억제 능력), 결론부 \"opening the floodgates\"만 보고 ⑤",
+  "answer": "④"
+ },
+ {
+  "id": "선택4",
+  "score": 2.7,
+  "lines": [
+   88,
+   100
+  ],
+  "page": "p03.png",
+  "type": "T-06",
+  "given": "farmers/bakers 보상 실험",
+  "action": "빈칸(실험 결과 문장)",
+  "solution": "희망이 예측에 영향 + \"The others ... the opposite\" → 한 집단의 희망=예측 → ②",
+  "trap": "농부·제빵사 방향 역전(⑤)",
+  "answer": "②"
+ },
+ {
+  "id": "선택5",
+  "score": 2.9,
+  "lines": [
+   101,
+   114
+  ],
+  "page": "p04.png",
+  "type": "T-06",
+  "given": "의인화 지각 편향 진화 설명",
+  "action": "빈칸(결론 문장)",
+  "solution": "Therefore 앞: 모호한 대상에 의도 부여 → ③",
+  "trap": "도덕·상상 등 소재 연상 선택지",
+  "answer": "③"
+ },
+ {
+  "id": "선택6",
+  "score": 2.5,
+  "lines": [
+   115,
+   126
+  ],
+  "page": "p04.png",
+  "type": "T-01",
+  "given": "맹아 미소와 사회적 피드백",
+  "action": "제목",
+  "solution": "타고난 미소 + 피드백이 유지 → ⑤",
+  "trap": "주객 전도 ①(미소가 피드백 강화)",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택7",
+  "score": 3.1,
+  "lines": [
+   127,
+   138
+  ],
+  "page": "p04.png",
+  "type": "T-01",
+  "given": "고차원계·canalization",
+  "action": "제목",
+  "solution": "가능 상태가 소수로 수렴해 안정 → ①",
+  "trap": "용어 canalization을 넣은 ③(worsen 왜곡)",
+  "answer": "①"
+ },
+ {
+  "id": "선택8",
+  "score": 3.3,
+  "lines": [
+   139,
+   150
+  ],
+  "page": "p05.png",
+  "type": "T-03",
+  "given": "기후 소설 장르 소멸",
+  "action": "밑줄 함축",
+  "solution": "모두가 겪으면 상상적 거리 소멸 → ⑤",
+  "trap": "①(진부해져 가치 없음) 과잉 해석",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택9",
+  "score": 2.7,
+  "lines": [
+   151,
+   157
+  ],
+  "page": "p05.png",
+  "type": "T-09",
+  "given": "디지털 vs 언어적 은유",
+  "action": "무관 문장",
+  "solution": "대조 흐름(수동 vs 능동) 속 ③ 기술이 언어 은유의 기반 — 일반론 이탈 → ③",
+  "trap": "소재(technology·metaphor)가 같은 문장",
+  "answer": "③"
+ },
+ {
+  "id": "선택10",
+  "score": 2.5,
+  "lines": [
+   158,
+   167
+  ],
+  "page": "p05.png",
+  "type": "T-08",
+  "given": "제도적 지지와 집단 간 접촉",
+  "action": "문장 삽입",
+  "solution": "however + \"with\" ↔ 앞 \"Without institutional support\" → ④",
+  "trap": "③ 뒤 Without 문장과의 대조 단서 놓침",
+  "answer": "④"
+ },
+ {
+  "id": "선택11",
+  "score": 2.6,
+  "lines": [
+   168,
+   182
+  ],
+  "page": "p06.png",
+  "type": "T-05",
+  "given": "렉틴의 해악",
+  "action": "(A)(B)(C) 어휘 짝",
+  "solution": "방해/과다/치명적 → ①",
+  "trap": "부정 문맥 반전(facilitate·immune)",
+  "answer": "①"
+ },
+ {
+  "id": "선택12",
+  "score": 2.5,
+  "lines": [
+   183,
+   189
+  ],
+  "page": "p06.png",
+  "type": "T-05",
+  "given": "물 위기는 정치적",
+  "action": "밑줄 낱말 부적절",
+  "solution": "\"There is no need for a crisis ... but we have one\" → doing little → ③",
+  "trap": "앞의 not inevitable 이중부정 처리",
+  "answer": "③"
+ },
+ {
+  "id": "선택13",
+  "score": 2.5,
+  "lines": [
+   190,
+   196
+  ],
+  "page": "p06.png",
+  "type": "T-04",
+  "given": "협력자의 사회적 이익",
+  "action": "어법 오류",
+  "solution": "대동사: are perceived ... than those who do not → ⑤ are 오류",
+  "trap": "③ 사역 had+원형, ④ 수동 were given을 오류로",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택14",
+  "score": 2.7,
+  "lines": [
+   197,
+   204
+  ],
+  "page": "p06.png",
+  "type": "T-04",
+  "given": "흡인과 기침 반사",
+  "action": "어법 오류",
+  "solution": "materials(복수) 지칭 → themselves → ③",
+  "trap": "⑤ 분사구문 propelled",
+  "answer": "③"
+ },
+ {
+  "id": "선택15",
+  "score": 3.2,
+  "lines": [
+   205,
+   220
+  ],
+  "page": "p07.png",
+  "type": "T-12",
+  "given": "[A] 사후 정보 기억 통합 이론 / [B] 목격자 사례",
+  "action": "[A]로 [B] 분석 중 옳지 않은 것",
+  "solution": "④ \"recollection can influence the media\" 인과 역전 → ④",
+  "trap": "두 지문 정보 교차, 인과 방향 뒤집기",
+  "answer": "④"
+ },
+ {
+  "id": "선택16",
+  "score": 3,
+  "lines": [
+   221,
+   232
+  ],
+  "page": "p08.png",
+  "type": "T-03",
+  "given": "Streisand effect 정의·유래",
+  "action": "밑줄 개념에 해당하지 않는 사례",
+  "solution": "억압 시도→역효과 확산이 핵심 → ③ 의도된 신비 마케팅은 억압 아님 → ③",
+  "trap": "결과(관심 증가)만 같으면 해당으로 봄 — 「의도와 반대」 조건 누락",
+  "answer": "③"
+ },
+ {
+  "id": "선택17",
+  "score": 3.5,
+  "lines": [
+   233,
+   246
+  ],
+  "page": "p08.png",
+  "type": "T-07",
+  "given": "genius 어원",
+  "action": "순서 배열",
+  "solution": "talent → (B) essence of this talent → (C) invention·Kant → (A) Hence 귀결 → ③",
+  "trap": "Hence의 귀결 대상",
+  "answer": "③"
+ },
+ {
+  "id": "선택18",
+  "score": 3.4,
+  "lines": [
+   247,
+   260
+  ],
+  "page": "p08.png",
+  "type": "T-07",
+  "given": "발견의 가치=정보를 앞당긴 가치",
+  "action": "순서 배열",
+  "solution": "(C) 가치 정의·첫 발견 → (A) Yet 곧 풀렸을 문제 → (B) latter case → ④",
+  "trap": "\"the latter case\"의 지시 대상",
+  "answer": "④"
+ },
+ {
+  "id": "선택19",
+  "score": 2.9,
+  "lines": [
+   261,
+   278
+  ],
+  "page": "p09.png",
+  "type": "T-10",
+  "given": "공정한 세상 믿음 실험",
+  "action": "요약 (A)(B)",
+  "solution": "희생자 특성 탓 + 합리화 → ①",
+  "trap": "(A)만 맞는 trait/combat ④",
+  "answer": "①"
+ },
+ {
+  "id": "선택20",
+  "score": 3.3,
+  "lines": [
+   279,
+   293
+  ],
+  "page": "p09.png",
+  "type": "T-06",
+  "given": "곰보버섯 채집의 미적 경험",
+  "action": "빈칸(명사구)",
+  "solution": "실용 목적과 즐거움의 조화 → ②",
+  "trap": "\"selfless absorption\"과 혼동해 ①",
+  "answer": "②"
+ },
+ {
+  "id": "선택21",
+  "score": 3.2,
+  "lines": [
+   294,
+   308
+  ],
+  "page": "p10.png",
+  "type": "T-06",
+  "given": "외생변수 통제 필요성",
+  "action": "빈칸(관계절)",
+  "solution": "조작 안 하면 두 집단이 우연히 다른 변수 탓 → ②",
+  "trap": "①(공유하는 변수) 정반대",
+  "answer": "②"
+ },
+ {
+  "id": "선택22",
+  "score": 3.2,
+  "lines": [
+   309,
+   319
+  ],
+  "page": "p10.png",
+  "type": "T-01",
+  "given": "인간 가축화 가설(22-23 공유)",
+  "action": "제목",
+  "solution": "두개골 변화+사회성 진화 → ②",
+  "trap": "가축화 주체를 인간→동물로 ③④",
+  "answer": "②"
+ },
+ {
+  "id": "선택23",
+  "score": 2.8,
+  "lines": [
+   320,
+   326
+  ],
+  "page": "p10.png",
+  "type": "T-05",
+  "given": "같은 지문 (a)~(e)",
+  "action": "어휘 부적절",
+  "solution": "사교적일수록 짝짓기 성공 → (d) reluctant → willing/able → ④",
+  "trap": "앞뒤 문장의 생존 논리 연결",
+  "answer": "④"
+ },
+ {
+  "id": "선택24",
+  "score": 3.1,
+  "lines": [
+   327,
+   344
+  ],
+  "page": "p11.png",
+  "type": "T-02",
+  "given": "[A] 창의성-정신질환 논쟁 (서답1 공유)",
+  "action": "불일치",
+  "solution": "최신 연구: 연결 약하지만 \"worth pursuing\" ↔ ③ discouraging → ③",
+  "trap": "① 30명의 80%=24 수치 환산을 오류로 의심",
+  "answer": "③"
+ },
+ {
+  "id": "서답1",
+  "score": 6,
+  "lines": [
+   345,
+   351
+  ],
+  "page": "p11.png",
+  "type": "W-03",
+  "given": "(A) 창의성-정신질환 / (B) false-cause 사례, 저자 발화 빈칸 5개",
+  "action": "두 글에서 찾아 쓰기(부분점수)",
+  "solution": "(1) false-cause (2) shorter life expectancy (3) creativity/creative artists (4) don't fit in with societal norms and tend to think and act differently (5) arts — 작성자 풀이(공식 키 미공개)",
+  "trap": "(4)를 일부만 옮김, (3) 대상 범주(사람/특성) 혼동",
+  "answer": null
+ },
+ {
+  "id": "서답2",
+  "score": 4,
+  "lines": [
+   352,
+   369
+  ],
+  "page": "p12.png",
+  "type": "W-03",
+  "given": "슈퍼버그 원인 설명문 + 정리표",
+  "action": "표 빈칸 한 단어 본문 그대로",
+  "solution": "(A) drug-resistant (B) inappropriate/unnecessary (C) complete (D) non-therapeutic — 공식 키",
+  "trap": "형태 변형(completing), 동의어 사용",
+  "answer": null
+ },
+ {
+  "id": "서답3",
+  "score": 8,
+  "lines": [
+   370,
+   381
+  ],
+  "page": "p13.png",
+  "type": "W-03",
+  "given": "청소년기 영향·정신적 경직 글 + 요약문",
+  "action": "(A) 제시어 재구성 (B)(C) 연속 단어 찾아 쓰기",
+  "solution": "(A) being open to novel ideas in adolescence (B) mental rigidity (C) sense of superiority — 작성자 풀이",
+  "trap": "(A) 단어 추가·be 형태, (C) creeping 포함 여부(3단어 연속)",
+  "answer": null
+ },
+ {
+  "id": "서답4",
+  "score": 6,
+  "lines": [
+   382,
+   390
+  ],
+  "page": "p13.png",
+  "type": "W-02",
+  "given": "Vocabulary 8개 구동사",
+  "action": "문장 빈칸 + 어형 변화",
+  "solution": "(1) prevent (2) jaywalking (3) make way for — 공식 키",
+  "trap": "while 뒤 -ing, to 부정사 원형",
+  "answer": null
+ },
+ {
+  "id": "서답5",
+  "score": 6,
+  "lines": [
+   391,
+   403
+  ],
+  "page": "p13.png",
+  "type": "NEW-EN-b",
+  "given": "시나리오 2개 + 단어 목록 8개(horse 등)",
+  "action": "상황에 맞는 영어 관용구 산출",
+  "solution": "(1) You can lead a horse to water, but you can't make it drink. (2) Keep your friends close and your enemies closer. — 작성자 풀이",
+  "trap": "관용구 일부만 씀, 상황 불일치 관용구",
+  "answer": null
+ }
+]

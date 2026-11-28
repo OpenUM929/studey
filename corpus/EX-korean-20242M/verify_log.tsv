@@ -1,0 +1,46 @@
+date	step	target	decision	evidence	reason	confidence	actor
+2026-08-26	transcribe	표지·header	transcribe	txt+L1-L13(표지)	총 12쪽·선택형 24문항·서답형 4문항·시행일 2024-10-08 1교시·고사반영 비율 30/30/40 등 인쇄값을 그대로 전사했다. 유의사항 전문 포함.	high	type-extractor
+2026-08-26	transcribe	[[BIN0001.jpg]]	transcribe	bindata/BIN0001.jpg	imgrefs 1건을 전건 해소했다 — 표지 중앙 「상 산 고 등 학 교」 좌측의 학교 로고 그래픽(회색 사각형 4개+진홍색 세로 막대, 문자 없음)을 이미지 직접 판독으로 묘사했다. 미해소 0건(a=1, b=0, m=1).	high	type-extractor
+2026-08-26	transcribe	선택형 1~5+서술형 1번	transcribe	txt+선택형1-6블록	지문 (가)~(라) 전문과 문항 1~5, 서술형 [1-1]·[1-2]를 축자 전사했다. 배점 2.3/2.7/2.6/2.4/2.6점, [1-1] 각각 4점·[1-2] 각각 3점 인쇄값 보존.	high	type-extractor
+2026-08-26	transcribe	선택형 6~8	transcribe	txt+선택형6·7~8블록	<보기> 포함 문항 6과 지문 (가)십육영·(나)를 포함한 문항 7~8을 축자 전사했다. 배점 2.4/2.5/2.5점 인쇄값 보존. 각수 주석(동량재·기염·호리종횡 등) 전문 포함.	high	type-extractor
+2026-08-26	transcribe	선택형 9~11+서술형 2번	transcribe	txt+선택형9~11·서술형2블록	상춘곡 지문(한자·토씨 표기 포함)과 문항 9~11, 서술형 [2-1]·[2-2], <보기1>·<보기2>를 축자 전사했다. 배점 2.3/2.4/2.7점, 6점·8점 인쇄값 보존.	high	type-extractor
+2026-08-26	transcribe	선택형 12~14	transcribe	txt+선택형12~14블록	지문 (가)·(나) 전문과 문항 12~14를 축자 전사했다. 배점 2.6/2.4/2.6점 인쇄값 보존. ⓐ~ⓔ·㉠ 표식 위치 그대로.	high	type-extractor
+2026-08-26	transcribe	선택형 15~16	transcribe	txt+선택형15~16블록	「울타리 밖」 지문과 <보기>(샤갈의 마을에 내리는 눈) 포함 문항 15~16을 축자 전사했다. 배점 2.5/2.5점 인쇄값 보존.	high	type-extractor
+2026-08-26	transcribe	선택형 17~19+서술형 3번	transcribe	txt+선택형17~19·서술형3블록	[앞부분의 줄거리] 포함 춘향전 지문 전문과 문항 17~19, 서술형 3번(조건 2개 포함)을 축자 전사했다. 배점 2.2/2.4/2.5점, 6점 인쇄값 보존.	high	type-extractor
+2026-08-26	transcribe	선택형 20~21	transcribe	txt+선택형20~21블록	｢정각록｣ 지문 전문과 문항 20~21을 축자 전사했다. 배점 2.3/2.6점 인쇄값 보존. ㉮ 표식 위치 그대로.	high	type-extractor
+2026-08-26	transcribe	선택형 22~24+서술형 4번	transcribe	txt+선택형22~24·서술형4블록	월인석보·이응태 묘 출토 편지·음식 디미방 지문과 <보기>(용비어천가), 문항 22~24, 서술형 4번(조건 1개 포함)을 축자 전사했다. 배점 2.5/2.7/2.8점, 6점 인쇄값 보존. 옛글 표기(ㆁ·ᄒᆞ 등) 그대로.	high	type-extractor
+2026-08-26	transcribe	문항 계수 대조	transcribe	txt+전체	표지 선언(선택형 24·서답형 4)과 실측(선택형 1~24 결번·중복 0, 서술형 블록 4개)이 일치한다. 오차 ±0.	high	type-extractor
+2026-08-26	transcribe	변환 결함 점검(EQED)	transcribe	origin_data hwp raw scan	도구 결함 경고에 따라 HWP 원본 바이트를 검사한 결과 EQED 레코드 0건 — 수식·주석 객체 소실 없음을 확인했다.	high	type-extractor
+2026-08-26	transcribe	시가 행구분(조판)	transcribe	txt+지문 전체	HWP 행갈림이 hwp2md.py 변환에서 평탄화되어 시가 행 구분·들여쓰기 등 조판 정보가 소실되었다. 문자 손실은 없으나 운율 관련 재분석 시 원본 HWP 대조가 필요하다. 이 유일한 감점 사유로 meta.yml confidence를 medium으로 기록했다.	medium	type-extractor
+2026-10-06	classify	선택형 1-24 + 서술형 S1-S4 (28)	classified	p02·p12 이미지 대조 + origin_data 선택형 정답 PDF 국어 열 24/24 일치	문항별 해부·유형 배정·추세: output/261006/261006_19_type_analysis_EX-korean-20242M.md. N=M=28, BLOCKED 0, 신규 후보 NEW-KO-B·C·E (ID 미발부)	med	type-proposer
+2026-10-07	classify	선택형 1	K-07	L43-47; p02	Codex/OMX gpt-6-astra main-loop proposal; 고전·현대 이별시 세 편 → 공통 전통 판단; 이별 상황 확인 → 사랑·한의 정서 교집합 → 음보율 보편화 배제; 시대가 다른 세 작품의 공통점을 전칭으로 과장하지 않기	medium	main-loop
+2026-10-07	classify	선택형 2	K-07	L43-51; p02,p03	Codex/OMX gpt-6-astra main-loop proposal; 가시리·진달래꽃 → 태도 비교; 실제 이별과 가정된 이별 구분 → 보내는 말과 속뜻 대조; 유사한 이별 소재를 동일 상황으로 오인	medium	main-loop
+2026-10-07	classify	선택형 3	K-07	L43-55; p02,p03	Codex/OMX gpt-6-astra main-loop proposal; 가시리 → 형식·후렴 기능 평가; 분연 구성 확인 → 후렴 기능과 연 구분을 분리 → 후렴 삭제로 형식 전부 소멸 주장 배제; 후렴 기능과 분연체 혼동	medium	main-loop
+2026-10-07	classify	선택형 4	K-05	L43-59; p02,p03	Codex/OMX gpt-6-astra main-loop proposal; 진달래꽃 → 시어·태도 해석; 이별 발화의 반어 확인 → 시행 근거로 선지 대조 → 근거 없는 종교적 희망 배제; 작품 밖 상징을 무제한 수입	medium	main-loop
+2026-10-07	classify	선택형 5	K-07	L43-63; p02,p03	Codex/OMX gpt-6-astra main-loop proposal; 신아리랑 등 → 작품별 이별 정서 비교; 화자별 원망·기원 추적 → 해소 여부 구분 → 원망을 해소로 바꾼 진술 배제; 한쪽 작품에만 맞는 비교 선지	medium	main-loop
+2026-10-07	classify	서술형 1	K-12	L43-75; p02,p03	Codex/OMX gpt-6-astra main-loop proposal; 가시리·진달래꽃, 1-1/1-2 → 이유·표현 설명; 붙잡지 못하는 두려움과 재회 소망 확인 → 근거 구절 찾기 → 울지 않겠다는 말의 반어·절제 설명; 8+6점 두 소문항을 하나의 원본 ID로 유지; 표면 발화를 실제 무감정으로 오인	medium	main-loop
+2026-10-07	classify	선택형 6	K-05	L43-79; p02,p04	Codex/OMX gpt-6-astra main-loop proposal; 민들레꽃 → 화자의 태도 판단; 유한한 생명 인식 → 운명 수용과 대결을 구분 → 대결 태도 배제; 소멸 인식에서 저항 의지를 자동 추론	medium	main-loop
+2026-10-07	classify	선택형 7	K-09	L83-87; p04	Codex/OMX gpt-6-astra main-loop proposal; 미래 직업 설명문 → 전개 방식 평가; 직업 변화 주장 확인 → 로봇 수술 사례 대조 → 구체적 예가 없다는 설명 배제; 설명 내용과 설명 방식의 층위 구별	medium	main-loop
+2026-10-07	classify	선택형 8	K-07	L83-91; p04,p05	Codex/OMX gpt-6-astra main-loop proposal; 십육영 → 사물·공간의 상징 해석; 소나무가 놓인 부정적 환경 확인 → 대상의 긍정적 인격과 공간 평가 분리; 환경의 부정성을 대상의 이기심으로 전이	medium	main-loop
+2026-10-07	classify	선택형 9	K-07	L95-99; p05	Codex/OMX gpt-6-astra main-loop proposal; 상춘곡 → 시상 전개 파악; 거처에서 자연으로 이어지는 이동 확인 → 공간 이동과 감상 순서 연결; 막연한 자연 예찬이 아니라 전개 원리 확인	medium	main-loop
+2026-10-07	classify	선택형 10	K-07	L95-103; p05	Codex/OMX gpt-6-astra main-loop proposal; 상춘곡 → 구절의 태도 해석; 자연 속 즐거움 확인 → 한가로움과 무료함 분리 → 권태 진술 배제; 한가함의 가치 방향 뒤집기	medium	main-loop
+2026-10-07	classify	선택형 11	K-07	L95-107; p05,p06	Codex/OMX gpt-6-astra main-loop proposal; 상춘곡+독립 시가 선지 → 삶의 태도 대응; 자연 속 안빈낙도 추출 → 각 선지의 욕망·만족 판별 → 유사 자연어휘만인 선지 배제; 소재 일치가 아니라 가치관 일치	medium	main-loop
+2026-10-07	classify	서술형 2	K-12	L95-119; p05,p06	Codex/OMX gpt-6-astra main-loop proposal; 상춘곡+현대시, 2-1/2-2 → 주객전도 구절·효과 서술; 행동의 실제 주체 식별 → 문장상 주객과 비교 → 각 요구 출처의 구절·효과 연결; 의인화와 주객전도 구별; 6+8점 출력 조건을 소문항별 확인	medium	main-loop
+2026-10-07	classify	선택형 12	K-09	L123-127; p07	Codex/OMX gpt-6-astra main-loop proposal; 현대 예술·현실 인식의 두 지문 → 설명 대조; 각 글의 현실·인식 관계 추출 → 보기 설명을 각각 환원 → 현실 자체와 인식 변화 혼동 제거; 한 지문의 주장만 맞는 결합 선지	medium	main-loop
+2026-10-07	classify	선택형 13	K-09	L123-131; p07,p08	Codex/OMX gpt-6-astra main-loop proposal; 언어의 분절 개념 → 구체 사례 대응; 연속 대상을 언어로 나누는 개념 확인 → 무지개 색 구분 대응 → 공통속성 묶기와 구별; 분절과 추상화·범주화 혼동	medium	main-loop
+2026-10-07	classify	선택형 14	NEW-후보	L123-135; p07,p08	Codex/OMX gpt-6-astra main-loop proposal; 문맥 어휘 다섯 개+새 문장 → 동일 의미 찾기; 원문 의미를 문장 속 기능으로 확정 → 새 용례에 대입 → 진행 의미의 가다 대응; 낱말 표면 일치와 문맥 의미 일치 구별	medium	main-loop
+2026-10-07	classify	선택형 15	K-05	L139-143; p08	Codex/OMX gpt-6-astra main-loop proposal; 울타리 밖 → 표현 특징 판단; 실제 감각·반복·행 구성 확인 → 단순 감각 제시와 공감각 구별; 감각어가 있다고 감각 전이로 판정	medium	main-loop
+2026-10-07	classify	선택형 16	K-05	L139-147; p08	Codex/OMX gpt-6-astra main-loop proposal; 울타리 밖·샤갈의 마을 → 세계·심상 비교; 각 시의 공간 의미 정리 → 소망 세계와 봄 생명감 대조 → 두 절 모두 검증; 긍정적 눈 이미지를 차단 기능으로 역전	medium	main-loop
+2026-10-07	classify	선택형 17	K-07	L151-155; p09,p10	Codex/OMX gpt-6-astra main-loop proposal; 춘향전 → 갈래·주제 판단; 강요의 내용과 춘향의 저항 대상 확인 → 정절 지키기와 정절 강요 저항을 구별; 저항 대상을 바꾸어 주제 왜곡	medium	main-loop
+2026-10-07	classify	선택형 18	K-07	L151-159; p09,p10	Codex/OMX gpt-6-astra main-loop proposal; 춘향전 표지 구절 → 표현 효과 연결; 시의 은유 대상 복원 → 지배층 비판 확인 → 이후 사건의 긴장과 연결; 기법 명칭만 맞고 효과·인물 동기는 틀린 선지	medium	main-loop
+2026-10-07	classify	선택형 19	K-07	L151-163; p09,p10,p11	Codex/OMX gpt-6-astra main-loop proposal; 춘향전+언어유희 이론+봉산탈춤 → 방식 대응; 이론 범주 분리 → 양반의 말장난 분석 → 원작의 같은 방식 대응; 풍자 대상과 웃음 유발 수단을 혼동	medium	main-loop
+2026-10-07	classify	서술형 3	K-12	L151-167; p09,p10,p11	Codex/OMX gpt-6-astra main-loop proposal; 춘향전 계절 비유 → 인물·행동으로 풀기; 가을의 위기·봄의 구원을 추출 → 변학도의 압박·이몽룡의 구원으로 명시; 계절 뜻만 설명하면 조건 불충족; 두 인물과 사건 필요	medium	main-loop
+2026-10-07	classify	선택형 20	K-07	L171-175; p11,p12	Codex/OMX gpt-6-astra main-loop proposal; 정각록 인물·관직 다수 → 사건 이해; 호칭별 동일 인물 묶기 → 발화 주체와 피평가자 추적 → 칭찬 방향 역전 배제; 이름·호칭 및 행위자 혼동	medium	main-loop
+2026-10-07	classify	선택형 21	K-07	L171-179; p11,p12	Codex/OMX gpt-6-astra main-loop proposal; 정각록 겉말·속뜻 → 의도 추론; 뒤의 처벌 계획 확인 → 앞의 모르는 체하는 발화 역추적 → 안심시키는 전략 도출; 표면적 위로와 전략적 기만 구별	medium	main-loop
+2026-10-07	classify	선택형 22	K-04	L183-187; p12	Codex/OMX gpt-6-astra main-loop proposal; 월인석보 표기 → 역사 문법 적용; 형태소 경계·표기 확인 → 조사 결합과 생략 구별 → 자료에 없는 변화 배제; 현대어 모양으로 옛 형태소 경계를 단정; 옛자모 세부 답 확정은 별도	medium	main-loop
+2026-10-07	classify	선택형 23	K-04	L183-191; p12,p13	Codex/OMX gpt-6-astra main-loop proposal; 월인석보·용비어천가 → 문법 비교; 연결 어미 의미 대조 → 표기·음운 현상별 실례 확인 → 공통 인과 의미 선택; 두 자료에 모두 실례가 있어야 공통 특징	medium	main-loop
+2026-10-07	classify	선택형 24	K-04	L183-195; p12,p13	Codex/OMX gpt-6-astra main-loop proposal; 세 시기 국어 자료 → 공통 현상 검증; 각 주장에 자료별 실례 배치 → 세 자료 모두 조건 검사 → 한 자료라도 없는 전칭 제거; 모두라는 양화 조건; 옛자모 세부 판독 한계 유지	medium	main-loop
+2026-10-07	classify	서술형 4	K-04	L183-199; p12,p13	Codex/OMX gpt-6-astra main-loop proposal; 옛이응·현대 받침 이응 → 음성 공통점 서술; 글자 모양과 소리 구별 → 연구개 비음으로 실현되는 공통점 진술; 소리 실현을 요구하므로 모양 유사성 답 불충분; 서술형 보조 K-12	medium	main-loop
+2026-10-07	merge	EX-korean-20242M	proposal	output\261007\261007_11_catalog_update_KO.md	기존형과 문맥 어휘 후보 분리; 관측 축·함정·회차 비교 기록; 정본 반영 아님	medium	main-loop
+2026-10-07	grade	EX-korean-20242M	Tier-pending	output\261007\261007_KO_coverage.json	원본 ID 전수 대조 PASS; 확정 Tier는 rubric §0 두번째 키 미결로 보류; 독립 감사 아님	high	main-loop
+2026-10-11	classify	2026-10-07 classify 행 28건(선택형 1~24·서술형 S1~S4)	non-canonical	output/261007/261007_09·261007_11(Astra 재분석, 미반영); 정본 analysis/catalog/korean.md = 261006_19~21	사용자 결정 261011: 승인·반영된 Opus 261006_21(NEW-KO-A~E)이 정본. 위 Astra 행은 append-only로 보존하되 게이트 근거로 쓰지 않는다. 불일치 14건은 P5 결정 묶음의 정정 제안으로만 다룬다. 20252M 대기 34행은 append하지 않음	high	main-loop

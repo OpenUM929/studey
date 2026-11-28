@@ -1,0 +1,133 @@
+﻿date	corpus_id	new_types	freq_update	weakness_evidence	remaining	note
+260825	SUP-math2-2026	SM2-01~SM2-33	-	WK-01(E5) 보강	93문항 전사본 유실; 별도 세션 재판독	소급 등록(구 EXTRACTION_LOG #37) — ID v2 명명 적용(SUP-M2-2026→SUP-math2-2026)
+260825	EX-korean-20241M	-	-	-	-	소급 등록 — 레거시 위치 유지(origin_data/2024_1학기_1학년_중간/); 회차 공용 정답지 2건 동반
+260825	EX-math1-20241M	-	-	-	-	〃 (⚠ HWP 수식 개체 소실)
+260825	EX-english-20241M	-	-	-	-	〃
+260825	EX-science-20241M	-	-	-	-	〃
+260825	EX-social-20241M	-	-	-	-	〃
+260825	EX-history-20241M	-	-	-	-	〃
+260825	EX-korean-20241F	-	-	-	-	소급 등록 — 레거시 위치 유지(origin_data/2024_1학기_1학년_기말/); 회차 공용 정답지 2건 동반
+260825	EX-math1-20241F	-	-	-	-	〃 (⚠ HWP 수식 개체 소실)
+260825	EX-english-20241F	-	-	-	-	〃
+260825	EX-science-20241F	-	-	-	-	〃
+260825	EX-social-20241F	-	-	-	-	〃
+260825	EX-history-20241F	-	-	-	-	〃
+260825	EX-korean-20251M	-	-	-	-	소급 등록 — 레거시 위치 유지(origin_data/2025_1학기_1학년_중간/); 공식 정답 1건 동반
+260825	EX-math1-20251M	-	-	-	-	〃 (⚠ HWP 수식 개체 소실)
+260825	EX-english-20251M	-	-	-	-	〃
+260825	EX-science-20251M	-	-	WK-01(E5) 기원(중간 9번 SM-11)	-	〃 + 통합과학 스캔 중복본 동반(구 #17)
+260825	EX-social-20251M	-	-	-	-	〃
+260825	EX-history-20251M	-	-	-	-	〃
+260825	EX-korean-20251F	-	-	-	-	소급 등록 — 레거시 위치 유지(origin_data/2025_1학기_1학년_기말/); 공식 정답 1건 동반
+260825	EX-math1-20251F	-	-	-	-	〃 (⚠ HWP 수식 개체 소실)
+260825	EX-english-20251F	-	-	-	-	〃
+260825	EX-science-20251F	-	-	-	-	〃
+260825	EX-social-20251F	-	-	-	-	〃
+260825	EX-history-20251F	-	-	-	-	〃
+260825	EX-math1-20261M	-	-	오답분석 대상(학생 필기)	텍스트 전사 미완	260825 origin_data/26_1_1/에서 이전(PRD A7) — variant=student(학생 응시본)
+260825	EX-math1-20261F	-	-	〃	〃	〃
+260825	EX-english-20261M	-	-	〃	〃	〃
+260825	EX-english-20261F	-	-	〃	〃	〃
+260825	EX-science-20261M	-	-	〃	〃	〃
+260825	EX-science-20261F	-	-	〃	〃	〃
+260825	EX-social-20261M	-	-	〃	〃	〃
+260825	EX-social-20261F	-	-	〃	〃	〃
+260825	EX-history-20261M	-	-	〃	〃	〃
+260825	EX-history-20261F	-	-	〃	〃	〃
+260825	NY-math1-2021	-	배점 실측(난이도 루브릭)	-	-	260825 루트 test/에서 이전(PRD A6, git 추적 파일) — 문제·답 pdf/txt 4건
+260825	NY-math1-2022	-	배점 실측(난이도 루브릭)	-	-	〃
+260901	SUP-math2-2026	-	-	-	-	generated_answer: 47제 1차 풀이 추가 (DOC_LOCATION §3-1, answer_key=generated_answer.md, output/260901 사본)
+260901	SUP-math2-2026	—	—	—	0	1차 분류 완료: 93문항 전건 SM2-01~33 배정 (G1 15+G2 8+G3 15+G4 9+G5 9+G6 6+G7 8+G8 23), pNN 100%, BLOCKED 0, v3 정본(5BD44C6) 대조 — output/260901/260901_02 (3D32EE4) 외부 type-proposer 회람 대기
+260901	SUP-math2-2026	—	—	—	—	[폐기] 260901_02 카탈로그 빈도 재인용 초안 폐기 — transcript 독립 미충족
+260901	SUP-math2-2026	—	—	—	0	[TRUE] 1차 분류 TRUE: 93문항 transcript 독립 배정 SM2-01~33 전건(15+23+32+23), pNN 100%, BLOCKED 0, v3(5BD44C6) 대조, output/260901_03 — 외부 type-proposer 재회람 대기
+260902	EX-math1-20242M	GAP 19 후보	—	—	0	[PROVISIONAL] 1차 분류: 22문항 transcript 독립 배정 — SM-04 1건 + GAP 19건(집합·명제·함수), sha 3f27974, output/260902 — 외부 type-proposer 회람 대기
+260902	EX-math1-20242F	SM-15·16 8건	—	—	0	[PROVISIONAL] 1차 분류: 22문항 중 SM-15 6+SM-16 2, GAP 13(유리·무리), output/260902 — 회람 대기
+260902	EX-science-20242M	SCI-* 임시	—	—	0	[PROVISIONAL] 1차 분류: 29문항 provenance-first, p01~p07, output/260902 — 회람 대기
+260902	EX-english-20242F	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 29문항 provenance-first, output/260902/EX-english-20242F_classification.md (00F11C0) — 회람 대기
+260902	EX-english-20242M	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 30문항 provenance-first, output/260902/EX-english-20242M_classification.md (F7EE39F) — 회람 대기
+260902	EX-english-20252F	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 33문항 provenance-first, output/260902/EX-english-20252F_classification.md (934C576) — 회람 대기
+260902	EX-english-20252M	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 32문항 provenance-first, output/260902/EX-english-20252M_classification.md (09DCEAD) — 회람 대기
+260902	EX-history-20242F	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 26문항 provenance-first, output/260902/EX-history-20242F_classification.md (CEBEFC6) — 회람 대기
+260902	EX-history-20242M	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 28문항 provenance-first, output/260902/EX-history-20242M_classification.md (34AD321) — 회람 대기
+260902	EX-history-20252F	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 29문항 provenance-first, output/260902/EX-history-20252F_classification.md (8EFF0F3) — 회람 대기
+260902	EX-history-20252M	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 29문항 provenance-first, output/260902/EX-history-20252M_classification.md (617029E) — 회람 대기
+260902	EX-info-20252F	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 25문항 provenance-first, output/260902/EX-info-20252F_classification.md (57238B7) — 회람 대기
+260902	EX-info-20252M	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 25문항 provenance-first, output/260902/EX-info-20252M_classification.md (FC554B1) — 회람 대기
+260902	EX-korean-20242F	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 30문항 provenance-first, output/260902/EX-korean-20242F_classification.md (CEDA76A) — 회람 대기
+260902	EX-korean-20242M	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 28문항 provenance-first, output/260902/EX-korean-20242M_classification.md (A934759) — 회람 대기
+260902	EX-korean-20252F	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 31문항 provenance-first, output/260902/EX-korean-20252F_classification.md (61C7307) — 회람 대기
+260902	EX-korean-20252M	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 32문항 provenance-first, output/260902/EX-korean-20252M_classification.md (0B4B06B) — 회람 대기
+260902	EX-math2-20252F	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 23문항 provenance-first, output/260902/EX-math2-20252F_classification.md (763C61D) — 회람 대기
+260902	EX-math2-20252M	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 22문항 provenance-first, output/260902/EX-math2-20252M_classification.md (40410F0) — 회람 대기
+260902	EX-science-20242F	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 32문항 provenance-first, output/260902/EX-science-20242F_classification.md (82D783E) — 회람 대기
+260902	EX-science-20252F	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 33문항 provenance-first, output/260902/EX-science-20252F_classification.md (8DB3527) — 회람 대기
+260902	EX-science-20252M	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 29문항 provenance-first, output/260902/EX-science-20252M_classification.md (9AF5208) — 회람 대기
+260902	EX-social-20242F	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 24문항 provenance-first, output/260902/EX-social-20242F_classification.md (1823B83) — 회람 대기
+260902	EX-social-20242M	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 28문항 provenance-first, output/260902/EX-social-20242M_classification.md (9436718) — 회람 대기
+260902	EX-social-20252F	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 27문항 provenance-first, output/260902/EX-social-20252F_classification.md (DD003A9) — 회람 대기
+260902	EX-social-20252M	PROVISIONAL	—	—	0	[PROVISIONAL] 1차 분류: 25문항 provenance-first, output/260902/EX-social-20252M_classification.md (9F5C07B) — 회람 대기
+260907	SUP-info-2026-01	-	-	-	-	REFINE done: 10p transcript+meta+verify_log; classification pending
+260907	SUP-info-2026-02	-	-	-	-	REFINE done: 5p transcript+meta+verify_log; classification pending
+261007	EX-english-20242M	0	기존형28문항 빈도 부분 반영	-	선택형 24, 서답형 5	Codex/OMX gpt-6-astra main-loop; 120문항 중 부분 반영; 독립감사 아님; analysis/catalog/english.md 261007 표
+261007	EX-english-20252M	0	기존형27문항 빈도 부분 반영	-	선택형 1, 선택형 10, 서답형 2, 서답형 4, 서답형 5	Codex/OMX gpt-6-astra main-loop; 120문항 중 부분 반영; 독립감사 아님; analysis/catalog/english.md 261007 표
+261007	EX-english-20261F	0	기존형27문항 빈도 부분 반영	-	선택형 18, 단답형 3, 단답형 7	Codex/OMX gpt-6-astra main-loop; 120문항 중 부분 반영; 독립감사 아님; analysis/catalog/english.md 261007 표
+261007	EX-english-20261M	0	기존형24문항 빈도 부분 반영	-	서술형 1, 서술형 3, 서술형 5, 서술형 6	Codex/OMX gpt-6-astra main-loop; 120문항 중 부분 반영; 독립감사 아님; analysis/catalog/english.md 261007 표
+261007	EX-english-20242M	0	관측 하위형 2문항 추가; 누적 30문항	-	확정 Tier 및 하위형 재사용축 미결	원문 조건 대조 후 메인 루프 후속 반영; 앞선 부분 행을 누적 갱신; 독립 판정 아님
+261007	EX-english-20252M	0	관측 하위형 5문항 추가; 누적 32문항	-	확정 Tier 및 하위형 재사용축 미결	원문 조건 대조 후 메인 루프 후속 반영; 앞선 부분 행을 누적 갱신; 독립 판정 아님
+261007	EX-english-20261F	0	관측 하위형 2문항 추가; 누적 29문항	-	단답형 3 신규후보	원문 조건 대조 후 메인 루프 후속 반영; 앞선 부분 행을 누적 갱신; 독립 판정 아님
+261007	EX-english-20261M	0	관측 하위형 4문항 추가; 누적 28문항	-	확정 Tier 및 하위형 재사용축 미결	원문 조건 대조 후 메인 루프 후속 반영; 앞선 부분 행을 누적 갱신; 독립 판정 아님
+261006	EX-info-20252M	-	-	-	0	type-proposer 재독 분류 25/25 (BLOCKED 0, 신규 0, T1 13·T2 9·T3 3·T4 0): output/261006/261006_27_type_analysis_EX-info-20252M.md · 카탈로그 diff 9건 제안 261006_28_catalog_update_IN.md — 260902 PROVISIONAL 행 대체 · 261007 info.md §A1~A8 반영(사용자 승인, §A9 보류)
+261007	EX-math2-20252M	NEW-SM2-A, NEW-SM2-B (ID 미발부 — 카탈로그 말미 후보 절)	SM2-01·02·03·08·09·12·14·15·18·19·25·26·27·31·33 검증(부교재)→검증 (2025-2M)	-	0	type-proposer 261006_25/26 — 22문항 전수 해부, BLOCKED 0(260831 단답17 BLOCKED 해제: p07에 f 정의 확인), 정답지 단답 18/18 일치, Tier(§0) T1 4/T2 6/T3 11/T4 1; transcript L130-136 전사 정정 요청 / 261007 math2.md 카탈로그 반영(사용자 승인; 260902 PROVISIONAL 행의 후속)
+261007	EX-korean-20242M	NEW-KO-B·NEW-KO-C·NEW-KO-E(ID 미발부 — 카탈로그 신규 후보 절)	K-04·K-05·K-07·K-09·K-12 +2024-2M (2015 개정, 보조 근거)	-	서술형 정답 원본 없음	type-proposer 분류 261006_19 — N=M=28, BLOCKED 0 / 261007 korean.md 카탈로그 반영(사용자 승인, 261006_21)
+261007	EX-korean-20252M	NEW-KO-A·NEW-KO-B·NEW-KO-C·NEW-KO-D·NEW-KO-E(ID 미발부 — 카탈로그 신규 후보 절)	K-05·K-06·K-07·K-12 +2025-2M	-	서술형 정답 원본 없음	type-proposer 분류 261006_20 — N=M=32, BLOCKED 0, 선택형 정답지 29/29 대조 / 261007 korean.md 카탈로그 반영(사용자 승인, 261006_21)
+261007	EX-science-20242M	NEW-SC-f·g·h·k·l·m·n·o·q·r (ID 미발부 — 접두어 귀속 결정요청 ⓗ 대기; s·t 관측 목록 미등재)	ER-04 +2024-2M 선택 19·서술 5 (1) (2015 개정, 보조 근거)	—	0	type-proposer 분류 261006_22 — 29/29 (2015 개정 — 보조 근거) / 261007 science.md 카탈로그 반영(사용자 승인, 261006_24 §1·§2; C1·C2 ⓝ 대기 미반영) — 260902 provisional 행의 후속
+261007	EX-science-20252M	NEW-SC-i·j·k·l·m·n·o·p·q·r (ID 미발부 — 접두어 귀속 결정요청 ⓗ 대기)	ER-05 +2025-2M 선택 2	—	0	type-proposer 분류 261006_23 — 29/29 (260831_01·260902 잠정판 대체), 서술 1 반응식 일부 미확인 / 261007 science.md 카탈로그 반영(사용자 승인, 261006_24 §1·§2)
+261007	EX-math1-20261M	NEW-SM-A(ID 미발부 — 카탈로그 신규 후보 절)	SM-01~11 출제 빈도·배점대 행(2024-1M†·2025-1M·2026-1M)	단답 9·18·19 응시본 오답(학생 1인, 추정)	0	type-proposer 분류 261006_10 — 24/24 배정, BLOCKED 0 / 261007 math1.md 카탈로그 반영(사용자 승인, 261006_13 §1·§2·§4) — SM-07 대표값 6→6/5 정정(정답지 미확인, 계산 근거); 별표 D3·2024-1M 단답 1 흡수 D5 대기 미반영
+261007	EX-math1-20261F	NEW-SM-B·C·D·F·G·H·I(ID 미발부 — 카탈로그 신규 후보 절)	SM-12~18 출제 빈도·배점대 행(2024-1F†·2025-1F·2026-1F)	-	0	type-proposer 분류 261006_11 — 23/23 배정, BLOCKED 0 / 261007 math1.md 카탈로그 반영(사용자 승인, 261006_13 §1·§2·§4) — SM-13·15~18 별표 하향 제안은 D3 대기 미반영
+261007	EX-math1-20242M	NEW-SM-P~Y(등재 보류 — 카탈로그 미등재)	-	-	0	type-proposer 분류 261006_12 — 22/22 배정, BLOCKED 0, 22문항 전부 현행 공통수학1 범위 밖(공통수학2 집합·명제·함수 대응), 단답 정답지 18/18 일치 — 접두어 결정 D1 대기; 261007 math1.md 후보 절 머리에 보류 한 줄만
+261007	EX-math1-20241M·20241F·20251M·20251F	NEW-SM-A·B·C·D·E·J·K 근거(ID 미발부)	출제 빈도 행 근거(원본 HWP EQEDIT 직접 판독; 2024 회차는 보조 근거†)	-	전사본 수식 소실 — 재정제 요청 대상(D6 대기)	전사본 무수정; 대조는 스크래치 파싱본 / 261007 math1.md 반영(사용자 승인, 261006_13)
+261007	EX-social-20261F	NEW-SO-a NEW-SO-b NEW-SO-c NEW-SO-d (ID 미발부 — social.md 신규 후보 절)	통합사회:F-01 통합사회:F-02 통합사회:F-05 통합사회:F-06 통합사회:F-07	-	ID 발부 결정 대기; F-07 회차 구조 문안 결정 대기	260910_07 분류 27/27 + 261006_04 재검토 / 261007 social.md 카탈로그 반영(사용자 승인, 261006_04 §1·§2) — F-06 ★★→★★★
+261007	EX-social-20261M	-	통합사회:F-01 통합사회:F-02 통합사회:F-03 통합사회:F-04 통합사회:F-05 통합사회:F-07 NEW-SO-a NEW-SO-b NEW-SO-d	학생 필기 오답 3·9·11(메타조건·반구·대륙 동안)	BLOCKED 11(누락 6·8·16·18·21·23·단답3, 절단 2·4·12·14)	scope partial 16/27; 전사 정정 요청 6건(261006_01 §5) / 261007 social.md 카탈로그 반영(사용자 승인, 261006_04) — F-04 방향 역전 축은 짝 함정 미확인으로 보류
+261007	EX-social-20242M	NEW-SO-e NEW-SO-f (ID 미발부, 2015 개정 — social.md 신규 후보 절, 범위 검토 필요)	통합사회:F-02 통합사회:F-05 통합사회:F-06 통합사회:F-07 NEW-SO-b NEW-SO-c	-	2015 개정 보조 근거 등재 방식 결정 대기	28/28 / 261007 social.md 카탈로그 반영(사용자 승인, 261006_04)
+261007	EX-social-20252M	-	통합사회:F-01 통합사회:F-02 통합사회:F-05 통합사회:F-06 통합사회:F-07 NEW-SO-b NEW-SO-c	-	정답 의문 12·19	25/25; 260831_01 잠정 분류 대체 / 261007 social.md 카탈로그 반영(사용자 승인, 261006_04)
+261008	EX-history-20261M	NEW-HI-1,NEW-HI-3	history:F-01,F-02,F-03,F-04,F-05,F-07,F-08	-	pending_ID_curriculum_Tier	catalog_apply:261006_09;accepted_historical_analysis;not_new_classification;not_independent_audit;freq_field_is_supplement_scope_not_item_counts
+261008	EX-history-20261F	NEW-HI-1,NEW-HI-2,NEW-HI-3,NEW-HI-4	history:F-01,F-02,F-03,F-04,F-05,F-07,F-08	-	pending_ID_curriculum_Tier	catalog_apply:261006_09;accepted_historical_analysis;not_new_classification;not_independent_audit;freq_field_is_supplement_scope_not_item_counts
+261008	EX-history-20242M	NEW-HI-2,NEW-HI-5	history:F-01,F-02,F-03,F-04,F-05,F-07,F-08	-	pending_ID_curriculum_Tier	catalog_apply:261006_09;accepted_historical_analysis;not_new_classification;not_independent_audit;freq_field_is_supplement_scope_not_item_counts
+261008	EX-history-20252M	NEW-HI-2,NEW-HI-4	history:F-01,F-02,F-03,F-04,F-05,F-07,F-08	-	pending_ID_curriculum_Tier	catalog_apply:261006_09;accepted_historical_analysis;not_new_classification;not_independent_audit;freq_field_is_supplement_scope_not_item_counts
+261011	EX-science-20241M	-	science:UN-01(관측 서술1);나머지 27문항 기존 출제 빈도 기재와 일치	-	pending_ID_curriculum_Tier	catalog_apply:261011_02 §1;item_level_confirm;accepted_astra_analysis(D1 261011);opus_reconsolidated;not_independent_audit;ID_unissued
+261011	EX-science-20241F	-	science:MC-03(3·단답2),BI-03(단답5),ER-03(20),BI-06(관측 단답4)	-	pending_ID_curriculum_Tier	catalog_apply:261011_02 §1;08-P15 partial resolved;accepted_astra_analysis(D1 261011);opus_reconsolidated;not_independent_audit;ID_unissued
+261011	EX-science-20251M	-	science:UN-02(서술2),BI-04(서술5),MC-02(서술7),MC-03(서술8),BI-07(관측 서술6)	-	pending_ID_curriculum_Tier	catalog_apply:261011_02 §1;accepted_astra_analysis(D1 261011);opus_reconsolidated;not_independent_audit;ID_unissued
+261011	EX-science-20251F	-	science:GB-01(1),GT-03(9),BI-02(22),BI-03(23·24·단답5),BI-05(단답4),GB-03(관측 단답1),GT-01(관측 단답2)	-	pending_ID_curriculum_Tier	catalog_apply:261011_02 §1;08-P15 partial resolved;accepted_astra_analysis(D1 261011);opus_reconsolidated;not_independent_audit;ID_unissued
+261011	EX-science-20242F	NEW-SC-u,v,w,y,aa,ab,ac	science:NEW-SC-f,i,j,p 보강	-	pending_ID_curriculum_Tier	catalog_apply:261011_02 §2;2015 개정 세대;accepted_astra_analysis(D1 261011);opus_reconsolidated;not_independent_audit;ID_unissued
+261011	EX-science-20252F	NEW-SC-u,v,w,x,y,z,aa,ab,ac	science:NEW-SC-f,g,j 보강;관측목록 선택14	-	pending_ID_curriculum_Tier	catalog_apply:261011_02 §2;accepted_astra_analysis(D1 261011);opus_reconsolidated;not_independent_audit;ID_unissued
+261011	EX-info-20252F	NEW-IN-a,b,c,d,e	info:IN-19(2),IN-20(3),IN-21(4),IN-12,IN-08,IN-06,IN-07 각1;IN-19~21 검증(부교재)→검증(E-IN1);관측 선택7	-	pending_ID_curriculum_Tier	catalog_apply:261011_03;accepted_astra_analysis(D1 261011);opus_reconsolidated;not_independent_audit;ID_unissued
+261011	EX-history-20241M	-	history:F-01~F-08 번호 기재,NEW-HI-3(25)	-	pending_ID_curriculum_Tier	catalog_apply:261011_04 §1;accepted_astra_analysis(D1 261011);opus_reconsolidated;not_independent_audit;ID_unissued
+261011	EX-history-20251M	-	history:F-01~F-08 번호 기재,NEW-HI-1(12),NEW-HI-2(6),NEW-HI-3(5·7·8·11·16·20)	-	pending_ID_curriculum_Tier	catalog_apply:261011_04 §1;accepted_astra_analysis(D1 261011);opus_reconsolidated;not_independent_audit;ID_unissued
+261011	EX-history-20241F	NEW-HI-Ea(영역)	history:F 번호 기재,NEW-HI-2(9·12·17·18),NEW-HI-3(7),NEW-HI-5(13)	-	pending_ID_curriculum_Tier	catalog_apply:261011_04 §1·§2;accepted_astra_analysis(D1 261011);opus_reconsolidated;not_independent_audit;ID_unissued
+261011	EX-history-20251F	-	history:F 번호 기재,E-6 근거목록 전건 배정,NEW-HI-1(18),NEW-HI-2(5),NEW-HI-3(4관측·12·13);7·11 주배정 F-07·F-02(E-HI3)	-	pending_ID_curriculum_Tier	catalog_apply:261011_04 §1·§2-a;classify 30행 261011 append;accepted_astra_analysis(D1 261011);opus_reconsolidated;not_independent_audit;ID_unissued
+261011	EX-math2-20252F	NEW-SM2-C,D,E,F,G,H,I,J,K,L	math2:후보 블록 신설(2025-2F 23문항 전부)	-	pending_ID_curriculum_Tier	catalog_apply:261011_15 §2-a;E-MA1~3;opus_analysis(D2 direct refine 261011);user_approved;not_independent_audit;ID_unissued
+261011	EX-math1-20242F	NEW-SM2-M(†)	math1:SM-15(16·17·18),SM-16(19),NEW-SM-F(14·15),NEW-SM-I(20),NEW-SM-J(1·13);math2 †:K(2~7·9·12),L(8·10·11),I(22),M(21)	-	pending_ID_curriculum_Tier	catalog_apply:261011_15 §2·§3;D1=SM2 연장;opus_analysis(D2 direct refine 261011);user_approved;not_independent_audit;ID_unissued
+261011	EX-english-20242F	NEW-EN-b	english:T-01~T-10·T-12·W-02·W-03 번호 기재(29)	-	pending_ID_curriculum_Tier	catalog_apply:261011_16;선택2 예시 제외;opus_analysis(D2 direct refine 261011);user_approved;not_independent_audit;ID_unissued
+261011	EX-english-20252F	-	english:T-01~T-10·T-12·W-01~W-03 번호 기재(33);T-03 사례 하위형 3회차	-	pending_ID_curriculum_Tier	catalog_apply:261011_16;E-EN1·2;opus_analysis(D2 direct refine 261011);user_approved;not_independent_audit;ID_unissued
+261011	EX-korean-20242F	-	korean:K-03·05·06·07·08·09·10·12,NEW-KO-B(16);A(14)·C(5·7) 기재 확인	-	pending_ID_curriculum_Tier	catalog_apply:261011_17;opus_analysis(D2 direct refine 261011);user_approved;not_independent_audit;ID_unissued
+261011	EX-korean-20252F	NEW-KO-F	korean:K-02(9~17),K-04(1~5·8),K-07·09·11·12,NEW-KO-E(20~22, 축 확장)	-	pending_ID_curriculum_Tier	catalog_apply:261011_17;E-KO1·2;opus_analysis(D2 direct refine 261011);user_approved;not_independent_audit;ID_unissued
+261011	EX-social-20242F	NEW-SO-g	social:F-01·F-02·F-07,NEW-SO-b(2·15),c(8~11·20),f(16)	-	pending_ID_curriculum_Tier	catalog_apply:261011_18;opus_analysis(D2 direct refine 261011);user_approved;not_independent_audit;ID_unissued
+261011	EX-social-20252F	NEW-SO-h,i	social:F-02·F-05·F-07,NEW-SO-b(17·22),c(2·3·6·8·단답1·2),f(20·21·단답5)	-	pending_ID_curriculum_Tier	catalog_apply:261011_18;E-SO1·2;opus_analysis(D2 direct refine 261011);user_approved;not_independent_audit;ID_unissued
+261011	EX-history-20242F	-	history:F-01~F-08 2학기 기재,NEW-HI-2(3·9·13·19·21),NEW-HI-3(17);일제강점기→E-6(E-HI4)	-	pending_ID_curriculum_Tier	catalog_apply:261011_19;opus_analysis(D2 direct refine 261011);user_approved;not_independent_audit;ID_unissued
+261011	EX-history-20252F	NEW-HI-Eb(영역)	history:F-01·02·03·07·08,NEW-HI-1(15),NEW-HI-2(5·12·21),NEW-HI-3(1);F-07 헌법 판별 축(E-HI6)	-	pending_ID_curriculum_Tier	catalog_apply:261011_19;E-HI4~6;opus_analysis(D2 direct refine 261011);user_approved;not_independent_audit;ID_unissued
+261011	EX-math1-20241M	-	math1:1학기 문항별 빈도 기재(22)	-	pending_ID_curriculum_Tier	catalog_apply:261011_36;E-MA4·5;opus_analysis(D2 direct refine 261011);user_approved_261012;not_independent_audit;ID_unissued
+261011	EX-math1-20241F	-	math1:1학기 문항별 빈도 기재(23)	-	pending_ID_curriculum_Tier	catalog_apply:261011_36;E-MA4·5;opus_analysis(D2 direct refine 261011);user_approved_261012;not_independent_audit;ID_unissued
+261011	EX-math1-20251M	-	math1:1학기 문항별 빈도 기재(22)	-	pending_ID_curriculum_Tier	catalog_apply:261011_36;E-MA4·5;opus_analysis(D2 direct refine 261011);user_approved_261012;not_independent_audit;ID_unissued
+261011	EX-math1-20251F	-	math1:1학기 문항별 빈도 기재(23)	-	pending_ID_curriculum_Tier	catalog_apply:261011_36;E-MA4·5;opus_analysis(D2 direct refine 261011);user_approved_261012;not_independent_audit;ID_unissued
+261011	EX-english-20241M	-	english:1학기 문항별 빈도 기재(32)	-	pending_ID_curriculum_Tier	catalog_apply:261011_37;E-EN3·4;opus_analysis(D2 direct refine 261011);user_approved_261012;not_independent_audit;ID_unissued
+261011	EX-english-20241F	-	english:1학기 문항별 빈도 기재(29)	-	pending_ID_curriculum_Tier	catalog_apply:261011_37;E-EN3·4;opus_analysis(D2 direct refine 261011);user_approved_261012;not_independent_audit;ID_unissued
+261011	EX-english-20251M	-	english:1학기 문항별 빈도 기재(28)	-	pending_ID_curriculum_Tier	catalog_apply:261011_37;E-EN3·4;opus_analysis(D2 direct refine 261011);user_approved_261012;not_independent_audit;ID_unissued
+261011	EX-english-20251F	-	english:1학기 문항별 빈도 기재(31)	-	pending_ID_curriculum_Tier	catalog_apply:261011_37;E-EN3·4;opus_analysis(D2 direct refine 261011);user_approved_261012;not_independent_audit;ID_unissued
+261011	EX-korean-20241M	-	korean:1학기 문항별 빈도 기재(27)	-	pending_ID_curriculum_Tier	catalog_apply:261011_38;E-KO3·4;opus_analysis(D2 direct refine 261011);user_approved_261012;not_independent_audit;ID_unissued
+261011	EX-korean-20241F	-	korean:1학기 문항별 빈도 기재(30)	-	pending_ID_curriculum_Tier	catalog_apply:261011_38;E-KO3·4;opus_analysis(D2 direct refine 261011);user_approved_261012;not_independent_audit;ID_unissued
+261011	EX-korean-20251M	-	korean:1학기 문항별 빈도 기재(29)	-	pending_ID_curriculum_Tier	catalog_apply:261011_38;E-KO3·4;opus_analysis(D2 direct refine 261011);user_approved_261012;not_independent_audit;ID_unissued
+261011	EX-korean-20251F	-	korean:1학기 문항별 빈도 기재(32)	-	pending_ID_curriculum_Tier	catalog_apply:261011_38;E-KO3·4;opus_analysis(D2 direct refine 261011);user_approved_261012;not_independent_audit;ID_unissued
+261011	EX-social-20241M	-	social:1학기 문항별 빈도 기재(28)	-	pending_ID_curriculum_Tier	catalog_apply:261011_39;E-SO3·4;opus_analysis(D2 direct refine 261011);user_approved_261012;not_independent_audit;ID_unissued
+261011	EX-social-20241F	-	social:1학기 문항별 빈도 기재(24)	-	pending_ID_curriculum_Tier	catalog_apply:261011_39;E-SO3·4;opus_analysis(D2 direct refine 261011);user_approved_261012;not_independent_audit;ID_unissued
+261011	EX-social-20251M	-	social:1학기 문항별 빈도 기재(24)	-	pending_ID_curriculum_Tier	catalog_apply:261011_39;E-SO3·4;opus_analysis(D2 direct refine 261011);user_approved_261012;not_independent_audit;ID_unissued
+261011	EX-social-20251F	-	social:1학기 문항별 빈도 기재(24)	-	pending_ID_curriculum_Tier	catalog_apply:261011_39;E-SO3·4;opus_analysis(D2 direct refine 261011);user_approved_261012;not_independent_audit;ID_unissued

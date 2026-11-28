@@ -1,0 +1,36 @@
+date	step	target	decision	evidence	reason	confidence	actor
+2026-09-02	transcribe	전체 문항(선언 선택형 24·서답형 8)	transcribed	origin_data/2025_1학기_1학년_중간/2025_1학기_중간_1학년_통합과학1_고사원안.hwp → corpus/EX-science-20251M/transcript.md	hwp2md.py(hwp5html)로 변환한 텍스트를 축자 보존해 전사했다. 배점 표식 실측 33건(참고값), 서답형 문두 8건, 이미지 참조 30회/고유 29건. 유형·정답 판단은 추가하지 않았다.	high	main-loop
+2026-09-02	transcribe	이미지 30회/29건	transcribed	corpus/_images/EX-science-20251M/bindata (29파일)	본문 마커와 추출 파일을 대조했다. 이미지 내용 판단은 하지 않는다.	high	main-loop
+2026-10-08	transcribe	전체32문항/10면/107수식객체	transcribed	transcript.md §3; p01.png~p10.png	사용자 미완료 직접 정제 승인. Codex/OMX gpt-6-astra PDF 전면 직접 대조, 기존원문 보존.	high	main-loop
+2026-10-08	classify	선택1	UN-01	corpus/_images/EX-science-20251M/p02.png; transcript.md L77-85	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택2	UN-01	corpus/_images/EX-science-20251M/p02.png; transcript.md L86-94	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택3	UN-03	corpus/_images/EX-science-20251M/p02.png; transcript.md L95-103	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택4	CH-06	corpus/_images/EX-science-20251M/p02.png; transcript.md L104-112	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택5	UN-02	corpus/_images/EX-science-20251M/p03.png; transcript.md L113-121	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택6	UN-04	corpus/_images/EX-science-20251M/p03.png; transcript.md L122-130	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택7	CH-01	corpus/_images/EX-science-20251M/p03.png; transcript.md L131-154	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택8	CH-03	corpus/_images/EX-science-20251M/p03.png; transcript.md L155-161	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택9	CH-04	corpus/_images/EX-science-20251M/p04.png; transcript.md L162-191	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택10	CH-04	corpus/_images/EX-science-20251M/p04.png; transcript.md L192-210	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택11	CH-03	corpus/_images/EX-science-20251M/p04.png; transcript.md L211-226	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택12	CH-02	corpus/_images/EX-science-20251M/p04.png; transcript.md L227-247	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택13	CH-05	corpus/_images/EX-science-20251M/p05.png; transcript.md L248-256	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택14	BI-01	corpus/_images/EX-science-20251M/p05.png; transcript.md L257-268	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택15	BI-02	corpus/_images/EX-science-20251M/p05.png; transcript.md L269-277	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택16	BI-07	corpus/_images/EX-science-20251M/p05.png; transcript.md L278-291	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택17	MC-01	corpus/_images/EX-science-20251M/p06.png; transcript.md L292-298	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택18	MC-02	corpus/_images/EX-science-20251M/p06.png; transcript.md L299-308	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택19	MC-06	corpus/_images/EX-science-20251M/p06.png; transcript.md L309-317	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택20	MC-04	corpus/_images/EX-science-20251M/p06.png; transcript.md L318-332	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택21	MC-03	corpus/_images/EX-science-20251M/p07.png; transcript.md L333-341	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택22	MC-03	corpus/_images/EX-science-20251M/p07.png; transcript.md L342-358	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택23	BI-04	corpus/_images/EX-science-20251M/p08.png; transcript.md L359-367	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	선택24	BI-04	corpus/_images/EX-science-20251M/p08.png; transcript.md L368-377	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	서술1	UN-03	corpus/_images/EX-science-20251M/p08.png; transcript.md L378-380	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	서술2	UN-02	corpus/_images/EX-science-20251M/p08.png; transcript.md L381-381	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	서술3	CH-03	corpus/_images/EX-science-20251M/p09.png; transcript.md L382-385	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	서술4	CH-05	corpus/_images/EX-science-20251M/p09.png; transcript.md L386-386	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	서술5	BI-04	corpus/_images/EX-science-20251M/p09.png; transcript.md L387-388	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	서술6	NEW-인지질양친매성	corpus/_images/EX-science-20251M/p09.png; transcript.md L389-390	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	서술7	MC-02	corpus/_images/EX-science-20251M/p10.png; transcript.md L391-393	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop
+2026-10-08	classify	서술8	MC-03	corpus/_images/EX-science-20251M/p10.png; transcript.md L394-398	author-proposal; Codex/OMX gpt-6-astra; 261008_09 문항별 해부; 독립감사 아님	medium	main-loop

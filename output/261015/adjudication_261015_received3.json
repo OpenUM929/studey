@@ -1,0 +1,155 @@
+[
+  {
+    "id": "EX-english-20262M-p04-L79",
+    "original": "- 지시문: `[5-7] 다음 글을 읽고, 물음에 답하시오. [OCR \"[5-기\" — 번호 미확정]`",
+    "text": "[5-7] 다음 글을 읽고, 물음에 답하시오.",
+    "verdict": "fix",
+    "applied": true,
+    "appliedAt": "10-14 17:52",
+    "appliedText": "[5-7] 다음 글을 읽고, 물음에 답하시오."
+  },
+  {
+    "id": "EX-english-20262M-p06-L136",
+    "original": "(나) ① reduce the extent of division of labor / ② reduce the extent of division of labor / ③ increase the extent of division of labor / ④ increase the extent of division labor / ⑤ reduce the extent of division of labor [OCR 파편 — ①②⑤ 동일 표기는 OCR 오인 포함 가능, 미확정, 이미지 대조 요망]",
+    "text": "(나) ① reduce the extent of division of labor / ② reduce the extent of division of labor / ③ increase the extent of division of labor / ④ increase the extent of division labor / ⑤ reduce the extent of division of labor ",
+    "verdict": "fix",
+    "applied": true,
+    "appliedAt": "10-14 17:52",
+    "appliedText": "(나) ① reduce the extent of division of labor / ② reduce the extent of division of labor / ③ increase the extent of division of labor / ④ increase the extent of division labor / ⑤ reduce the extent of division of labor "
+  },
+  {
+    "id": "EX-english-20262M-p08-L171",
+    "original": "[밑줄 ㉠~㉮ 5건 + 선택지 5건 — OCR \"ⓐ: / ⓑ: / ⓒ: / ⓓ: / ⓔ:\" 파편으로 미복원 — 미확정, 이미지 대조 요망] ->대문자 ABCDE임",
+    "text": " \"ⓐ: / ⓑ: / ⓒ: / ⓓ: / ⓔ:\" ",
+    "verdict": "fix",
+    "applied": true,
+    "appliedAt": "10-14 17:52",
+    "appliedText": " \"ⓐ: / ⓑ: / ⓒ: / ⓓ: / ⓔ:\" "
+  },
+  {
+    "id": "EX-english-20262M-p10-L200",
+    "original": "[필기: ②에 ○표 추정 — 필기 식별 한계, 미확정]",
+    "text": "②에 ○표 추정",
+    "verdict": "fix",
+    "applied": true,
+    "appliedAt": "10-14 17:52",
+    "appliedText": "②에 ○표 추정"
+  },
+  {
+    "id": "EX-science-20262M-p02-L62",
+    "original": "귀속 미확정 ]",
+    "text": "| 실험 과정 | (나) | A | B | C |\n| :--- | :---: | :---: | :---: | :---: |\n| **유도 전류의 세기** | I | 2I | I | 2I |\n| **유도 전류의 방향** | a | a | b | ㉠ |\n\n[md파일 양식으로 표로 만듬]",
+    "verdict": "fix",
+    "applied": true,
+    "appliedAt": "10-14 17:49",
+    "appliedText": "| 실험 과정 | (나) | A | B | C |\n| :--- | :---: | :---: | :---: | :---: |\n| **유도 전류의 세기** | I | 2I | I | 2I |\n| **유도 전류의 방향** | a | a | b | ㉠ |\n\n[md파일 양식으로 표로 만듬]"
+  },
+  {
+    "id": "EX-science-20262M-p05-L209",
+    "original": "[표: 구분 | A | B | C | D | E — Ⅰ: 0/(ㄱ)/19/21/56, Ⅱ: 0/24/(ㄴ)/0/0, Ⅲ: 19/21/23/25/(ㄷ) — vision 판독, 일부 OCR \"19/21/23/25/79\" 교차 확인. Ⅲ E \"79\" 판독 — 미확정, 이미지 대조 요망]",
+    "text": "| 구분 | A | B | C | D | E |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| I | 0 | ㉠  | 19 | 21 | 56 |\n| II | 0 | 24 | ㉡ | 0 | 0 |\n| III | 19 | 21 | 23 | 25 | ㉢ |\n[md파일 양식으로 표로 만듬]",
+    "verdict": "fix",
+    "applied": true,
+    "appliedAt": "10-14 17:51",
+    "appliedText": "| 구분 | A | B | C | D | E |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| I | 0 | ㉠  | 19 | 21 | 56 |\n| II | 0 | 24 | ㉡ | 0 | 0 |\n| III | 19 | 21 | 23 | 25 | ㉢ |\n[md파일 양식으로 표로 만듬]"
+  },
+  {
+    "id": "EX-science-20262M-p06-L223",
+    "original": "16. 다음은 인공지능 A의 문제 풀이에 대한 설명이다. [3.9점] 미확정]",
+    "text": "16. 다음은 인공지능 A의 문제 풀이에 대한 설명이다. [3.9점] ",
+    "verdict": "fix",
+    "applied": true,
+    "appliedAt": "10-14 17:52",
+    "appliedText": "16. 다음은 인공지능 A의 문제 풀이에 대한 설명이다. [3.9점] "
+  },
+  {
+    "id": "EX-science-20262M-p06-L232",
+    "original": "ㄴ. 문제 2가 (ㄱ)이면, 문제 3은 (ㄷ)이다., 원문 확정 불가, 미확정]",
+    "text": "ㄴ. 문제 2가 (ㄱ)이면, 문제 3은 (ㄷ)이다.",
+    "verdict": "fix",
+    "applied": true,
+    "appliedAt": "10-14 17:51",
+    "appliedText": "ㄴ. 문제 2가 (ㄱ)이면, 문제 3은 (ㄷ)이다."
+  },
+  {
+    "id": "EX-science-20262M-p06-L233",
+    "original": "[선택지 OCR 미복원 — ⚠️미확정]",
+    "text": "<자료>\n* 인공지능 A는 두 문항의 관계에 따라 결과값을 출력하는 인공지능이다[cite: 3].\n* 인공지능 A는 두 문항 모두가 맞을 때만 1을 출력하며, 둘 중 하나라도 맞지 않는 경우 0을 출력한다[cite: 3].\n\n<탐구 과정>\n* 인공지능 A를 활용하여 생물다양성의 감소 원인과 보전에 대한 문제 풀이를 진행하였다[cite: 3].\n\n<문제 1~3>\n* 문제 1. 삼림의 벌채로 인해 생물다양성이 증가한다. (X)[cite: 3]\n* 문제 2. 학급에서 페트병 뚜껑을 분리수거하는 활동은 개인적 수준에서의 노력이다. (O)[cite: 3]\n* 문제 3. 본 협약은 이주성 야생동물을 보호하기 위한 협약이다. (O)[cite: 3]\n\n<탐구 결과>\n* 표는 인공지능 A의 출력값을 정리한 것이다. ㉠~㉢은 문제 1~문제 3을 순서 없이 나타낸 것이다. 총합은 인공지능 A의 출력값을 모두 더한 값이다[cite: 3].\n\n| 입력한 문제 번호 | 인공지능 A의 출력값 |\n| :---: | :---: |\n| ㉠, ㉡ | 0 |\n| ㉠, ㉢ | 1 |\n| ㉡, ㉢ | (a) |\n| 총합 | (b) |",
+    "verdict": "fix",
+    "applied": true,
+    "appliedAt": "10-14 17:54",
+    "appliedText": "<자료>\n* 인공지능 A는 두 문항의 관계에 따라 결과값을 출력하는 인공지능이다[cite: 3].\n* 인공지능 A는 두 문항 모두가 맞을 때만 1을 출력하며, 둘 중 하나라도 맞지 않는 경우 0을 출력한다[cite: 3].\n\n<탐구 과정>\n* 인공지능 A를 활용하여 생물다양성의 감소 원인과 보전에 대한 문제 풀이를 진행하였다[cite: 3].\n\n<문제 1~3>\n* 문제 1. 삼림의 벌채로 인해 생물다양성이 증가한다. (X)[cite: 3]\n* 문제 2. 학급에서 페트병 뚜껑을 분리수거하는 활동은 개인적 수준에서의 노력이다. (O)[cite: 3]\n* 문제 3. 본 협약은 이주성 야생동물을 보호하기 위한 협약이다. (O)[cite: 3]\n\n<탐구 결과>\n* 표는 인공지능 A의 출력값을 정리한 것이다. ㉠~㉢은 문제 1~문제 3을 순서 없이 나타낸 것이다. 총합은 인공지능 A의 출력값을 모두 더한 값이다[cite: 3].\n\n| 입력한 문제 번호 | 인공지능 A의 출력값 |\n| :---: | :---: |\n| ㉠, ㉡ | 0 |\n| ㉠, ㉢ | 1 |\n| ㉡, ㉢ | (a) |\n| 총합 | (b) |"
+  },
+  {
+    "id": "EX-science-20262M-p06-L248",
+    "original": "ㄱ. 개체군 A를 구성하는 개체가 개체군 B도 구성할 수 있다\", 원문 확정 불가, 미확정]",
+    "text": "ㄱ. 개체군 A를 구성하는 개체가 개체군 B도 구성할 수 있다",
+    "verdict": "fix",
+    "applied": true,
+    "appliedAt": "10-14 17:54",
+    "appliedText": "ㄱ. 개체군 A를 구성하는 개체가 개체군 B도 구성할 수 있다"
+  },
+  {
+    "id": "EX-science-20262M-p08-L281",
+    "original": "손난로를 흔들면 손난로 속에 있는 (ㄹ) 철가루가 산소와 반응하면서 손난로가 따뜻해진다. [ … — OCR 파편, 원문 확정 불가, 미확정]",
+    "text": "손난로를 흔들면 손난로 속에 있는 (ㄹ) 철가루가 산소와 반응하면서 손난로가 따뜻해진다.",
+    "verdict": "fix",
+    "applied": true,
+    "appliedAt": "10-14 17:54",
+    "appliedText": "손난로를 흔들면 손난로 속에 있는 (ㄹ) 철가루가 산소와 반응하면서 손난로가 따뜻해진다."
+  },
+  {
+    "id": "EX-science-20262M-p08-L298",
+    "original": "최초로 광합성을 하는 생물(남세균) 출현 / ( ㉠ )동물군과 같은 다세포 생물 출현 [OCR \"( ㉠ )동물군과 같은 다세포 생물 출현\" — 순서 미확정, 미확정]",
+    "text": "최초로 광합성을 하는 생물(남세균) 출현 / ( ㉠ )동물군과 같은 다세포 생물 출현",
+    "verdict": "fix",
+    "applied": true,
+    "appliedAt": "10-14 17:54",
+    "appliedText": "최초로 광합성을 하는 생물(남세균) 출현 / ( ㉠ )동물군과 같은 다세포 생물 출현"
+  },
+  {
+    "id": "EX-history-20262M-p02-L34",
+    "original": "X축: 1920 1922 1924 1926 1928(년) … 귀속 미확정]",
+    "text": "X축: 1920 1922 1924 1926 1928(년) ",
+    "verdict": "fix",
+    "applied": true,
+    "appliedAt": "10-14 17:55",
+    "appliedText": "X축: 1920 1922 1924 1926 1928(년) "
+  },
+  {
+    "id": "EX-history-20262M-p02-L40",
+    "original": "① ㄱ, ㄴ ② ㄱ, ㄹ ③ ㄴ, ㄷ ④ ㄴ, ㄹ ⑤ ㄷ, ㄹ [OCR 파편 \"기 근 ㉭ L, c @ L, 근 ㉭\"에서 복원, 확정 아님 — 미확정]",
+    "text": "① ㄱ, ㄴ ② ㄱ, ㄹ ③ ㄴ, ㄷ ④ ㄴ, ㄹ ⑤ ㄷ, ㄹ ",
+    "verdict": "fix",
+    "applied": true,
+    "appliedAt": "10-14 17:55",
+    "appliedText": "① ㄱ, ㄴ ② ㄱ, ㄹ ③ ㄴ, ㄷ ④ ㄴ, ㄹ ⑤ ㄷ, ㄹ "
+  },
+  {
+    "id": "EX-history-20262M-p05-L203",
+    "original": "④ '경향' 잡지를 발행하여 사회 계몽 활동을 전개하였다. [OCR \"경향\" — \"『동광\" 또는 \"『조선지광\" 오판 가능, 미확정 — 이미지 대조 요망]",
+    "text": "④ '경향' 잡지를 발행하여 사회 계몽 활동을 전개하였다. ",
+    "verdict": "fix",
+    "applied": true,
+    "appliedAt": "10-14 17:55",
+    "appliedText": "④ '경향' 잡지를 발행하여 사회 계몽 활동을 전개하였다. "
+  },
+  {
+    "id": "EX-history-20262M-p06-L216",
+    "original": "① 조선 형평사가 주도하였다. [OCR \"0 조八 평사\" — \"조만식\" 추정, 미확정]",
+    "text": "① 조선 형평사가 주도하였다. ",
+    "verdict": "fix",
+    "applied": true,
+    "appliedAt": "10-14 17:55",
+    "appliedText": "① 조선 형평사가 주도하였다. "
+  },
+  {
+    "id": "EX-history-20262M-p07-L269",
+    "original": "[필기: ④ ⑤에 ○표 추정 — 필기 식별 한계, 미확정]",
+    "text": "④ ⑤에 ○표 추정 ",
+    "verdict": "fix",
+    "applied": true,
+    "appliedAt": "10-14 17:55",
+    "appliedText": "④ ⑤에 ○표 추정 "
+  }
+]

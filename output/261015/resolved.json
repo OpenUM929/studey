@@ -1,0 +1,583 @@
+[
+ {
+  "id": "EX-info-20262M-p02-L75",
+  "title": "정보 5번 · 코드",
+  "img": "crops2/q5_codehead4x.png",
+  "verdict": "fix",
+  "final": "print(\"\\\\\\\\\\\"Hello\\\"\")   [사용자 판정 적용 261014 — 코드 Hello 앞 \\ 5개]"
+ },
+ {
+  "id": "EX-info-20262M-p02-L76",
+  "title": "정보 5번 · 선택지",
+  "img": "crops2/q5_c3.png",
+  "verdict": "fix",
+  "final": "① \"Hello\" ② \\\"Hello\" ③ \\\\\\\\\\\"Hello\\\" ④ \"\\\"Hello\\\"\" ⑤ \\\\\"Hello\"   [사용자 판정 적용 261014]"
+ },
+ {
+  "id": "EX-english-20262M-p02-L33",
+  "title": "영어 [1-2·서술형1] · 지문구조",
+  "img": "../../corpus/_images/EX-english-20262M/p02.png",
+  "verdict": "ok",
+  "final": "- 구조 사실: 1면 분량 연속 영문 산문. 첫 어구(OCR) \"It turns out that the rules of the competitive race\" / 마지막 어구(OCR) \"brought directly on ships by European colonists.\" 밑줄 (가)(나)(다) 포함. 단락 수·어휘 수 미확인(사용자 판정 ok, 261014)."
+ },
+ {
+  "id": "EX-english-20262M-p10-L199",
+  "title": "영어 19번 · p10",
+  "img": "../../corpus/_images/EX-english-20262M/p10.png",
+  "verdict": "ok",
+  "final": "[필기: ②에 ○표 추정 — 필기 식별 한계, 미확정]"
+ },
+ {
+  "id": "EX-english-20262M-p08-L170",
+  "title": "영어 16번 · p08",
+  "img": "../../corpus/_images/EX-english-20262M/p08.png",
+  "verdict": "fix",
+  "final": "[밑줄 ㉠~㉮ 5건 + 선택지 5건 — OCR \"ⓐ: / ⓑ: / ⓒ: / ⓓ: / ⓔ:\" 파편으로 미복원 — 미확정, 이미지 대조 요망] ->대문자 ABCDE임"
+ },
+ {
+  "id": "EX-english-20262M-p06-L135",
+  "title": "영어 10번 · p06",
+  "img": "../../corpus/_images/EX-english-20262M/p06.png",
+  "verdict": "ok",
+  "final": "(나) ① reduce the extent of division of labor / ② reduce the extent of division of labor / ③ increase the extent of division of labor / ④ increase the extent of division labor / ⑤ reduce the extent of division of labor [OCR 파편 — ①②⑤ 동일 표기는 OCR 오인 포함 가능, 미확정, 이미지 대조 요망]"
+ },
+ {
+  "id": "EX-english-20262M-p06-L134",
+  "title": "영어 10번 · p06",
+  "img": "../../corpus/_images/EX-english-20262M/p06.png",
+  "verdict": "fix",
+  "final": "(가) ① hinder Africa's economic progress / ② facilitate Africa's technological development / ③ restrict Africa's economic growth / ④ promote Africa's social progress / ⑤ leave Africa's economic progress unaffected [OCR 파편, 미확정]"
+ },
+ {
+  "id": "EX-english-20262M-p06-L133",
+  "title": "영어 10번 · p06",
+  "img": "../../corpus/_images/EX-english-20262M/p06.png",
+  "verdict": "fix",
+  "final": "[B] helps explain how the geographical conditions described in [A] can (가). Africa's geographical constraints may affect producers' access to wider markets, and this effect may in turn (나), thereby affecting an important basis of productivity. — OCR 파편에서 복원, 미확정]"
+ },
+ {
+  "id": "EX-english-20262M-p04-L78",
+  "title": "영어 (문항번호 미상) · p04",
+  "img": "../../corpus/_images/EX-english-20262M/p04.png",
+  "verdict": "fix",
+  "final": "- 지시문: `[5-7] 다음 글을 읽고, 물음에 답하시오. [OCR \"[5-기\" — 번호 미확정]`"
+ },
+ {
+  "id": "EX-english-20262M-p02-L49",
+  "title": "영어 서술형1 · p02",
+  "img": "crops/eng_p02_seo1.png",
+  "verdict": "ok",
+  "final": "[필기: 학생 답 \"thick tropical core prevent their spread from reaching southern Africa\" — vision 판독 261014, 사용자 ]"
+ },
+ {
+  "id": "EX-english-20262M-p02-L48",
+  "title": "영어 서술형1 · p02",
+  "img": "../../corpus/_images/EX-english-20262M/p02.png",
+  "verdict": "fix",
+  "final": "<조건> 'their spread'를 포함하여 ⓐ의 확산을 방해한 원인이 드러나도록 쓰시오."
+ },
+ {
+  "id": "EX-english-20262M-p02-L43",
+  "title": "영어 2번 · p02",
+  "img": "crops/eng_p02_q2.png",
+  "verdict": "ok",
+  "final": "① Not many wild plants and animals are suitable for domestication, and the few species that are suitable are concentrated in roughly six parts of the world. ② The speed at which crops and livestock spread differs depending on the direction of their movement since spreading across different latitudes requires adaptation to different environmental conditions. ③ The development of agriculture greatly transformed human society by enabling permanent settlement, population growth, specialization, and technological and social advances. ④ By the time Africa's native plants began to be domesticated, agriculture had already existed in Asia and Europe for thousands of years. ⑤ Oil palm, yams, and other crops of equatorial Africa could not easily spread into southern Africa because southern Africa's climate was similar to that of the continent's central regions."
+ },
+ {
+  "id": "EX-english-20262M-p02-L40",
+  "title": "영어 2번 · p02",
+  "img": "crops/eng_p02_q2.png",
+  "verdict": "fix",
+  "final": "[필기: Q2 ⑤에 ✓표 — vision 판독 261014, 사용자 ]\n"
+ },
+ {
+  "id": "EX-english-20262M-p02-L39",
+  "title": "영어 2번 · p02",
+  "img": "crops/eng_p02_q1.png",
+  "verdict": "ok",
+  "final": "[필기: Q1 ④에 ○표 — vision 판독 261014, 사용자 . 구 \"①②③⑥\" 기록 정정]"
+ },
+ {
+  "id": "EX-science-20262M-p08-L294",
+  "title": "과학 단답형4 · p08",
+  "img": "../../corpus/_images/EX-science-20262M/p08.png",
+  "verdict": "ok",
+  "final": "최초로 광합성을 하는 생물(남세균) 출현 / ( ㉠ )동물군과 같은 다세포 생물 출현 [OCR \"( ㉠ )동물군과 같은 다세포 생물 출현\" — 순서 미확정, 미확정]"
+ },
+ {
+  "id": "EX-science-20262M-p08-L277",
+  "title": "과학 단답형1 · p08",
+  "img": "../../corpus/_images/EX-science-20262M/p08.png",
+  "verdict": "fix",
+  "final": "손난로를 흔들면 손난로 속에 있는 (ㄹ) 철가루가 산소와 반응하면서 손난로가 따뜻해진다. [ … — OCR 파편, 원문 확정 불가, 미확정]"
+ },
+ {
+  "id": "EX-science-20262M-p06-L244",
+  "title": "과학 18번 · p06",
+  "img": "../../corpus/_images/EX-science-20262M/p06.png",
+  "verdict": "fix",
+  "final": "ㄱ. 개체군 A를 구성하는 개체가 개체군 B도 구성할 수 있다\", 원문 확정 불가, 미확정]"
+ },
+ {
+  "id": "EX-science-20262M-p06-L228",
+  "title": "과학 16번 · p06",
+  "img": "../../corpus/_images/EX-science-20262M/p06.png",
+  "verdict": "fix",
+  "final": "ㄴ. 문제 2가 (ㄱ)이면, 문제 3은 (ㄷ)이다., 원문 확정 불가, 미확정]"
+ },
+ {
+  "id": "EX-science-20262M-p06-L219",
+  "title": "과학 16번 · p06",
+  "img": "../../corpus/_images/EX-science-20262M/p06.png",
+  "verdict": "fix",
+  "final": "16. 다음은 인공지능 A의 문제 풀이에 대한 설명이다. [3.9점] 미확정]"
+ },
+ {
+  "id": "EX-science-20262M-p05-L205",
+  "title": "과학 15번 · p05",
+  "img": "../../corpus/_images/EX-science-20262M/p05.png",
+  "verdict": "fix",
+  "final": "[표: 구분 | A | B | C | D | E — Ⅰ: 0/(ㄱ)/19/21/56, Ⅱ: 0/24/(ㄴ)/0/0, Ⅲ: 19/21/23/25/(ㄷ) — vision 판독, 일부 OCR \"19/21/23/25/79\" 교차 확인. Ⅲ E \"79\" 판독 — 미확정, 이미지 대조 요망]"
+ },
+ {
+  "id": "EX-science-20262M-p02-L64",
+  "title": "과학 4번 · p02",
+  "img": "../../corpus/_images/EX-science-20262M/p02.png",
+  "verdict": "fix",
+  "final": "ㄷ. θ=135˚를 지나는 동안 자석이 만드는 자기장이 코일면을 통과하는 양의 크기는 감소한다. [OCR \"감소呑 다\" — 감소한다 추정]"
+ },
+ {
+  "id": "EX-science-20262M-p02-L58",
+  "title": "과학 4번 · p02",
+  "img": "../../corpus/_images/EX-science-20262M/p02.png",
+  "verdict": "fix",
+  "final": "[실험 결과 표:\n1행: 실험 과정 / (나) / A / B / C\n2행 유도 전류의 세기 / I / 2I/ I / 2I\n3행: 유도 전류의 방향 / a / a / b / (ㄱ)\n귀속 미확정 ]"
+ },
+ {
+  "id": "EX-science-20262M-p02-L41",
+  "title": "과학 2번 · p02",
+  "img": "../../corpus/_images/EX-science-20262M/p02.png",
+  "verdict": "fix",
+  "final": "(나) 3₁H + 3₁H → [OCR \"fH十fH - 42He +2 10n+에너지\" — vision 미대조, 윗 숫자 아랫수자를 내가 표현할 수 없어서 31 31로 표기함. 210에서 2는 2배수의 2로 앞에 있는 것임미확정]"
+ },
+ {
+  "id": "EX-science-20262M-p02-L40",
+  "title": "과학 2번 · p02",
+  "img": "../../corpus/_images/EX-science-20262M/p02.png",
+  "verdict": "fix",
+  "final": "(가) ²₁H + ³₁H → ⁴₂He + (ㄱ) + 에너지 [OCR \"纏十31H -수 {He 十b/'V\" — vision 미대조, 미확정]"
+ },
+ {
+  "id": "EX-science-20262M-p02-L35",
+  "title": "과학 1번 · p02",
+  "img": "../../corpus/_images/EX-science-20262M/p02.png",
+  "verdict": "fix",
+  "final": "ㄱ. [일과 열은 서로 전환될 수 없다 — OCR \"이기 열은\", 추정, 미확정]"
+ },
+ {
+  "id": "EX-history-20262M-p08-L305",
+  "title": "역사 서답형7 · p08",
+  "img": "../../corpus/_images/EX-history-20262M/p08.png",
+  "verdict": "fix",
+  "final": "1930년대에 들어 민족주의 사학은 정인보, 안재홍, 문일평 등으로 계승되었고, 이들은 (가)을/를 전개하였다. ……"
+ },
+ {
+  "id": "EX-history-20262M-p08-L303",
+  "title": "역사 서답형6 · p08",
+  "img": "../../corpus/_images/EX-history-20262M/p08.png",
+  "verdict": "fix",
+  "final": "1921년 방정환을 중심으로 [(가)]이/가 만들어지면서 운동은 본격화 되었다. …… 이후 (가)은/는 다른 단체들과 함께 5월 1일을 어린이날로 정하였다."
+ },
+ {
+  "id": "EX-history-20262M-p08-L297",
+  "title": "역사 서답형3 · p08",
+  "img": "../../corpus/_images/EX-history-20262M/p08.png",
+  "verdict": "fix",
+  "final": "미주지역 한인들은 1910년 대한인 국민회를 조직하고 성금을 모아 독립운동을 후원하였으며 (가)을/를 구매하여 대한민국 임시 정부의 활동을 지원하였다. 1983년 대한민국 정부는 (가) 상환에 관한 특별 조치법을 시행하였다."
+ },
+ {
+  "id": "EX-history-20262M-p08-L295",
+  "title": "역사 서답형2 · p08",
+  "img": "../../corpus/_images/EX-history-20262M/p08.png",
+  "verdict": "fix",
+  "final": "중국 상하이에서 김규식, 여운형, 신규식 등은 (가)을/를 결성하였다. (가)은/는 독립 청원서를 작성하고 강화회의에 민족 대표로 김규식을 파견하였다."
+ },
+ {
+  "id": "EX-history-20262M-p08-L293",
+  "title": "역사 서답형1 · p08",
+  "img": "../../corpus/_images/EX-history-20262M/p08.png",
+  "verdict": "fix",
+  "final": "일제는 1934년 지주의 자의적인 소작권 이동을 막고 작물에 따라 소작 기간을 3~7년으로 하는 내용 등을 포함하는 (가)을/를 제정하여 농촌 경제를 안정시키려고 하였다. ……"
+ },
+ {
+  "id": "EX-history-20262M-p07-L254",
+  "title": "역사 21번 · p07",
+  "img": "../../corpus/_images/EX-history-20262M/p07.png",
+  "verdict": "fix",
+  "final": "[필기: ④ ⑤에 ○표 추정 — 필기 식별 한계, 미확정]"
+ },
+ {
+  "id": "EX-history-20262M-p06-L217",
+  "title": "역사 17번 · p06",
+  "img": "../../corpus/_images/EX-history-20262M/p06.png",
+  "verdict": "fix",
+  "final": "① 조선 형평사가 주도하였다.\n② 농촌 계몽을 위해 브나로드 운동을 전개하였다.\n③ 사회주의자들에게 이기적인 계급 운동이라 비판받았다.\n④ 한국인의 힘으로 고등 교육 기관을 설립하고자 하였다.\n⑤ 이념과 노선을 초월하여 단결하자는 민족 유일당 운동을 전개하였다."
+ },
+ {
+  "id": "EX-history-20262M-p06-L213",
+  "title": "역사 17번 · p06",
+  "img": "../../corpus/_images/EX-history-20262M/p06.png",
+  "verdict": "fix",
+  "final": "① 조선 형평사가 주도하였다. [OCR \"0 조八 평사\" — \"조만식\" 추정, 미확정]"
+ },
+ {
+  "id": "EX-history-20262M-p05-L200",
+  "title": "역사 16번 · p05",
+  "img": "../../corpus/_images/EX-history-20262M/p05.png",
+  "verdict": "ok",
+  "final": "④ '경향' 잡지를 발행하여 사회 계몽 활동을 전개하였다. [OCR \"경향\" — \"『동광\" 또는 \"『조선지광\" 오판 가능, 미확정 — 이미지 대조 요망]"
+ },
+ {
+  "id": "EX-history-20262M-p04-L147",
+  "title": "역사 11번 · p04",
+  "img": "../../corpus/_images/EX-history-20262M/p04.png",
+  "verdict": "fix",
+  "final": "ㄷ. (ㄴ) -국내 민족유일당 운동에 영향을 주었다"
+ },
+ {
+  "id": "EX-history-20262M-p04-L139",
+  "title": "역사 10번 · p04",
+  "img": "../../corpus/_images/EX-history-20262M/p04.png",
+  "verdict": "fix",
+  "final": "| (가) | (나) | (다) | (라) | (마) |\n을사조약 국권피탈 3.1운동 만주사변 일본의 진주만 기습 광복"
+ },
+ {
+  "id": "EX-history-20262M-p02-L51",
+  "title": "역사 3번 · p02",
+  "img": "../../corpus/_images/EX-history-20262M/p02.png",
+  "verdict": "fix",
+  "final": "3. 다음 그래프에 나타난 시기의 일제의 통치 정책으로 옳은 것만을 <보기>에서 모두 고른 것은? [3점]"
+ },
+ {
+  "id": "EX-history-20262M-p02-L49",
+  "title": "역사 2번 · p02",
+  "img": "../../corpus/_images/EX-history-20262M/p02.png",
+  "verdict": "fix",
+  "final": "·순사들의 장검이 동리 밖에 번쩍일 때마다 서당에서는 일대 소동이 일어나며 저마다 피난처를 찾노라고 괭이 만난쥐가 담구멍 찾듯 솰솰댄다. 장검을 찬 면서기, 구장, 군청 직원 같은 사람들이 수시로 서당을 습격하는 까닭이다.\n·인천부 내면 우각동 20통 3호에 사는 김영문 35세 된 자는 관헌의 주의에도 복종하지 않고 오전 9시경에도 자기 집문 앞과 그 부근을 청결하게 하지 않은 바 발각되어 엄중히 타이른 후 태형 10대에 처해졌다."
+ },
+ {
+  "id": "EX-history-20262M-p02-L39",
+  "title": "역사 1번 · p02",
+  "img": "../../corpus/_images/EX-history-20262M/p02.png",
+  "verdict": "fix",
+  "final": "① ㄱ, ㄴ ② ㄱ, ㄹ ③ ㄴ, ㄷ ④ ㄴ, ㄹ ⑤ ㄷ, ㄹ [OCR 파편 \"기 근 ㉭ L, c @ L, 근 ㉭\"에서 복원, 확정 아님 — 미확정]"
+ },
+ {
+  "id": "EX-history-20262M-p02-L33",
+  "title": "역사 1번 · p02",
+  "img": "../../corpus/_images/EX-history-20262M/p02.png",
+  "verdict": "fix",
+  "final": "[그래프: 쌀의 일본 이출량·생산량 꺾은선(1920~1930) — vision 판독불가, 이미지로 대체. OCR 수치 파편: Y축: 20,000 / 15,000 / 10,000 / 5,000 / 0 /\nX축: 1920 1922 1924 1926 1928(년) … 귀속 미확정]"
+ },
+ {
+  "id": "EX-korean-20262M-p11-L254",
+  "title": "국어(2중간) 29번 · p11",
+  "img": "../../corpus/_images/EX-korean-20262M/p11.png",
+  "verdict": "fix",
+  "final": "② '권 씨'는 '나'에게 자신의 정체를 드러내지 않을 수 있었기 때문에 권 씨는 '나'의 시혜적인 배려에 고마움을 느끼며 집을 떠났겠군"
+ },
+ {
+  "id": "EX-korean-20262M-p11-L244",
+  "title": "국어(2중간) 27번 · p11",
+  "img": "../../corpus/_images/EX-korean-20262M/p11.png",
+  "verdict": "fix",
+  "final": "④ '나'는 '권 씨'에게 적극적으로 물질적인 도움을 주려 했으나, '나'의 의도를 온전히 파악한 '권 씨'의 자격지심 때문에 소통이 차단되고 말았다."
+ },
+ {
+  "id": "EX-korean-20262M-p08-L198",
+  "title": "국어(2중간) 22번 · p08",
+  "img": "../../corpus/_images/EX-korean-20262M/p08.png",
+  "verdict": "fix",
+  "final": "③ (ㄷ) : 권씨는 상황의 절박함을 오 선생에게 강조하고 그를 설득하기 위해서 평소처럼 점잖지 못한 말을 뱉었다."
+ },
+ {
+  "id": "EX-korean-20262M-p08-L193",
+  "title": "국어(2중간) 21번 · p08",
+  "img": "../../corpus/_images/EX-korean-20262M/p08.png",
+  "verdict": "fix",
+  "final": "④ 사건의 전개와 장면의 흐름에 따라 서술자가 바뀌고 있으며 하나의 사건에 대한 서로 다른 관점을 다양하게 전달하는 효과가 나타난다."
+ },
+ {
+  "id": "EX-korean-20262M-p08-L192",
+  "title": "국어(2중간) 21번 · p08",
+  "img": "../../corpus/_images/EX-korean-20262M/p08.png",
+  "verdict": "fix",
+  "final": "③ 특정 인물에 대한 관찰자의 시선을 중심으로 서술하되, 관찰자의 내면 서술을 통해서 '나'의 위선에 대한 작가의 비판적 인식도 담아내고 있다."
+ },
+ {
+  "id": "EX-korean-20262M-p06-L171",
+  "title": "국어(2중간) 18번 · p06",
+  "img": "../../corpus/_images/EX-korean-20262M/p06.png",
+  "verdict": "fix",
+  "final": "① 화자가 거미를 '엄마와 누나나 형'이 있는 존재로 인식하는 것은 거미를 우리 민족의 모습으로 의인화 한 것이다.\n② 1연에서 '아모 생각 없이' 거미를 버린 행위는, 거미에 대해 별다른 의미를 부여하지 않은 화자의 인식을 보여준다.\n③ 3연의 '문밖'은 '재회의 가능성'을 지닌 공간으로 화자의 연민이 투영된 공간이다.\n④ 연이 진행될수록 행의 길이가 길어지는 것은 거미 가족에 대한 화자의 슬픔과 안타까움이 점차 깊어지고 있음을 유기적으로 표현하고 있다\n⑤ '쉬이 만나기나 했으면 좋으련만'에 담긴 염원은 거미 가족의 비극적 처지에 대한 동정을 바탕으로 무기력한 자신에 대한 성찰과 부당한 현실에 대한 비판적 저항을 드러낸 것으로 볼 수 있다."
+ },
+ {
+  "id": "EX-korean-20262M-p06-L168",
+  "title": "국어(2중간) 17번 · p06",
+  "img": "../../corpus/_images/EX-korean-20262M/p06.png",
+  "verdict": "fix",
+  "final": "① 화자가 거미 가족을 차례로 문밖에 내버리는 행위는 감정에 흔들리지 않고 현실의 이치를 따르려는 화자의 단호함을 드러낸다.\n② 제목 '수라'는 삶의 가혹한 고통을 불교적 인과응보의 결과로 수용하고, 이를 통해 세속의 비극에서 벗어나 종교적으로 해탈하고자 하는 화자의 체념적 태도를 드러낸 것이겠군\n③ 제목 '수라'는 일제 강점기 수탈로 인해 가족 공동체가 파괴되고 이산의 아픔을 겪는 가혹한 현실을 참혹한 '수라'로 빗대어 형상화한 것이겠군.\n④ 제목이 '아수라'에서 온 말임을 고려할 때, 화자는 거미 가족이 헤어지는 혼란스러운 상황을 통해 인간 세계의 무질서를 드러내면서도 그 혼란으로부터 일정한 거리를 유지한 채 관조적인 자세를 취하고 있다.\n⑤ 화자가 새끼 거미까지 마저 문밖으로 내보내는 것은 만주와 연해주로 뿔뿔이 흩어져 다시는 만날 수 없었던 우리 민족의 비극적 현실을 압축하여 이산가족의 재회가 근본적으로 불가능함을 암시하고 있다."
+ },
+ {
+  "id": "EX-korean-20262M-p06-L165",
+  "title": "국어(2중간) 16번 · p06",
+  "img": "../../corpus/_images/EX-korean-20262M/p06.png",
+  "verdict": "fix",
+  "final": "⑤ 3연의 '문밖'은 화자가 거미를 보호하기 위해 마련한 안식처로, 따스한 평화가 유지되는 공간이다. [OCR \"3연의 문법\" — 원문 확정 불가, 미확정]"
+ },
+ {
+  "id": "EX-korean-20262M-p06-L163",
+  "title": "국어(2중간) 16번 · p06",
+  "img": "../../corpus/_images/EX-korean-20262M/p06.png",
+  "verdict": "fix",
+  "final": "③ '울고불고할 이 작은 것'은 화자의 배려를 거부하는 거미의 공격적인 본성을 부각한다."
+ },
+ {
+  "id": "EX-korean-20262M-p04-L81",
+  "title": "국어(2중간) 8번 · p04",
+  "img": "../../corpus/_images/EX-korean-20262M/p04.png",
+  "verdict": "fix",
+  "final": "⑤ 유교 경전의 핵심 사상을 핵심 사상을 자연스럽게 번역하여 보급함으로써, 당대 사대부 문학의 사상적 기반을 서민층으로 확대했기 때문이다."
+ },
+ {
+  "id": "EX-korean-20262M-p04-L79",
+  "title": "국어(2중간) 8번 · p04",
+  "img": "../../corpus/_images/EX-korean-20262M/p04.png",
+  "verdict": "fix",
+  "final": "③ 향가의 표기 방식을 발전적으로 계승하여 국어의 소리와 의미를 완벽하게 일치시키는 언어적 유희를 당대 최고 수준으로 끌어 올렸기 때문이다."
+ },
+ {
+  "id": "EX-korean-20262M-p04-L78",
+  "title": "국어(2중간) 8번 · p04",
+  "img": "../../corpus/_images/EX-korean-20262M/p04.png",
+  "verdict": "fix",
+  "final": "② 백성들의 비참한 현실을 고발하는 사회 비판적 메시지를 직설적인 우리말로 담아내어 민중 문학이 나아갈 방향을 제시했기 때문이다.… [OCR \"「남아니1어\", 원문 확정 불가, 미확정]"
+ },
+ {
+  "id": "EX-korean-20261F-p12-L377",
+  "title": "국어(1기말) 단답형6 · p12",
+  "img": "../../corpus/_images/EX-korean-20261F/p12.png",
+  "verdict": "fix",
+  "final": "토론의 주체를 논제라고 한다. 사실의 진위를 다루는 논제는 사실 논제, 가치관의 차이를 따지는 논제는 가치 논제, 어떤 문제를 해결하는 방안이나 구체적인 실행 방안을 다룬 논제는 ( )논제라고 한다."
+ },
+ {
+  "id": "EX-korean-20261F-p12-L372",
+  "title": "국어(1기말) 30번 · p12",
+  "img": "../../corpus/_images/EX-korean-20261F/p12.png",
+  "verdict": "fix",
+  "final": "③ 윗글의 ㉢는 '어떤 성격이나 상태를 이루다'라는 뜻인 반면, <보기>의 ㉢은 '다른 상태나 물질로 변화하다'라는 뜻이므로 두 단어의 문맥적 의미는 구별되는 군"
+ },
+ {
+  "id": "EX-korean-20261F-p12-L370",
+  "title": "국어(1기말) 30번 · p12",
+  "img": "../../corpus/_images/EX-korean-20261F/p12.png",
+  "verdict": "fix",
+  "final": "① 윗글의 (A)는 어떤 기준에 따라 대상의 가치나 규모를 '평가하거나 고려하다'라는 추상적 의미인 반면 <보기>의 (ㄱ)은 눈으로 대상을 인식하는 시각적 행위이므로 두 단어의 문맥적 의미가 일치한다고 볼 수 없군"
+ },
+ {
+  "id": "EX-korean-20261F-p12-L369",
+  "title": "국어(1기말) 30번 · p12",
+  "img": "../../corpus/_images/EX-korean-20261F/p12.png",
+  "verdict": "fix",
+  "final": "○ 상대 팀 관중들도 우리 선수들에게 (ㅁ)우호적인 박수를 보내주었다."
+ },
+ {
+  "id": "EX-korean-20261F-p12-L368",
+  "title": "국어(1기말) 30번 · p12",
+  "img": "../../corpus/_images/EX-korean-20261F/p12.png",
+  "verdict": "fix",
+  "final": "○ 새로운 결제 시스템이 시장에 성공적으로 (ㄹ)wjdckrgkdu sjffl Tmdlrh dlTek."
+ },
+ {
+  "id": "EX-korean-20261F-p12-L350",
+  "title": "국어(1기말) 27번 · p12",
+  "img": "../../corpus/_images/EX-korean-20261F/p12.png",
+  "verdict": "fix",
+  "final": "⑤ '찬성 2'는 '반대 2'의 입론 중간에 통역 인력 부족 문제를 지적하며 '반대 2'의 발언을 가로채고 즉각적인 입론을 시도했으나, 사회자로부터 토론 규칙을 지키지 않은 점에 대해 지적 받았따."
+ },
+ {
+  "id": "EX-korean-20261F-p12-L349",
+  "title": "국어(1기말) 27번 · p12",
+  "img": "../../corpus/_images/EX-korean-20261F/p12.png",
+  "verdict": "fix",
+  "final": "④ '반대 1'은 '찬성 2'의 입론이 끝난 직후 진행된 반대 신문에서, '찬성2'가 제시한 '아프가니스탄 특별 기여자'의 사례가 지닌 특수성을 지적하며 찬성 측이 일반화의 오류를 범하고 있음을 짚어내고 있다."
+ },
+ {
+  "id": "EX-korean-20261F-p08-L308",
+  "title": "국어(1기말) 23번 · p08",
+  "img": "../../corpus/_images/EX-korean-20261F/p08.png",
+  "verdict": "fix",
+  "final": "① 머○○가 파산 위기속에서도 로켓 개발을 포기하지않은 것은 목표를 달성하도록 그를 끊임없이 밀어주는 힘, 즉 기술적 난제를 해결해 화성에 가고자 하는 강력한 '동기'가 작용했기 때문이겠군\n② 머○○가 주변의 비난과 같은 외적인 영향을 극복하고 기술적 난제를 풀어가는 과정에 집중할 수 있었던 것은, 삶을 스스로 선택하고 결정하는 자율적인 삶을 추구한 덕분이겠군.\n\n③ 머○○에게 인생에서 가장 큰 만족감을 주는 것은 다른 이들로부터의 인정이나 회사의 폭발적인 성장과 같은 결과보다는, 당장 해결해야 할 로켓 엔진의 문제에 집중하는 과정이겠군.\n\n④ 머○○가 수많은 실패를 겪으면서도 연구를 지속한 태도는, 단기적 성과급을 위해 어려운 과제를 기피하고 쉬운 업무만 수행하려는 성과급 중심 조직의 구성원들과는 대조적인 동기 체계를 가지고 있음을 보여주는군.\n\n⑤ 머○○가 화성 탐사라는 목표를 달성하기 위해 주변의 비난을 감수하며 고군분투한 것은, 더 큰 목표를 달성했을 때 얻게 될 명예나 대중의 찬사와 같은 '외적 보상'을 극대화하기 위해 내재 동기를 수단으로 활용한 사례라고 볼 수 있겠군.\n"
+ },
+ {
+  "id": "EX-korean-20261F-p06-L257",
+  "title": "국어(1기말) 18번 · p06",
+  "img": "../../corpus/_images/EX-korean-20261F/p06.png",
+  "verdict": "ok",
+  "final": "② ㉡은 피동문의 서술어이며, ㉠과 서술어 자릿수가 서로 다르다. … [OCR 파편, 미확정]"
+ },
+ {
+  "id": "EX-korean-20261F-p06-L256",
+  "title": "국어(1기말) 18번 · p06",
+  "img": "../../corpus/_images/EX-korean-20261F/p06.png",
+  "verdict": "fix",
+  "final": "① ㉠은 피동문의 서술어이며 (ㄹ)과 서술어 자릿수가 서로 같다"
+ },
+ {
+  "id": "EX-korean-20261F-p04-L154",
+  "title": "국어(1기말) 10번 · p04",
+  "img": "../../corpus/_images/EX-korean-20261F/p04.png",
+  "verdict": "fix",
+  "final": "① 가, 나 ② 가, 라 ③ 나, 다 ④ 다, 라 ⑤ 가, 다, 라"
+ },
+ {
+  "id": "EX-korean-20261F-p02-L71",
+  "title": "국어(1기말) 4번 · p02",
+  "img": "../../corpus/_images/EX-korean-20261F/p02.png",
+  "verdict": "fix",
+  "final": "⑤ '얇게'는 어간의 겹받침 'ㄺ'이 자음 앞이므로 원칙에 따라 [ㄹ]로 발음되어 [얄께]가 되겠군."
+ },
+ {
+  "id": "EX-korean-20261F-p02-L57",
+  "title": "국어(1기말) 3번 · p02",
+  "img": "../../corpus/_images/EX-korean-20261F/p02.png",
+  "verdict": "fix",
+  "final": "③ 닦다[닥따]: 겹받침 'ㄲ' 중 'ㄱ'하나가 없어진 탈락이 일어났고 음운 개수에 변화가 있군"
+ },
+ {
+  "id": "EX-korean-20261F-p02-L47",
+  "title": "국어(1기말) 1번 · p02",
+  "img": "../../corpus/_images/EX-korean-20261F/p02.png",
+  "verdict": "fix",
+  "final": "⑤ '닫히다[다치다]'는 'ㄷ'과 'ㅎ'이 만나 'ㅊ'으로 합쳐졌으므로 (ㄱ)과 (ㄹ)이 동시에 일어난 것에 해당하군"
+ },
+ {
+  "id": "EX-english-20262M-p10-L200",
+  "title": "영어 19번 · p10",
+  "img": "../../corpus/_images/EX-english-20262M/p10.png",
+  "verdict": "fix",
+  "final": "②에 ○표 추정"
+ },
+ {
+  "id": "EX-english-20262M-p08-L171",
+  "title": "영어 16번 · p08",
+  "img": "../../corpus/_images/EX-english-20262M/p08.png",
+  "verdict": "fix",
+  "final": "\"ⓐ: / ⓑ: / ⓒ: / ⓓ: / ⓔ:\""
+ },
+ {
+  "id": "EX-english-20262M-p06-L136",
+  "title": "영어 10번 · p06",
+  "img": "../../corpus/_images/EX-english-20262M/p06.png",
+  "verdict": "fix",
+  "final": "(나) ① reduce the extent of division of labor / ② reduce the extent of division of labor / ③ increase the extent of division of labor / ④ increase the extent of division labor / ⑤ reduce the extent of division of labor"
+ },
+ {
+  "id": "EX-english-20262M-p04-L79",
+  "title": "영어 (문항번호 미상) · p04",
+  "img": "../../corpus/_images/EX-english-20262M/p04.png",
+  "verdict": "fix",
+  "final": "[5-7] 다음 글을 읽고, 물음에 답하시오."
+ },
+ {
+  "id": "EX-science-20262M-p08-L298",
+  "title": "과학 단답형4 · p08",
+  "img": "../../corpus/_images/EX-science-20262M/p08.png",
+  "verdict": "fix",
+  "final": "최초로 광합성을 하는 생물(남세균) 출현 / ( ㉠ )동물군과 같은 다세포 생물 출현"
+ },
+ {
+  "id": "EX-science-20262M-p08-L281",
+  "title": "과학 단답형1 · p08",
+  "img": "../../corpus/_images/EX-science-20262M/p08.png",
+  "verdict": "fix",
+  "final": "손난로를 흔들면 손난로 속에 있는 (ㄹ) 철가루가 산소와 반응하면서 손난로가 따뜻해진다."
+ },
+ {
+  "id": "EX-science-20262M-p06-L248",
+  "title": "과학 18번 · p06",
+  "img": "../../corpus/_images/EX-science-20262M/p06.png",
+  "verdict": "fix",
+  "final": "ㄱ. 개체군 A를 구성하는 개체가 개체군 B도 구성할 수 있다"
+ },
+ {
+  "id": "EX-science-20262M-p06-L233",
+  "title": "과학 16번 · p06",
+  "img": "../../corpus/_images/EX-science-20262M/p06.png",
+  "verdict": "fix",
+  "final": "<자료>\n* 인공지능 A는 두 문항의 관계에 따라 결과값을 출력하는 인공지능이다[cite: 3].\n* 인공지능 A는 두 문항 모두가 맞을 때만 1을 출력하며, 둘 중 하나라도 맞지 않는 경우 0을 출력한다[cite: 3].\n\n<탐구 과정>\n* 인공지능 A를 활용하여 생물다양성의 감소 원인과 보전에 대한 문제 풀이를 진행하였다[cite: 3].\n\n<문제 1~3>\n* 문제 1. 삼림의 벌채로 인해 생물다양성이 증가한다. (X)[cite: 3]\n* 문제 2. 학급에서 페트병 뚜껑을 분리수거하는 활동은 개인적 수준에서의 노력이다. (O)[cite: 3]\n* 문제 3. 본 협약은 이주성 야생동물을 보호하기 위한 협약이다. (O)[cite: 3]\n\n<탐구 결과>\n* 표는 인공지능 A의 출력값을 정리한 것이다. ㉠~㉢은 문제 1~문제 3을 순서 없이 나타낸 것이다. 총합은 인공지능 A의 출력값을 모두 더한 값이다[cite: 3].\n\n| 입력한 문제 번호 | 인공지능 A의 출력값 |\n| :---: | :---: |\n| ㉠, ㉡ | 0 |\n| ㉠, ㉢ | 1 |\n| ㉡, ㉢ | (a) |\n| 총합 | (b) |"
+ },
+ {
+  "id": "EX-science-20262M-p06-L232",
+  "title": "과학 16번 · p06",
+  "img": "../../corpus/_images/EX-science-20262M/p06.png",
+  "verdict": "fix",
+  "final": "ㄴ. 문제 2가 (ㄱ)이면, 문제 3은 (ㄷ)이다."
+ },
+ {
+  "id": "EX-science-20262M-p06-L223",
+  "title": "과학 16번 · p06",
+  "img": "../../corpus/_images/EX-science-20262M/p06.png",
+  "verdict": "fix",
+  "final": "16. 다음은 인공지능 A의 문제 풀이에 대한 설명이다. [3.9점]"
+ },
+ {
+  "id": "EX-science-20262M-p05-L209",
+  "title": "과학 15번 · p05",
+  "img": "../../corpus/_images/EX-science-20262M/p05.png",
+  "verdict": "fix",
+  "final": "| 구분 | A | B | C | D | E |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| I | 0 | ㉠ | 19 | 21 | 56 |\n| II | 0 | 24 | ㉡ | 0 | 0 |\n| III | 19 | 21 | 23 | 25 | ㉢ |\n[md파일 양식으로 표로 만듬]"
+ },
+ {
+  "id": "EX-science-20262M-p02-L62",
+  "title": "과학 4번 · p02",
+  "img": "../../corpus/_images/EX-science-20262M/p02.png",
+  "verdict": "fix",
+  "final": "| 실험 과정 | (나) | A | B | C |\n| :--- | :---: | :---: | :---: | :---: |\n| **유도 전류의 세기** | I | 2I | I | 2I |\n| **유도 전류의 방향** | a | a | b | ㉠ |\n\n[md파일 양식으로 표로 만듬]"
+ },
+ {
+  "id": "EX-history-20262M-p07-L269",
+  "title": "역사 21번 · p07",
+  "img": "../../corpus/_images/EX-history-20262M/p07.png",
+  "verdict": "fix",
+  "final": "④ ⑤에 ○표 추정"
+ },
+ {
+  "id": "EX-history-20262M-p06-L216",
+  "title": "역사 17번 · p06",
+  "img": "../../corpus/_images/EX-history-20262M/p06.png",
+  "verdict": "fix",
+  "final": "① 조선 형평사가 주도하였다."
+ },
+ {
+  "id": "EX-history-20262M-p05-L203",
+  "title": "역사 16번 · p05",
+  "img": "../../corpus/_images/EX-history-20262M/p05.png",
+  "verdict": "fix",
+  "final": "④ '경향' 잡지를 발행하여 사회 계몽 활동을 전개하였다."
+ },
+ {
+  "id": "EX-history-20262M-p02-L40",
+  "title": "역사 1번 · p02",
+  "img": "../../corpus/_images/EX-history-20262M/p02.png",
+  "verdict": "fix",
+  "final": "① ㄱ, ㄴ ② ㄱ, ㄹ ③ ㄴ, ㄷ ④ ㄴ, ㄹ ⑤ ㄷ, ㄹ"
+ },
+ {
+  "id": "EX-history-20262M-p02-L34",
+  "title": "역사 1번 · p02",
+  "img": "../../corpus/_images/EX-history-20262M/p02.png",
+  "verdict": "fix",
+  "final": "X축: 1920 1922 1924 1926 1928(년)"
+ }
+]

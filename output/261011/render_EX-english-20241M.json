@@ -1,0 +1,104 @@
+{
+ "source": "C:\\dev\\study\\origin_data\\2024_1학기_1학년_중간\\2024_1학기_중간_1학년_영어_고사원안.hwp",
+ "page_count": 12,
+ "dpi": 160,
+ "tool": "HWP CreatePageImage + Pillow PNG",
+ "pages": [
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20241M/p01.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "b93f99d1089017927c1faa2d26baf7edc9c4c0a295080b506efb90d6638f1974"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20241M/p02.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "237980e4d3fbfb8d915921a48a382f0edfcf8f3e7cd9877e21408b350df7543b"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20241M/p03.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "f4f558cf160f290b0ea558ca95fcacb471e1d5ca3baa71b06f47d30733099a38"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20241M/p04.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "172f6c139abb324fbd35e795a3bdcf6446d5b60578b9580eab69bfc953a98e5b"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20241M/p05.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "9eccd54debb742e488d021a2261f8373cb3d98caeadb01b2f20c20f0f1bb5d6c"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20241M/p06.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "ac6ac30858980ff787c198856033fc7c11357f550be7bf573cbf6fdeddeae96c"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20241M/p07.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "7fa3bb858e5e220b3241b55a1aaf894c094e48ecb8ffa7cde39ab6cd953043fc"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20241M/p08.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "5192241bdfe290a18ab66fc8ba87e5f596a47d0416478eb1c445b31e3d4f038a"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20241M/p09.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "3249027fddbf7ae4b6a68347001ae423fc4778a4859cf047682208e9065c088c"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20241M/p10.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "d7ae91776b519c951fa3910287dccb48c9c66702dabf018705f08a349031380b"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20241M/p11.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "ff1b396842adb4f1d5ff81654a993c4676fcea0bf51337ef08d5d9340bf03ab9"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20241M/p12.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "d3a2e74e97f919b0fe4bf357f658669f786071f7c433d888dd7c9137ff173316"
+  }
+ ]
+}

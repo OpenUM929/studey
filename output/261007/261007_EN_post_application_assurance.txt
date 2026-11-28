@@ -1,0 +1,15 @@
+FAIL analysis/wip/260910_astra_fallback_policy_proposal.md: status 'pending' outside ['blocked', 'done', 'in-progress']
+FAIL analysis/wip/260910_astra_fallback_policy_proposal.md: no NEXT: line — cannot be resumed
+FAIL analysis/wip/260910_info_astra_pilot_questions.md: no status: field (CLAUDE.md 규격 ②)
+FAIL analysis/wip/260910_info_astra_pilot_questions.md: no NEXT: line — cannot be resumed
+FAIL analysis/wip/mainloop_260907_info_onboarding.md: status 'active' outside ['blocked', 'done', 'in-progress']
+FAIL analysis/wip/RESUME.md: no status: field (CLAUDE.md 규격 ②)
+FAIL analysis/wip/RESUME.md: no NEXT: line — cannot be resumed
+FAIL analysis/wip/type-proposer_261006_info_type_analysis.md: no status: field (CLAUDE.md 규격 ②)
+FAIL analysis/wip/type-proposer_261006_info_type_analysis.md: no NEXT: line — cannot be resumed
+FAIL analysis/wip/type-proposer_261006_science_2M.md: status 'DONE' outside ['blocked', 'done', 'in-progress']
+FAIL analysis/wip/type-proposer_261006_science_2M.md: no NEXT: line — cannot be resumed
+FAIL ruler gate: regen_rubric_values.py exit=1 (expected 0)
+FAIL ruler gate: detector did not prove its own detection power (원칙 12-d)
+FAIL ruler gate: ruler is stale -- ?
+assurance-contract: 14 failure(s)

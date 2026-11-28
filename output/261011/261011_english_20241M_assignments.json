@@ -1,0 +1,482 @@
+[
+ {
+  "id": "선택1",
+  "score": 2.5,
+  "lines": [
+   59,
+   63
+  ],
+  "page": "p02.png",
+  "type": "T-08",
+  "given": "경영·공학 전공 비교 글 + 삽입문 「But these disciplines also provide … graduate school」",
+  "action": "문장 삽입",
+  "solution": "취업 → But 대학원 기반 → MBA 예시 앞 ①",
+  "trap": "대학원 예시(②③) 뒤에 넣음",
+  "answer": "①"
+ },
+ {
+  "id": "서답1",
+  "score": 5,
+  "lines": [
+   64,
+   72
+  ],
+  "page": "p02.png",
+  "type": "W-03",
+  "given": "전공 선택 도입 글 + <답안> 요약 빈칸 (A)(B)",
+  "action": "본문 단어 변형 없이 찾아 쓰기",
+  "solution": "(A) popularity (B) practical (공식 키)",
+  "trap": "(B)에 concrete(부분 점수 1점)",
+  "answer": "(A) popularity (B) practical"
+ },
+ {
+  "id": "선택2",
+  "score": 2.5,
+  "lines": [
+   73,
+   80
+  ],
+  "page": "p02.png",
+  "type": "T-01",
+  "given": "[2-3] 전공별 성비·STEM 여성 과소대표 원인",
+  "action": "제목",
+  "solution": "성별 전공 선호 격차와 이유 → ②",
+  "trap": "공통점(③)·노력(④) 과장",
+  "answer": "②"
+ },
+ {
+  "id": "선택3",
+  "score": 2.9,
+  "lines": [
+   81,
+   86
+  ],
+  "page": "p02.png",
+  "type": "T-02",
+  "given": "[2-3] 같은 지문",
+  "action": "일치",
+  "solution": "공학 남성 최다·생물 여성 최다 → ④",
+  "trap": "경영 여성 비율을 다른 전공과 비슷하다고(①), 14%를 10% 미만으로(③)",
+  "answer": "④"
+ },
+ {
+  "id": "선택4",
+  "score": 2.9,
+  "lines": [
+   87,
+   94
+  ],
+  "page": "p03.png",
+  "type": "T-02",
+  "given": "[4, 서2] 동종요법 옹호 글",
+  "action": "불일치",
+  "solution": "필자는 오래 살아남은 관행을 근거로 반박 → 「살아남지 못했다」 ⑤",
+  "trap": "수치(400명)·시제 세부",
+  "answer": "⑤"
+ },
+ {
+  "id": "서답2",
+  "score": 4,
+  "lines": [
+   95,
+   102
+  ],
+  "page": "p03.png",
+  "type": "W-01",
+  "given": "같은 지문 밑줄 「Belief is just as powerful」 + <답안> 빈칸",
+  "action": "(A) 한 단어 (B) 의문사절 활용(문법 필수) 영작",
+  "solution": "(A) homeopathy (B) how it works (작성자 모범답 — 키 미공개)",
+  "trap": "(B)를 명사구로 써서 의문사절 조건 위반",
+  "answer": "(A) homeopathy (B) how it works"
+ },
+ {
+  "id": "선택5",
+  "score": 2.5,
+  "lines": [
+   103,
+   109
+  ],
+  "page": "p03.png",
+  "type": "T-07",
+  "given": "민간 의료 국가의 보험",
+  "action": "순서 배열",
+  "solution": "C(그러나 모두 감당 못함·지원) → A(그런 안전망 없는 나라) → B(단점·장점) → ④",
+  "trap": "(A)의 such safety net 지시 대상",
+  "answer": "④"
+ },
+ {
+  "id": "선택6",
+  "score": 3.2,
+  "lines": [
+   110,
+   116
+  ],
+  "page": "p04.png",
+  "type": "T-02",
+  "given": "원격·대면 교육 비교",
+  "action": "불일치(환언 긴 선지)",
+  "solution": "기술이 대면 수업의 주된 소통 수단이라는 ③은 본문(에세이 작성용 컴퓨터) 반대",
+  "trap": "200년·20년 수치 환언(①②) 의심",
+  "answer": "③"
+ },
+ {
+  "id": "서답3",
+  "score": 6,
+  "lines": [
+   117,
+   130
+  ],
+  "page": "p04.png",
+  "type": "W-01",
+  "given": "[A] 교사 역할 글 + [B] 학생·저자 대화 빈칸",
+  "action": "제시어 전부 + It~that 강조구문 + 16단어 이내 조언 영작",
+  "solution": "It is the student with the choice that should weigh the benefits and drawbacks of each approach. (작성자 모범답)",
+  "trap": "강조 대상과 that절 동사 수일치·단어 수 초과",
+  "answer": "It is the student with the choice that should weigh the benefits and drawbacks of each approach."
+ },
+ {
+  "id": "선택7",
+  "score": 3.2,
+  "lines": [
+   131,
+   144
+  ],
+  "page": "p05.png",
+  "type": "T-12",
+  "given": "[A] 무상 공공의료 모델 + [B] 찬반 대화",
+  "action": "불일치",
+  "solution": "비용 증가로 재정 부담 「또는 질 하락」 → 질 유지 ④가 불일치",
+  "trap": "[B] 인물 입장 추론(⑤) 참 판단",
+  "answer": "④"
+ },
+ {
+  "id": "선택8",
+  "score": 3.4,
+  "lines": [
+   145,
+   158
+  ],
+  "page": "p05.png",
+  "type": "T-12",
+  "given": "[A] 공공·민간 혼합(This system) + [B] 독일·콩고 사례",
+  "action": "밑줄 대상 설명 중 틀린 것",
+  "solution": "콩고는 의사 접근 불가 사례 → 둘 다 예시라는 ⑤ 거짓",
+  "trap": "독일만 예시임을 놓침",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택9",
+  "score": 2.5,
+  "lines": [
+   159,
+   165
+  ],
+  "page": "p06.png",
+  "type": "T-01",
+  "given": "가로수 생존과 지하 요인",
+  "action": "제목",
+  "solution": "토양·물·하수관 = 지표 아래 요소 → ④",
+  "trap": "물만(③)·숲 나무(⑤) 소재 연상",
+  "answer": "④"
+ },
+ {
+  "id": "선택10",
+  "score": 2.7,
+  "lines": [
+   166,
+   172
+  ],
+  "page": "p06.png",
+  "type": "T-01",
+  "given": "의식·잠재의식과 감정",
+  "action": "제목",
+  "solution": "반응 기억은 잠재의식이 보관 → ⑤",
+  "trap": "긍정적 사고(③) 일반론",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택11",
+  "score": 2.7,
+  "lines": [
+   173,
+   180
+  ],
+  "page": "p06.png",
+  "type": "T-03",
+  "given": "가십 심리 — 밑줄 「as unrevealed information it remains socially inactive」",
+  "action": "밑줄 함축",
+  "solution": "드러내지 않으면 사회적 가치 없음 → ①",
+  "trap": "공유해도 영향 없음(③) 반대 진술",
+  "answer": "①"
+ },
+ {
+  "id": "선택12",
+  "score": 2.6,
+  "lines": [
+   181,
+   187
+  ],
+  "page": "p07.png",
+  "type": "T-03",
+  "given": "가상 세계와 신화 — 밑줄 「that threshold is reached」",
+  "action": "밑줄 함축",
+  "solution": "믿는 사람이 사회 규모로 충분히 늘면 → ③",
+  "trap": "역사적 증거(①) 연상",
+  "answer": "③"
+ },
+ {
+  "id": "선택13",
+  "score": 2.4,
+  "lines": [
+   188,
+   189
+  ],
+  "page": "p07.png",
+  "type": "T-04",
+  "given": "2019 타깃 광고 설문 서술",
+  "action": "어법 오류",
+  "solution": "주어 the gap … were → was ④",
+  "trap": "③ that(=the percentage) 대명사",
+  "answer": "④"
+ },
+ {
+  "id": "선택14",
+  "score": 2.4,
+  "lines": [
+   190,
+   191
+  ],
+  "page": "p07.png",
+  "type": "T-04",
+  "given": "북미 음식 문화 상실",
+  "action": "어법 오류",
+  "solution": "동격 evidence which → that ⑤",
+  "trap": "① not only 도치 have, ③ 관계사 what",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택15",
+  "score": 2.5,
+  "lines": [
+   192,
+   201
+  ],
+  "page": "p07.png",
+  "type": "T-05",
+  "given": "선택적 노출 개념",
+  "action": "(A)(B)(C) 어휘 짝",
+  "solution": "Selective / few / easily → ②",
+  "trap": "과거 뉴스원 수(B) 대비 오판",
+  "answer": "②"
+ },
+ {
+  "id": "선택16",
+  "score": 3.1,
+  "lines": [
+   202,
+   203
+  ],
+  "page": "p08.png",
+  "type": "T-05",
+  "given": "원격 교육 역사·현재",
+  "action": "밑줄 낱말 부적절",
+  "solution": "사회 변화가 계속 교육 수요를 「촉진」 — suspended(중단)는 반대 → ④",
+  "trap": "② inadequate(정치 불안이 만든 부족한 기회) 반전 의심",
+  "answer": "④"
+ },
+ {
+  "id": "선택17",
+  "score": 2.5,
+  "lines": [
+   204,
+   205
+  ],
+  "page": "p08.png",
+  "type": "T-05",
+  "given": "닷컴 광고 교환 회계",
+  "action": "밑줄 낱말 부적절",
+  "solution": "수익 인식 기준에 맞지 않아 「중단」되었어야 → sustained ⑤",
+  "trap": "scarcely(④) 부정어 함정",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택18",
+  "score": 2.3,
+  "lines": [
+   206,
+   210
+  ],
+  "page": "p08.png",
+  "type": "T-06",
+  "given": "관리자의 피드백 — 성격 대신 행동",
+  "action": "빈칸(동명사 한 단어)",
+  "solution": "instead suggest more acceptable ways of ___ → performing ①",
+  "trap": "개인화(④) 연상",
+  "answer": "①"
+ },
+ {
+  "id": "선택19",
+  "score": 2.5,
+  "lines": [
+   211,
+   217
+  ],
+  "page": "p09.png",
+  "type": "T-06",
+  "given": "수면 중 지각 단절",
+  "action": "빈칸(특성 서술)",
+  "solution": "자극에 반응하지 않음 → ②",
+  "trap": "정반대 ③",
+  "answer": "②"
+ },
+ {
+  "id": "선택20",
+  "score": 3.1,
+  "lines": [
+   218,
+   225
+  ],
+  "page": "p09.png",
+  "type": "T-06",
+  "given": "진료 지침의 한계",
+  "action": "빈칸(지침의 성격)",
+  "solution": "전문가가 연구를 선별 → 편향·주관 판단 포함 ②",
+  "trap": "부작용(⑤) 세부 연상",
+  "answer": "②"
+ },
+ {
+  "id": "선택21",
+  "score": 2.4,
+  "lines": [
+   226,
+   227
+  ],
+  "page": "p10.png",
+  "type": "T-09",
+  "given": "리더십 — 평범한 출발",
+  "action": "무관 문장",
+  "solution": "교육 리더의 일상 업무 ③ 이탈",
+  "trap": "같은 leader 소재",
+  "answer": "③"
+ },
+ {
+  "id": "선택22",
+  "score": 2.5,
+  "lines": [
+   228,
+   229
+  ],
+  "page": "p10.png",
+  "type": "T-09",
+  "given": "정보 비대칭 — 판매자 정보 은닉",
+  "action": "무관 문장",
+  "solution": "제조사의 품질 조정 ② 이탈",
+  "trap": "중고차 소재 연속",
+  "answer": "②"
+ },
+ {
+  "id": "선택23",
+  "score": 2.5,
+  "lines": [
+   230,
+   238
+  ],
+  "page": "p10.png",
+  "type": "T-07",
+  "given": "농업의 정의",
+  "action": "순서 배열",
+  "solution": "A(오래된 활동) → C(오늘날·도전) → B(지속 가능 해법) → ①",
+  "trap": "(C) However의 위치",
+  "answer": "①"
+ },
+ {
+  "id": "선택24",
+  "score": 2.5,
+  "lines": [
+   239,
+   247
+  ],
+  "page": "p10.png",
+  "type": "T-07",
+  "given": "극한 환경 개념의 상대성",
+  "action": "순서 배열",
+  "solution": "C(우리에게만 극한·선인장) → B(Nor 펭귄) → A(Rather 생물 관점) → ⑤",
+  "trap": "Nor·Rather 연결어 순서",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택25",
+  "score": 2.5,
+  "lines": [
+   248,
+   260
+  ],
+  "page": "p11.png",
+  "type": "T-10",
+  "given": "이야기 몰입과 불신의 유예",
+  "action": "요약 (A)(B)",
+  "solution": "engaged / identify → ⑤",
+  "trap": "immersed/overlook(③) 방향 반전",
+  "answer": "⑤"
+ },
+ {
+  "id": "선택26",
+  "score": 3.2,
+  "lines": [
+   261,
+   274
+  ],
+  "page": "p11.png",
+  "type": "T-10",
+  "given": "과학의 다중 가설",
+  "action": "요약 (A)(B)",
+  "solution": "various / dispute → ②",
+  "trap": "few(⑤) 반대",
+  "answer": "②"
+ },
+ {
+  "id": "서답4",
+  "score": 5,
+  "lines": [
+   275,
+   282
+  ],
+  "page": "p12.png",
+  "type": "W-02",
+  "given": "<phrases> 목록 + 5문장 빈칸",
+  "action": "어형 변화 빈칸",
+  "solution": "thanks to / figure out / in advance / look forward / aptitude (공식 키, (d) am looking forward 인정)",
+  "trap": "시제·형태 변화 누락",
+  "answer": "thanks to / figure out / in advance / look forward / aptitude"
+ },
+ {
+  "id": "서답5",
+  "score": 5,
+  "lines": [
+   283,
+   295
+  ],
+  "page": "p12.png",
+  "type": "W-03",
+  "given": "Wings and Motors 동아리 광고 + 질문 [A]",
+  "action": "영어 질문에 완전한 문장으로 답",
+  "solution": "They take part in an annual airplane and car race. (작성자 모범답)",
+  "trap": "광고 문구 그대로 「Fly high」 인용",
+  "answer": "They take part in an annual airplane and car race."
+ },
+ {
+  "id": "서답6",
+  "score": 5,
+  "lines": [
+   296,
+   309
+  ],
+  "page": "p12.png",
+  "type": "W-03",
+  "given": "Burning Fire 동아리 광고 + 질문 [B]",
+  "action": "영어 질문에 완전한 문장으로 답",
+  "solution": "Anyone who can sing or play an instrument can apply. (작성자 모범답)",
+  "trap": "활동 시간(after school)으로 답함",
+  "answer": "Anyone who can sing or play an instrument can apply."
+ }
+]

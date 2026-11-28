@@ -1,0 +1,19 @@
+id: EX-info-20262M
+title: "1학년2학기_중간_정보.pdf (2026학년도 2학기 정보과 중간고사 문제지, 상산고등학교)"
+grade: 1                   # 기출(학생 풀이본) — CLAUDE.md 원칙 6
+exam_code: "2026-2M"       # 2026년 2학기 중간고사 (표지 인쇄 확인)
+variant: student           # 학생 풀이본 — p02~p05 전면 필기구 풀이 흔적 (261014 재검증에서 확인, 구 master 오판 정정)
+pages: 6                   # 물리쪽수(표지 포함). 표지 인쇄 선언 "총 4쪽"은 본문 쪽수
+items: 25                  # 인쇄 선언 합계(선택형 18 + 서답형 7) = 전사 ID 25, 대조 일치
+scope: full                # 전수 확보 (261014 재검증) — 선택형 18 + 서답형 7 전부 확보, BLOCKED 0
+                           #   잔류 unreadable 1건→0 (사용자 판정: 코드앞·③앞 \ 5개 verbatim 적용; vision 이견은 verify_log 기록, 후속 독립검증)
+                           #   S3 분모 = 25
+render_dpi: 160            # corpus/_images/EX-info-20262M/pNN.png 6장, PyMuPDF 렌더
+render_tool: "PyMuPDF"     # + PIL 180도 회전 보정 (양면 스캔 뒷면=짝수면 뒤집힘, 261014, 내용 무변형)
+render_rotation: 180       # 짝수면(p02·p04·p06) 180도 회전 보정. 구 -90 기록은 오판이므로 정정
+transcribed_at: "2026-10-14"  # ISO 8601. vision 직접 판독 재검증 (아래 method)
+method: "PyMuPDF PNG(dpi160) + 짝수면 180도 보정 + vision 직접 판독 + Windows OCR(ko) 교차. 261014 재검증"
+confidence: high           # high|medium|low — 전수 vision 판독, 잔류 1건(5번 역슬래시 바이트)만 medium
+answer_key: null           # 동일 단위 내 정답지 없음
+catalog_ref: null          # 분류 전이므로 미발급
+adjudicated_at: "2026-10-14"  # 사용자 판정 2건 verbatim 적용, 잔류 미확정 0 (output/261015/resolved.json 83건)

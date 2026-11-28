@@ -1,0 +1,36 @@
+date	step	target	decision	evidence	reason	confidence	actor
+2026-08-27	transcribe	전체 문항(선택형 25·서술형 6)	transcribed	원본 표지 선언+변환 텍스트+배점 표식 0건	문항수 25+6=31 일치; 정답·유형 판단을 추가하지 않음	medium	Codex/OMX
+2026-08-27	transcribe	이미지 참조 2회/2건	transcribed	원문 marker와 bindata 2파일	고유 참조와 bindata 파일을 대조; 이미지 내용 판단은 보류	medium	Codex/OMX
+2026-08-27	measure	수식 객체	passed	HWP ViewText/Section1 모델 계측	EQED 0건	medium	Codex/OMX
+2026-10-11	transcribe	페이지 이미지 p01~p14	transcribed	corpus/_images/EX-korean-20252F/p01~p14.png; output/261011/render_EX-korean-20252F.json(sha256)	사용자 승인 D2(261011) 시스템 직접 정제: HWP CreatePageImage 160dpi 14면 렌더 후 transcript 전 문항을 이미지와 대조. 본문 수정 0. 유형·정답 판단 없음	high	main-loop
+2026-10-11	classify	선택1	K-04 proposal	corpus/_images/EX-korean-20252F/p02.png; transcript.md L42-47	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택2	K-04 proposal	corpus/_images/EX-korean-20252F/p02.png; transcript.md L48-53	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택3	K-04 proposal	corpus/_images/EX-korean-20252F/p02.png; transcript.md L54-59	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택4	K-04 proposal	corpus/_images/EX-korean-20252F/p02.png; transcript.md L60-65	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택5	K-04 proposal	corpus/_images/EX-korean-20252F/p02.png; transcript.md L66-71	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	서답1	K-12 proposal	corpus/_images/EX-korean-20252F/p02.png; transcript.md L72-79	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택6	K-07 proposal	corpus/_images/EX-korean-20252F/p02.png; transcript.md L80-85	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택7	K-07 proposal	corpus/_images/EX-korean-20252F/p02.png; transcript.md L86-92	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	서답2	K-12 proposal	corpus/_images/EX-korean-20252F/p02.png; transcript.md L93-96	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택8	K-04 proposal	corpus/_images/EX-korean-20252F/p03.png; transcript.md L97-108	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택9	K-02 proposal	corpus/_images/EX-korean-20252F/p03.png; transcript.md L109-115	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택10	K-02 proposal	corpus/_images/EX-korean-20252F/p03.png; transcript.md L116-121	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택11	K-02 proposal	corpus/_images/EX-korean-20252F/p03.png; transcript.md L122-129	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택12	K-02 proposal	corpus/_images/EX-korean-20252F/p04.png; transcript.md L130-156	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	서답3	K-12 proposal	corpus/_images/EX-korean-20252F/p04.png; transcript.md L157-172	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택13	K-02 proposal	corpus/_images/EX-korean-20252F/p05.png; transcript.md L173-206	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택14	K-02 proposal	corpus/_images/EX-korean-20252F/p05.png; transcript.md L207-218	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택15	K-02 proposal	corpus/_images/EX-korean-20252F/p06.png; transcript.md L219-246	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택16	K-02 proposal	corpus/_images/EX-korean-20252F/p06.png; transcript.md L247-259	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택17	K-02 proposal	corpus/_images/EX-korean-20252F/p06.png; transcript.md L260-265	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	서답4	K-12 proposal	corpus/_images/EX-korean-20252F/p06.png; transcript.md L266-285	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택18	K-11 proposal	corpus/_images/EX-korean-20252F/p07.png; transcript.md L286-291	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택19	K-11 proposal	corpus/_images/EX-korean-20252F/p08.png; transcript.md L292-312	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	서답5	K-12 proposal	corpus/_images/EX-korean-20252F/p08.png; transcript.md L313-336	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택20	NEW-KO-E proposal	corpus/_images/EX-korean-20252F/p09.png; transcript.md L337-349	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택21	NEW-KO-E proposal	corpus/_images/EX-korean-20252F/p10.png; transcript.md L350-363	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택22	NEW-KO-E proposal	corpus/_images/EX-korean-20252F/p11.png; transcript.md L364-388	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택23	K-09 proposal	corpus/_images/EX-korean-20252F/p12.png; transcript.md L389-404	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택24	NEW-KO-F proposal	corpus/_images/EX-korean-20252F/p13.png; transcript.md L405-410	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	선택25	K-09 proposal	corpus/_images/EX-korean-20252F/p13.png; transcript.md L411-422	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer
+2026-10-11	classify	서답6	K-12 proposal	corpus/_images/EX-korean-20252F/p14.png; transcript.md L423-429	원본 직독;261011_09_type_analysis_EX-korean-20252F.md;author-selfcheck;Claude Opus 5.5	high	type-proposer

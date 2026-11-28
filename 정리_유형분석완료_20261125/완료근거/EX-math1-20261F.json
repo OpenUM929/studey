@@ -1,0 +1,12 @@
+[
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 28,
+    "text": "260825\tEX-math1-20261F\t-\t-\t〃\t〃\t〃"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 86,
+    "text": "261007\tEX-math1-20261F\tNEW-SM-B·C·D·F·G·H·I(ID 미발부 — 카탈로그 신규 후보 절)\tSM-12~18 출제 빈도·배점대 행(2024-1F†·2025-1F·2026-1F)\t-\t0\ttype-proposer 분류 261006_11 — 23/23 배정, BLOCKED 0 / 261007 math1.md 카탈로그 반영(사용자 승인, 261006_13 §1·§2·§4) — SM-13·15~18 별표 하향 제안은 D3 대기 미반영"
+  }
+]

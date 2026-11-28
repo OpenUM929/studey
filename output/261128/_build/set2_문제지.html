@@ -1,0 +1,202 @@
+<!DOCTYPE html><html lang='ko'><head><meta charset='utf-8'><title>정보 기말고사 대비 세트 2</title><style>
+@page { size: A4; margin: 14mm 13mm; }
+body { font-family: 'Malgun Gothic', sans-serif; font-size: 10pt; line-height: 1.45; }
+h1 { font-size: 15pt; border-bottom: 2px solid #000; padding-bottom: 4px; }
+h2 { font-size: 12pt; background: #eee; padding: 3px 6px; margin-top: 16px; }
+.item { break-inside: avoid; margin: 8px 0 12px; }
+.q { margin: 0 0 4px; }
+.tag { color: #555; font-size: 8.5pt; font-weight: normal; }
+.sc { font-size: 9pt; }
+pre { font-family: Consolas, 'D2Coding', monospace; font-size: 9pt; border: 1px solid #999; padding: 5px 8px; margin: 4px 0; white-space: pre-wrap; }
+.box { border: 1px solid #666; padding: 5px 8px; margin: 4px 0; font-size: 9.5pt; }
+.ch { display: flex; flex-wrap: wrap; gap: 2px 18px; margin-left: 6px; }
+table { border-collapse: collapse; width: 100%; font-size: 8.8pt; }
+td, th { border: 1px solid #888; padding: 3px 5px; vertical-align: top; }
+th { background: #eee; }
+.cols pre { white-space: pre; font-size: 8pt; overflow: hidden; }
+.cols { column-count: 2; column-gap: 8mm; column-rule: 1px solid #bbb; }
+.cover { border: 1px solid #000; padding: 6px 10px; margin-bottom: 8px; font-size: 9.5pt; }
+</style></head><body><div class='cover'><b>정보 기말고사 대비 세트 2 — 심화형(심화·최고 비중 확대)</b><br>2026학년도 2학기 정보 기말고사 대비 · 2025 기출 형식(선택형은 &#x27;가장 적절한 것은?&#x27; 단일 선택, 합답형 없음) · 선택형 18문항(70점) + 단답형 7문항(30점) = 100점 · 번호별 배점은 2025학년도 2학기 기말고사와 같음 · 정렬·탐색 횟수 문항은 문항마다 세는 기준을 밝힘<br>학번: ______ 이름: __________</div>
+<h2>선택형 문항</h2><div class='cols'>
+<div class='item'><p class='q'><b>1.</b> 다음 중 하드웨어에 해당하는 것으로 가장 적절한 것은? <span class='sc'>[4.1점]</span></p>
+<div class='ch'><span>① 중앙 처리 장치(CPU)</span><span>② 운영 체제</span><span>③ 웹 브라우저</span><span>④ 애플리케이션</span><span>⑤ 파이썬 프로그램</span></div>
+</div>
+<div class='item'><p class='q'><b>2.</b> 암호화 키에 대한 설명으로 가장 적절한 것은? <span class='sc'>[3.4점]</span></p>
+<div class='ch'><span>① 암호화 키가 복잡할수록 안전한 암호화가 가능하다.</span><span>② 암호화 키가 단순할수록 안전한 암호화가 가능하다.</span><span>③ 암호문을 해독할 때는 키가 필요 없다.</span><span>④ 단순 전치 암호에서는 키의 순서가 달라져도 결과가 같다.</span><span>⑤ 암호화 키와 복호화 키는 항상 서로 다른 키이다.</span></div>
+</div>
+<div class='item'><p class='q'><b>3.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[4.2점]</span></p>
+<pre>print(ord(&#x27;A&#x27;), chr(66))</pre>
+<div class='ch'><span>① 65 B</span><span>② A 66</span><span>③ 64 B</span><span>④ 65 66</span><span>⑤ 66 A</span></div>
+</div>
+<div class='item'><p class='q'><b>4.</b> &lt;보기&gt;의 설명에 해당하는 정렬 알고리즘으로 가장 적절한 것은? <span class='sc'>[4.1점]</span></p>
+<div class='box'>추가로 정렬할 데이터를 정렬된 데이터 사이의 올바른 위치에 넣는다.</div>
+<div class='ch'><span>① 버블 정렬</span><span>② 선택 정렬</span><span>③ 삽입 정렬</span><span>④ 순차 탐색</span><span>⑤ 이진 탐색</span></div>
+</div>
+<div class='item'><p class='q'><b>5.</b> 교과서에서 설명한 데이터 압축 기법의 특징으로 가장 적절한 것은? <span class='sc'>[3.7점]</span></p>
+<div class='ch'><span>① 런 렝스 부호화는 반복되는 문자열이 없을수록 압축률이 높아진다.</span><span>② 손실 압축의 압축률은 보통 원본의 2배를 넘지 못한다.</span><span>③ 키워드 인코딩은 문자와 그 문자의 반복 횟수를 숫자로 적는다.</span><span>④ 허프만 코딩은 압축 처리 시간이 빠르지만 사용하는 기호의 수가 많아진다.</span><span>⑤ 무손실 압축은 원본 데이터의 일부를 삭제한다.</span></div>
+</div>
+<div class='item'><p class='q'><b>6.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[3.3점]</span></p>
+<pre>def sequential_search(data, key):
+    count = 0
+    found = -1
+    for i in range(len(data)):
+        count += 1
+        if data[i] == key:
+            found = i
+            break
+    return found, count
+print(sequential_search([5, 3, 8, 6, 2], 6))</pre>
+<div class='ch'><span>① (4, 4)</span><span>② (3, 3)</span><span>③ (-1, 5)</span><span>④ (3, 4)</span><span>⑤ (4, 3)</span></div>
+</div>
+<div class='item'><p class='q'><b>7.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[3.8점]</span></p>
+<pre>a = -7
+b = 4
+if abs(a) &gt; b:
+    if a &gt; 0:
+        r = a - b
+    else:
+        r = a + b
+else:
+    r = 0
+print(r)</pre>
+<div class='ch'><span>① -11</span><span>② -3</span><span>③ 0</span><span>④ 3</span><span>⑤ 11</span></div>
+</div>
+<div class='item'><p class='q'><b>8.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[3.2점]</span></p>
+<pre>n = 0
+s = 0
+while s &lt; 30:
+    n += 2
+    if n % 3 == 1 and n &gt; 4:
+        continue
+    s += n
+print(n, s)</pre>
+<div class='ch'><span>① 10 30</span><span>② 12 42</span><span>③ 14 32</span><span>④ 12 32</span><span>⑤ 12 22</span></div>
+</div>
+<div class='item'><p class='q'><b>9.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[3.7점]</span></p>
+<pre>a = [1, 4, 2, 4, 3, 4]
+a.remove(4)
+a.remove(a[1])
+print(a, a.count(4))</pre>
+<div class='ch'><span>① [1, 2, 3, 4] 1</span><span>② [1, 4, 3, 4] 2</span><span>③ [1, 2, 4, 3] 1</span><span>④ [1, 4, 3, 4] 3</span><span>⑤ [1, 3, 4] 1</span></div>
+</div>
+<div class='item'><p class='q'><b>10.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[4.4점]</span></p>
+<pre>a = [4, 7, 1, 9, 3]
+print(max(a) - min(a), sum(a) // len(a), len(a) % 2)</pre>
+<div class='ch'><span>① 8 4.8 1</span><span>② 10 4 1</span><span>③ 8 4 1</span><span>④ 8 5 1</span><span>⑤ 8 4 0</span></div>
+</div>
+<div class='item'><p class='q'><b>11.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[3.6점]</span></p>
+<pre>d = {&#x27;a&#x27;: 1, &#x27;b&#x27;: 2}
+d.update({&#x27;b&#x27;: 20, &#x27;c&#x27;: 30})
+print(d)</pre>
+<div class='ch'><span>① {&#x27;a&#x27;: 1, &#x27;b&#x27;: 2, &#x27;c&#x27;: 30}</span><span>② {&#x27;a&#x27;: 1, &#x27;b&#x27;: 2, &#x27;b&#x27;: 20, &#x27;c&#x27;: 30}</span><span>③ {&#x27;b&#x27;: 20, &#x27;c&#x27;: 30}</span><span>④ {&#x27;a&#x27;: 1, &#x27;b&#x27;: 22, &#x27;c&#x27;: 30}</span><span>⑤ {&#x27;a&#x27;: 1, &#x27;b&#x27;: 20, &#x27;c&#x27;: 30}</span></div>
+</div>
+<div class='item'><p class='q'><b>12.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[4점]</span></p>
+<pre>d = {&#x27;pen&#x27;: 3, &#x27;cup&#x27;: 5, &#x27;bag&#x27;: 1}
+x = d.pop(&#x27;cup&#x27;) + d.pop(&#x27;bag&#x27;)
+d[&#x27;sum&#x27;] = x
+print(d)</pre>
+<div class='ch'><span>① {&#x27;pen&#x27;: 3, &#x27;cup&#x27;: 5, &#x27;bag&#x27;: 1, &#x27;sum&#x27;: 6}</span><span>② {&#x27;pen&#x27;: 3, &#x27;sum&#x27;: &#x27;cupbag&#x27;}</span><span>③ {&#x27;sum&#x27;: 6, &#x27;pen&#x27;: 3}</span><span>④ {&#x27;pen&#x27;: 3}</span><span>⑤ {&#x27;pen&#x27;: 3, &#x27;sum&#x27;: 6}</span></div>
+</div>
+<div class='item'><p class='q'><b>13.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[4.3점]</span></p>
+<pre>def encrypt(text, key):
+    result = &quot;&quot;
+    for k in key:
+        result += text[k-1]
+    return result
+key = [2, 3, 4, 5, 1]
+c = encrypt(&quot;ABCDE&quot;, key)
+c = encrypt(c, key)
+print(c)</pre>
+<div class='ch'><span>① CDEAB</span><span>② BCDEA</span><span>③ ABCDE</span><span>④ EABCD</span><span>⑤ DEABC</span></div>
+</div>
+<div class='item'><p class='q'><b>14.</b> 데이터 [6, 2, 8, 3, 1]을 버블 정렬로 오름차순 정렬할 때, 2회차가 끝난 직후의 상태로 가장 적절한 것은? <span class='sc'>[4.1점]</span></p>
+<div class='ch'><span>① [2, 6, 3, 1, 8]</span><span>② [2, 3, 1, 6, 8]</span><span>③ [1, 2, 3, 6, 8]</span><span>④ [2, 1, 3, 6, 8]</span><span>⑤ [2, 3, 6, 1, 8]</span></div>
+</div>
+<div class='item'><p class='q'><b>15.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[3.4점]</span></p>
+<pre>s = &quot;banana&quot;
+print(s.count(&quot;an&quot;), len(s), &quot;nan&quot; in s)</pre>
+<div class='ch'><span>① 3 6 True</span><span>② 2 6 False</span><span>③ 2 5 True</span><span>④ 1 6 True</span><span>⑤ 2 6 True</span></div>
+</div>
+<div class='item'><p class='q'><b>16.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[4.2점]</span></p>
+<pre>s = 0
+for i in range(4):
+    for j in range(4):
+        if i == j:
+            continue
+        if j &lt; i:
+            s -= 1
+        else:
+            s += j
+print(s)</pre>
+<div class='ch'><span>① 6</span><span>② 8</span><span>③ 10</span><span>④ 12</span><span>⑤ 14</span></div>
+</div>
+<div class='item'><p class='q'><b>17.</b> 파이썬 코드의 출력 결과로 가장 적절한 것은? <span class='sc'>[4.2점]</span></p>
+<pre>def abc(n):
+    if n == 1:
+        return 1
+    if n % 2 == 0:
+        return abc(n // 2) + 1
+    return abc(n - 1) * 2
+print(abc(6))</pre>
+<div class='ch'><span>① 3</span><span>② 4</span><span>③ 5</span><span>④ 6</span><span>⑤ 8</span></div>
+</div>
+<div class='item'><p class='q'><b>18.</b> &lt;보기&gt;에서 (1), (2)에 쓰인 암호화 기법과, 수빈이 키 K를 꺼낼 때 쓰는 키를 순서대로 짝지은 것으로 가장 적절한 것은? <span class='sc'>[4.3점]</span></p>
+<div class='box'>지호는 처음 연락하는 수빈에게 용량이 매우 큰 동영상을 안전하게 보내려고 한다.<br>(1) 동영상은 빠르게 처리하기 위해, 지호가 정한 키 K 하나로 암호화와 복호화를 모두 하는 방식으로 암호화한다.<br>(2) 수빈과 미리 만나 키 K를 건넬 수 없으므로, 키 K를 수빈이 누구나 받을 수 있게 공개해 둔 키로 암호화하여 동영상과 함께 보낸다.</div>
+<div class='ch'><span>① 비대칭 키 암호 – 대칭 키 암호 – 수빈의 공개 키</span><span>② 대칭 키 암호 – 비대칭 키 암호 – 수빈의 공개 키</span><span>③ 암호화 해시 함수 – 비대칭 키 암호 – 수빈의 개인 키</span><span>④ 대칭 키 암호 – 비대칭 키 암호 – 수빈의 개인 키</span><span>⑤ 대칭 키 암호 – 대칭 키 암호 – 지호의 개인 키</span></div>
+</div>
+</div><h2>단답형 문항</h2><p>OMR 카드 뒷면에 볼펜으로 답을 작성하시오.</p><div class='cols'>
+<div class='item'><p class='q'><b>[단답형1].</b> 전자파를 이용하여 통신할 때 해당 통신 서비스에 할당된 주파수의 범위를 무엇이라고 하는지 쓰시오. <span class='sc'>[4점]</span></p>
+</div>
+<div class='item'><p class='q'><b>[단답형2].</b> 파이썬 코드의 출력 결과를 쓰시오. <span class='sc'>[4점]</span></p>
+<pre>data = [3, 1, 3, 2]
+move = 0
+for i in range(1, len(data)):
+    key = data[i]
+    j = i - 1
+    while j &gt;= 0 and data[j] &gt;= key:
+        data[j + 1] = data[j]
+        move += 1
+        j -= 1
+    data[j + 1] = key
+print(data, move)</pre>
+</div>
+<div class='item'><p class='q'><b>[단답형3].</b> 1부터 100까지의 수 중 하나를 맞히는 UP &amp; DOWN 게임에서 매번 남은 범위의 가운데 수((최솟값 + 최댓값)을 2로 나눈 몫)를 부른다. 정답이 73일 때 부르는 수를 차례로 모두 쓰시오. <span class='sc'>[4점]</span></p>
+</div>
+<div class='item'><p class='q'><b>[단답형4].</b> 문자 A, B, C, D가 한 문자열에 각각 5번, 1번, 1번, 3번 나온다. 허프만 코딩의 원리에 맞게 네 문자에 길이가 1, 2, 3, 3비트인 코드를 하나씩 배정하여 압축하였다. 압축 후 전체 비트 수와, 문자 1개를 8비트로 저장한 원본 대비 압축률(%, 소수점 아래 첫째 자리에서 반올림)을 순서대로 쓰시오. <span class='sc'>[4점]</span></p>
+</div>
+<div class='item'><p class='q'><b>[단답형5].</b> 파이썬 코드의 출력 결과를 쓰시오. <span class='sc'>[4점]</span></p>
+<pre>x = 12
+log = &quot;&quot;
+for step in range(6):
+    if x % 3 == 0:
+        x = x // 3
+        log += &quot;D&quot;
+    elif x % 2 == 0:
+        x = x + 5
+        log += &quot;A&quot;
+    else:
+        x = x * 2
+        log += &quot;M&quot;
+print(x, log)</pre>
+</div>
+<div class='item'><p class='q'><b>[단답형6].</b> 파이썬 코드의 출력 결과를 쓰시오. <span class='sc'>[5점]</span></p>
+<pre>m = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+for i in range(3):
+    for j in range(3):
+        if i &lt; j:
+            m[i][j], m[j][i] = m[j][i], m[i][j]
+print(m[0], m[2][0] + m[0][2])</pre>
+</div>
+<div class='item'><p class='q'><b>[단답형7].</b> 파이썬 코드의 출력 결과를 쓰시오. <span class='sc'>[5점]</span></p>
+<pre>count = 0
+def f(n):
+    global count
+    count += 1
+    if n &lt;= 1:
+        return n
+    if n % 2 == 0:
+        return f(n // 2) + f(n - 1)
+    return f(n - 2) * 2
+print(f(8), count)</pre>
+</div>
+</div></body></html>

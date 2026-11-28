@@ -1,0 +1,17 @@
+[
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 66,
+    "text": "| 56 | 2025_2학기_1학년_중간/2025_2학기_중간_1학년_통합과학2_고사원안.hwp | 2025-2중간-통과 | HWP | 분석완료 | 261007 | corpus/EX-science-20252M 정제(260827)·감사 PASS(260914, 인덱스 수정요청 1) + type-proposer 1차 분류 29/29 (output/261006/261006_23·24 — 260831_01·260902 잠정판 대체); 261007 science.md 반영(261006_24, 사용자 승인 — ER-05 빈도 보강, 신규 후보 ID 미발부 등재, 결정요청 ⓗ 대기) |"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 64,
+    "text": "260902\tEX-science-20252M\tPROVISIONAL\t—\t—\t0\t[PROVISIONAL] 1차 분류: 29문항 provenance-first, output/260902/EX-science-20252M_classification.md (9AF5208) — 회람 대기"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 84,
+    "text": "261007\tEX-science-20252M\tNEW-SC-i·j·k·l·m·n·o·p·q·r (ID 미발부 — 접두어 귀속 결정요청 ⓗ 대기)\tER-05 +2025-2M 선택 2\t—\t0\ttype-proposer 분류 261006_23 — 29/29 (260831_01·260902 잠정판 대체), 서술 1 반응식 일부 미확인 / 261007 science.md 카탈로그 반영(사용자 승인, 261006_24 §1·§2)"
+  }
+]

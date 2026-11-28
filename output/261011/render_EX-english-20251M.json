@@ -1,0 +1,96 @@
+{
+ "source": "C:\\dev\\study\\origin_data\\2025_1학기_1학년_중간\\2025_1학기_중간_1학년_공통영어1_고사원안.hwp",
+ "page_count": 11,
+ "dpi": 160,
+ "tool": "HWP CreatePageImage + Pillow PNG",
+ "pages": [
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20251M/p01.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "8ed548e185a5ffdeecab58a698e5779ca5d77616d7800c07d9efe406be15381c"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20251M/p02.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "6add4bdf604b8d9918ce4012b0344e44a67ed9cc29a2412b0a3a6ba09e37c470"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20251M/p03.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "c13188b7e360b1906e3df5220982b138d8b53d0b38cad8de6f266257e36da53e"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20251M/p04.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "574a5fb61184d0675db3ef1ed9a53d1aa1eb003c0515ed468cf1e9413984a849"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20251M/p05.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "8575d434c2ffba881fb5e1c93e0f66fd7857ad5b6384e98674b7156a54ad7f4c"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20251M/p06.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "b17655908bf9de350d092b6da51e56a29f784fd98b39e20c7440da14cdf5055a"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20251M/p07.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "b2f4a24db7d4939450b3aff48e83309e1c2bfa9ad736679617821e318f93a5e0"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20251M/p08.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "3b8cb4cee33596c35587eab8855a246d86bb9e748a95da38cae082543bb92320"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20251M/p09.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "8816a5e21cb5685d3927e4cadd7828f63dcd45d976ef30a06dc0cd66e1162089"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20251M/p10.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "3b371e7ad7137868838368e5b2427559c05a966c606c2700e01ab52e96689d3b"
+  },
+  {
+   "path": "C:/dev/study/corpus/_images/EX-english-20251M/p11.png",
+   "size": [
+    1619,
+    2293
+   ],
+   "sha256": "3682c37b3aad058618fbe779b4aa41c544e19108c35ad561684460a91dd93048"
+  }
+ ]
+}

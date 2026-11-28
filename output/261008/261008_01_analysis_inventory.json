@@ -1,0 +1,380 @@
+[
+  {
+    "corpus_id": "EX-english-20241F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-english-20241M",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-english-20242F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "provisional_analysis_refinement_pending"
+  },
+  {
+    "corpus_id": "EX-english-20242M",
+    "classify_rows": 32,
+    "page_images": 13,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-english-20251F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-english-20251M",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-english-20252F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "provisional_analysis_refinement_pending"
+  },
+  {
+    "corpus_id": "EX-english-20252M",
+    "classify_rows": 35,
+    "page_images": 12,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-english-20261F",
+    "classify_rows": 31,
+    "page_images": 10,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-english-20261M",
+    "classify_rows": 29,
+    "page_images": 10,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-history-20241F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-history-20241M",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-history-20242F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "provisional_analysis_refinement_pending"
+  },
+  {
+    "corpus_id": "EX-history-20242M",
+    "classify_rows": 1,
+    "page_images": 8,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-history-20251F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-history-20251M",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-history-20252F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "provisional_analysis_refinement_pending"
+  },
+  {
+    "corpus_id": "EX-history-20252M",
+    "classify_rows": 2,
+    "page_images": 8,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-history-20261F",
+    "classify_rows": 1,
+    "page_images": 8,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-history-20261M",
+    "classify_rows": 1,
+    "page_images": 8,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-info-20252F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "provisional_analysis_refinement_pending"
+  },
+  {
+    "corpus_id": "EX-info-20252M",
+    "classify_rows": 1,
+    "page_images": 4,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-korean-20241F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-korean-20241M",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-korean-20242F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "provisional_analysis_refinement_pending"
+  },
+  {
+    "corpus_id": "EX-korean-20242M",
+    "classify_rows": 29,
+    "page_images": 13,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-korean-20251F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-korean-20251M",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-korean-20252F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "provisional_analysis_refinement_pending"
+  },
+  {
+    "corpus_id": "EX-korean-20252M",
+    "classify_rows": 2,
+    "page_images": 16,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-math1-20241F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-math1-20241M",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-math1-20242F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "provisional_analysis_refinement_pending"
+  },
+  {
+    "corpus_id": "EX-math1-20242M",
+    "classify_rows": 1,
+    "page_images": 7,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-math1-20251F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-math1-20251M",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-math1-20261F",
+    "classify_rows": 1,
+    "page_images": 8,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-math1-20261M",
+    "classify_rows": 1,
+    "page_images": 8,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-math2-20252F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "provisional_analysis_refinement_pending"
+  },
+  {
+    "corpus_id": "EX-math2-20252M",
+    "classify_rows": 2,
+    "page_images": 7,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-science-20241F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-science-20241M",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-science-20242F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "provisional_analysis_refinement_pending"
+  },
+  {
+    "corpus_id": "EX-science-20242M",
+    "classify_rows": 1,
+    "page_images": 7,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-science-20251F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-science-20251M",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-science-20252F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "provisional_analysis_refinement_pending"
+  },
+  {
+    "corpus_id": "EX-science-20252M",
+    "classify_rows": 2,
+    "page_images": 8,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-science-20261F",
+    "classify_rows": 1,
+    "page_images": 8,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-science-20261M",
+    "classify_rows": 1,
+    "page_images": 8,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-social-20241F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-social-20241M",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-social-20242F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "provisional_analysis_refinement_pending"
+  },
+  {
+    "corpus_id": "EX-social-20242M",
+    "classify_rows": 1,
+    "page_images": 9,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-social-20251F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-social-20251M",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "legacy_catalog_evidence_no_item_analysis_confirmed"
+  },
+  {
+    "corpus_id": "EX-social-20252F",
+    "classify_rows": 0,
+    "page_images": 0,
+    "status": "provisional_analysis_refinement_pending"
+  },
+  {
+    "corpus_id": "EX-social-20252M",
+    "classify_rows": 2,
+    "page_images": 8,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-social-20261F",
+    "classify_rows": 1,
+    "page_images": 10,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "EX-social-20261M",
+    "classify_rows": 1,
+    "page_images": 8,
+    "status": "existing_classification_record"
+  },
+  {
+    "corpus_id": "SUP-info-2026-01",
+    "classify_rows": 0,
+    "page_images": 10,
+    "status": "existing_analysis_other_location"
+  },
+  {
+    "corpus_id": "SUP-info-2026-02",
+    "classify_rows": 0,
+    "page_images": 5,
+    "status": "existing_analysis_other_location"
+  },
+  {
+    "corpus_id": "SUP-math2-2026",
+    "classify_rows": 0,
+    "page_images": 18,
+    "status": "existing_analysis_other_location"
+  }
+]

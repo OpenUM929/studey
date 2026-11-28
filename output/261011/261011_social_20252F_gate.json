@@ -1,0 +1,20 @@
+{
+ "unit": "EX-social-20252F",
+ "N_meta": 27,
+ "M": 27,
+ "duplicates": [],
+ "score_total": "100.0",
+ "warnings": [],
+ "type_counts": {
+  "F-02": 10,
+  "F-05": 1,
+  "F-07": 2,
+  "NEW-SO-b": 2,
+  "NEW-SO-c": 6,
+  "NEW-SO-f": 3,
+  "NEW-SO-h": 1,
+  "NEW-SO-i": 2
+ },
+ "independence": "author-selfcheck (Claude Opus 5.5)",
+ "pass": true
+}

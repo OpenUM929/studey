@@ -1,0 +1,629 @@
+[
+  {
+    "id": "선택1",
+    "lines": [
+      77,
+      90
+    ],
+    "stem": "그림과 같이 자석이 경사면을 따라 내려와 천장에 고정된 코 일 아래의 수평면을 따라 운동하고 있다. P 와 Q 는 코일로부터 같은 거리만큼 떨어진 지점이다.",
+    "page": "p02.png",
+    "score": 3.3,
+    "type": "NEW-SC-g",
+    "given": "등거리P/Q를지나는자석과코일",
+    "action": "렌츠법칙·감속·전류 비교",
+    "solution": "접근시척력,이탈시인력으로운동방해;Q전류b→a;전기에너지전환으로vP>vQ,IP>IQ;ㄴㄷ⑤",
+    "trap": "마찰없음=역학에너지보존",
+    "thought": "유도와에너지소산의결합",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p02.png"
+  },
+  {
+    "id": "선택2",
+    "lines": [
+      91,
+      103
+    ],
+    "stem": "그림은 발전기의 구조를 나타낸 것으로, 균일한 자기장 속에 놓인 직사각형 도선이 자기장의 방향에 수직인 회전축을 중심 으로 회전하는 모습을 나타낸 것이다. 자기장의 방향과 도선이 이루는 면 사이의 각은 이고, 점 a, b, c 는 도선에 고정된 점 이다.",
+    "page": "p02.png",
+    "score": 3.6,
+    "type": "NEW-SC-g",
+    "given": "회전코일과자기장-면각θ",
+    "action": "순간방향·최대값·반전횟수 판정",
+    "solution": "자속∝sinθ,기전력∝cosθ;90°전류0;45→225구간90°에서1번반전;a→b→c;ㄱ①",
+    "trap": "면각과법선각혼동;반회전=2반전",
+    "thought": "삼각함수정의보다각의기준을복원",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p02.png"
+  },
+  {
+    "id": "선택3",
+    "lines": [
+      104,
+      116
+    ],
+    "stem": "다음은 전자기 유도에 대한 실험이다.",
+    "page": "p02.png",
+    "score": 3.4,
+    "type": "NEW-SC-g",
+    "given": "낙하자석·선택스위치·다이오드",
+    "action": "양/음펄스중통과파형 결정",
+    "solution": "자석접근/이탈의유도방향반대→p에서n으로흐르는음펄스만통과→②",
+    "trap": "다이오드는진폭만줄인다고판단",
+    "thought": "전자기유도+GT-02정류 결합형",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p02.png"
+  },
+  {
+    "id": "선택4",
+    "lines": [
+      117,
+      128
+    ],
+    "stem": "그림 (가) ~ (다)는 각각 화력 발전, 수력 발전, 핵발전을 나타낸 것이다.",
+    "page": "p02.png",
+    "score": 3.2,
+    "type": "NEW-SC-f",
+    "given": "화력·수력·핵발전 도식",
+    "action": "에너지전환경로의공통/차이 판정",
+    "solution": "화력화학→열→운동→전기;수력위치→운동→전기;핵분열열경유;ㄱㄴ③",
+    "trap": "발전은모두열경유",
+    "thought": "기존에너지전환경로후보보강",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p02.png"
+  },
+  {
+    "id": "선택5",
+    "lines": [
+      129,
+      138
+    ],
+    "stem": "그림 (가), (나)는 태양광 발전과 태양열 발전을 순서에 상관 없이 나타낸 것이다.",
+    "page": "p03.png",
+    "score": 3.1,
+    "type": "NEW-태양전지광전변환",
+    "given": "태양열집열·태양광패널 두그림",
+    "action": "장치식별후전환경로 비교",
+    "solution": "가태양열,나태양광;나직접빛→전기,모두운동경유아님;ㄱㄷ④",
+    "trap": "태양광/태양열을동일화",
+    "thought": "20242F선택4와비교장치축확장",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p03.png"
+  },
+  {
+    "id": "선택6",
+    "lines": [
+      139,
+      147
+    ],
+    "stem": "그림은 수소 연료 전지에서 전기를 생산하는 것을 나타낸 것이다. A 는 액체이다.",
+    "page": "p03.png",
+    "score": 3.4,
+    "type": "NEW-연료전지반응방향",
+    "given": "수소·산소·전해질·외부도선",
+    "action": "양이온·전자·전류방향 구별",
+    "solution": "수소산화→H⁺오른쪽㉡;전자오른쪽,전류왼쪽(나);생성액체물;ㄱ①",
+    "trap": "H⁺이동과전류·전자방향동일시",
+    "thought": "20242F선택6의내부운반자추가",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p03.png"
+  },
+  {
+    "id": "선택7",
+    "lines": [
+      148,
+      158
+    ],
+    "stem": "다음은 물질 변화가 일어날 때 에너지 출입을 이용하는",
+    "page": "p03.png",
+    "score": 3.1,
+    "type": "NEW-흡열발열사례",
+    "given": "응고·승화·질산암모늄용해 대화",
+    "action": "계/주위 열방향 판정",
+    "solution": "응고방출,승화흡수,질산암모늄용해흡수;A만①",
+    "trap": "계가차가워짐=주위에열방출",
+    "thought": "세사례에서에너지방향분류",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p03.png"
+  },
+  {
+    "id": "선택8",
+    "lines": [
+      159,
+      165
+    ],
+    "stem": "그림 (가)는 발열팩이 들어 있는 외부 용기 위에 내부 용기와 음식물을 올려놓고 외부 용기에 물을 붓는 것을, 그림 (나)는 발열팩 안의 물질이 용해되어 외부 용기의 물이 끓을 때 수증기가 김으로 응결되는 것을 나타낸 것이다. [[BIN0003.png]] 음식물 발열팩 물 ㉠ 물이 끓음 ㉡ 김으로 응결 내부 용기 외부 용기 (가) (나) 이에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은?(단, 발열팩 안의 물질은 발열팩을 통과하지 못한다.) [3.4 점 ]",
+    "page": "p03.png",
+    "score": 3.4,
+    "type": "NEW-흡열발열사례",
+    "given": "발열팩·끓음·응결의연쇄",
+    "action": "각단계열방향과에너지준위 판정",
+    "solution": "용해발열→기화흡열→응결발열;응결반응물에너지높음;⑤",
+    "trap": "전체장치가뜨거우므로모든과정발열",
+    "thought": "한장치내상반된열과정분리",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p03.png"
+  },
+  {
+    "id": "선택9",
+    "lines": [
+      166,
+      188
+    ],
+    "stem": "다음은",
+    "page": "p04.png",
+    "score": 3.2,
+    "type": "NEW-산염기정성추론",
+    "given": "전압인가리트머스·산염기미지시료",
+    "action": "이온이동으로액성 귀속",
+    "solution": "붉은부분음극쪽→H⁺이동,X산,Y염기;X금속반응H₂;Y는푸른종이를붉게안함;ㄴ②",
+    "trap": "이동방향반전만하고지시약색유지",
+    "thought": "20242F정성형에전기이동증거추가",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p04.png"
+  },
+  {
+    "id": "선택10",
+    "lines": [
+      189,
+      237
+    ],
+    "stem": "표는 같은 온도의 묽은 염산(",
+    "page": "p04.png",
+    "score": 3.6,
+    "type": "NEW-중화이온정량",
+    "given": "같은총부피의온도·생성물수표",
+    "action": "제한반응물·농도비·온도 역산",
+    "solution": "a=.15N/mL,b=.10N/mL;다물4N→t24℃;가+나중성;농도비1.5;ㄱㄷ④",
+    "trap": "온도최고행=반드시중화점",
+    "thought": "생성수min과온도비례의결합",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p04.png"
+  },
+  {
+    "id": "선택11",
+    "lines": [
+      238,
+      244
+    ],
+    "stem": "자료에 대한 설명으로 옳은 것만을 <보기>에서 있는 대로 고른 것은? [3.3 점 ]",
+    "page": "p04.png",
+    "score": 3.3,
+    "type": "NEW-중화이온정량",
+    "given": "두혼합액이온비·3번째미지산염기",
+    "action": "모든부호분기로농도와물질 식별",
+    "solution": "HCl:NaOH=.8:1;가Na최다·나Cl최다;다HBr추가로중성,농도1.2;ㄱㄷ③",
+    "trap": "이온비의순서를원소순서로고정",
+    "thought": "정체미상제3전해질의전하중성도사용",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p04.png"
+  },
+  {
+    "id": "선택12",
+    "lines": [
+      245,
+      250
+    ],
+    "stem": "| (나) 10 mL 와 A 수용액 10 mL 를 혼합한 용액의 |",
+    "page": "p04.png",
+    "score": 3.4,
+    "type": "NEW-중화이온정량",
+    "given": "선택11공유표·혼합액10mL재분취",
+    "action": "분취비적용후이온분율 계산",
+    "solution": "나30중10분취Cl16/3,Na10/3,H2;HBr10의H/Br각12추가;Cl/전체=(16/3)/(104/3)=2/13①",
+    "trap": "원혼합액전체를다시사용",
+    "thought": "공유자료의분취→재혼합이라는새하위구조",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p04.png"
+  },
+  {
+    "id": "선택13",
+    "lines": [
+      251,
+      259
+    ],
+    "stem": "그림은 생태계 (가)와 (나)의 먹이 관계를 나타낸 것이다.",
+    "page": "p04.png",
+    "score": 3.1,
+    "type": "NEW-생태계평형먹이망",
+    "given": "복잡망/단순망 비교",
+    "action": "먹이경로·종멸종안정성 판정",
+    "solution": "메뚜기1차;단순망매는토끼도먹음;토끼삭제복잡망대체경로존재;ㄱㄷ④",
+    "trap": "포식자의한먹이삭제=멸종",
+    "thought": "20242F먹이망형의망간비교",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p04.png"
+  },
+  {
+    "id": "선택14",
+    "lines": [
+      260,
+      268
+    ],
+    "stem": "14. 그림은 안정된 생태계에서 에너지 흐름을 나타낸 것이다. A ~ C 는 생산자, 1차 소비자, 2차 소비자를 순서 없이 나타낸 것이며, ㉠ 과 ㉡ 은 에너지양이다. A 에서 B 로 전달되는 에너지양은 B 에서 C 로 전 달되는 에너지양의 5배이다.",
+    "page": "p05.png",
+    "score": 3.4,
+    "type": "NEW-생태계에너지수지",
+    "given": "세영양단계 에너지흐름과5배조건",
+    "action": "각마디수지 연립",
+    "solution": "C유입4,B유입20;B사체7,A유입200·열100;합107;유기물전달·분해자소비참→⑤",
+    "trap": "태양입사20000을생산자흡수로",
+    "thought": "질량/에너지흐름도보존형을생태맥락에분리",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p05.png"
+  },
+  {
+    "id": "선택15",
+    "lines": [
+      269,
+      277
+    ],
+    "stem": "15. 그림은 어떤 안정된 생태계에서 1차 소비자의 일시적 개체 수가 감소한 후 다시 원래의 평형 상태로 회복되는 과정을 나타낸 것이다.",
+    "page": "p05.png",
+    "score": 3.4,
+    "type": "NEW-생태계평형먹이망",
+    "given": "1차소비자감소후A/B/C회복",
+    "action": "시간지연·상대비 판정",
+    "solution": "A생산자↑2차↓,B1차회복,C평형;A의1차/생산자비낮음;ㄱ①",
+    "trap": "최종평형을매단계에즉시적용",
+    "thought": "20242F선택18교란부호반전",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p05.png"
+  },
+  {
+    "id": "선택16",
+    "lines": [
+      278,
+      288
+    ],
+    "stem": "16. 그림은 신속항원검사의 원리를 나타낸 것이다. ㉮ 는 신속항원",
+    "page": "p05.png",
+    "score": 3.6,
+    "type": "NEW-감염병진단원리",
+    "given": "신속항원검사 항체3종·T/C",
+    "action": "검출표적·결합특이성·대조선 판정",
+    "solution": "표적단백질;T는표적매개포획,C는표지항체포획;정상검사C항상;ㄷ②",
+    "trap": "모든항체가병원체에직접결합",
+    "thought": "단백질/핵산소재가아닌진단기작추론",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p05.png"
+  },
+  {
+    "id": "선택17",
+    "lines": [
+      289,
+      300
+    ],
+    "stem": "17. 다음은 핵산을 이용한 감염병 진단 과정을 순서 없이 나타낸",
+    "page": "p05.png",
+    "score": 3.4,
+    "type": "NEW-감염병진단원리",
+    "given": "PCR4단계 순서없는절차",
+    "action": "증폭·변성·검사순서 판정",
+    "solution": "분리→장치→증폭→판정;DNA가닥분리포함,소량검출;ㄱㄴ③",
+    "trap": "판정을증폭보다앞에배치",
+    "thought": "신속항원과검출표적·증폭유무대조",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p05.png"
+  },
+  {
+    "id": "선택18",
+    "lines": [
+      301,
+      308
+    ],
+    "stem": "18. 미래 사회의 문제와 해결에 대한 설명으로 옳은 것만을 <보기>",
+    "page": "p06.png",
+    "score": 3.1,
+    "type": "NEW-SC-j",
+    "given": "에너지·감염·식량의미래문제 진술",
+    "action": "과학기술대응방식 판정",
+    "solution": "재생에너지개발·AI예측·지속농업모두대응;⑤",
+    "trap": "미래사회문제를한기술로환원",
+    "thought": "기존과학기술사회후보보강",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p06.png"
+  },
+  {
+    "id": "선택19",
+    "lines": [
+      309,
+      317
+    ],
+    "stem": "19. 그림은 복사 평형 상태를 이루고 있는 지구 열수지를 모식적으로 나타낸 것이다.",
+    "page": "p06.png",
+    "score": 3.6,
+    "type": "NEW-지구복사수지",
+    "given": "대기/지표/우주의에너지흐름",
+    "action": "경계별수지와온실효과 계산",
+    "solution": "반사30,A=12+133=145,B=A-47=98;무대기지표복사감소;⑤",
+    "trap": "지구전체방출70=지표복사A",
+    "thought": "전체계/부분계경계를구별",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p06.png"
+  },
+  {
+    "id": "선택20",
+    "lines": [
+      318,
+      332
+    ],
+    "stem": "20. 표는 어느 해 수증기를 제외한 온실 기체에 대한 일부 자료를 나타낸 것이다.",
+    "page": "p06.png",
+    "score": 3.4,
+    "type": "NEW-온난화기체기여",
+    "given": "단위농도효과와총기여표",
+    "action": "CO₂식별·총량·배출원 판정",
+    "solution": "기준1인CO₂;효과율큰㉡이배출최대아님;가축CH₄;ㄱㄷ④",
+    "trap": "단위효과=총배출량",
+    "thought": "20242F단답7에서표·배출원축추가",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p06.png"
+  },
+  {
+    "id": "선택21",
+    "lines": [
+      333,
+      341
+    ],
+    "stem": "21. 그림은 1996년부터 2000년까지 관측한 태평양 적도 부근 해역의 월평균 표층 수온 편차 분포를 나타낸 것이다. 편차는 (관측값-평년값)이다. A 시기와 B 시기 중 한 시기는 엘니뇨 시기에 해당한다.",
+    "page": "p06.png",
+    "score": 3.6,
+    "type": "NEW-ENSO해양대기연계",
+    "given": "시간경도별표층수온편차",
+    "action": "상태식별후용승·산불 비교",
+    "solution": "A음편차,B양편차엘니뇨;A용승강,B서태평양가뭄산불위험큼;ㄱ①",
+    "trap": "양편차를깊이로읽음;동서지역역전",
+    "thought": "20242F등수온선깊이에서표층수온으로입력변경",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p06.png"
+  },
+  {
+    "id": "선택22",
+    "lines": [
+      342,
+      350
+    ],
+    "stem": "22. 그림은 동태평양 적도 부근 해역에서 A 시기와 B 시기에 관측한 구름의 양을 높이에 따라 나타낸 것이다. A 와 B 는 각각 엘니뇨 시기와 평상시 중 하나이다.",
+    "page": "p07.png",
+    "score": 3.4,
+    "type": "NEW-ENSO해양대기연계",
+    "given": "동태평양구름수직분포",
+    "action": "강한대류시기와반대편강수 추론",
+    "solution": "상층구름많은B엘니뇨,A평상;서태평양상승A>B,인니강수A>B;ㄴ②",
+    "trap": "엘니뇨면모든지역강수증가",
+    "thought": "대류구름을중간매개로상태역산",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p07.png"
+  },
+  {
+    "id": "선택23",
+    "lines": [
+      351,
+      359
+    ],
+    "stem": "23. 그림은 지구의 평균 기온과 대기 중 이산화 탄소 평균 농도 변화를 나타낸 것이다.",
+    "page": "p07.png",
+    "score": 3.0,
+    "type": "NEW-온난화추세영향",
+    "given": "기온·CO₂ 이중축장기시계열",
+    "action": "추세와빙하/침수영향 판정",
+    "solution": "농도증가·기온상승추세→대륙빙하감소·저지대침수가능;ㄱㄷ④",
+    "trap": "단기출렁임=장기추세반전",
+    "thought": "원인단정아닌제시추세와교과영향연결",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p07.png"
+  },
+  {
+    "id": "선택24",
+    "lines": [
+      360,
+      389
+    ],
+    "stem": "24. 그림은 사물 인터넷 기술의 활용 분야를 나타낸 것이다.",
+    "page": "p07.png",
+    "score": 3.0,
+    "type": "NEW-SC-j",
+    "given": "IoT활용분야 지도",
+    "action": "센서통신·자동제어 기능 판정",
+    "solution": "실시간센싱/통신으로공장효율·팜자동조절;ㄱㄴ③",
+    "trap": "매번사람직접조절이IoT필수",
+    "thought": "기존정보사회후보의감지-판단-제어루프",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p07.png"
+  },
+  {
+    "id": "단답1",
+    "lines": [
+      390,
+      390
+    ],
+    "stem": "[ 단답형1 ] 의 값을 쓰시오. [2 점 ]",
+    "page": "p07.png",
+    "score": 2.0,
+    "type": "NEW-중화이온정량",
+    "given": "고정산20·염기부피와비표",
+    "action": "산과잉구간비 계산",
+    "solution": "염기20에서중성→같은농도;10일때H10/Na10=1",
+    "trap": "분모를총이온수로변경",
+    "thought": "공유자료의과잉/보존이온비",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p07.png"
+  },
+  {
+    "id": "단답2",
+    "lines": [
+      391,
+      391
+    ],
+    "stem": "[ 단답형2 ] 의 값을 쓰시오. [2 점 ]",
+    "page": "p07.png",
+    "score": 2.0,
+    "type": "NEW-중화이온정량",
+    "given": "같은표염기15mL",
+    "action": "중화전잔류비 계산",
+    "solution": "(20-15)/15=1/3",
+    "trap": "분모를산초기20으로",
+    "thought": "같은산과잉가지에서중화점접근",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p07.png"
+  },
+  {
+    "id": "단답3",
+    "lines": [
+      392,
+      396
+    ],
+    "stem": "[ 단답형3 ] 의 값을 쓰시오. [2 점 ]",
+    "page": "p07.png",
+    "score": 2.0,
+    "type": "NEW-중화이온정량",
+    "given": "같은표염기40mL",
+    "action": "중화후이온종교체 계산",
+    "solution": "(40-20)/40=1/2,분자는OH⁻로交代",
+    "trap": "중화후도H⁺를분자로",
+    "thought": "절댓값분기와보존분모",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p07.png"
+  },
+  {
+    "id": "단답4",
+    "lines": [
+      397,
+      397
+    ],
+    "stem": "[ 단답형4 ] ㉠ 에 들어갈 알맞은 숫자를 쓰시오. [2 점 ]",
+    "page": "p08.png",
+    "score": 2.0,
+    "type": "NEW-SC-f",
+    "given": "자동차손실68%+7%",
+    "action": "에너지보존잔여율 계산",
+    "solution": "100-68-7=25",
+    "trap": "열손실만빼고보조손실누락",
+    "thought": "에너지효율후보의잔여배분",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p08.png"
+  },
+  {
+    "id": "단답5",
+    "lines": [
+      398,
+      398
+    ],
+    "stem": "[ 단답형5 ] 에너지 효율이 이 자동차의 3배인 어떤 전기 자동차가 있다. 이 전기 자동차의 바퀴를 움직이는 데 사용된 에너지가 30 kJ 이라 할 때, 배터리에서 이 전기 자동차에 공급된 에너지는 몇 kJ 인지 쓰시오. [3 점 ]",
+    "page": "p08.png",
+    "score": 3.0,
+    "type": "NEW-SC-f",
+    "given": "효율3배전기차·출력30kJ",
+    "action": "입력에너지 역산",
+    "solution": "효율.25×3=.75;입력30/.75=40kJ",
+    "trap": "효율을곱해투입을더작게",
+    "thought": "같은자료의출력→입력역방향",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p08.png"
+  },
+  {
+    "id": "단답6",
+    "lines": [
+      399,
+      405
+    ],
+    "stem": "[ 단답형6 ] 다음은 과학 기술 발전에 대한 설명이다.",
+    "page": "p08.png",
+    "score": 2.0,
+    "type": "NEW-SC-j",
+    "given": "센서·인지·자율행동 로봇정의",
+    "action": "기술명칭 회수",
+    "solution": "인공지능/AI/스마트/지능형(학교허용답)",
+    "trap": "자동기계모두를같은인지체계로",
+    "thought": "사회기술후보의용어회수하위형",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p08.png"
+  },
+  {
+    "id": "단답7",
+    "lines": [
+      406,
+      406
+    ],
+    "stem": "[ 단답형7 ] A 와 B 중 포식자에 해당하는 것의 기호를 쓰시오. [2 점 ]",
+    "page": "p08.png",
+    "score": 2.0,
+    "type": "NEW-생태계평형먹이망",
+    "given": "피식/포식자시간차 곡선",
+    "action": "시간지연으로역할 식별",
+    "solution": "B먼저최대,A늦게최대→포식자A",
+    "trap": "진폭큰종을포식자로",
+    "thought": "시계열의위상지연사용",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p08.png"
+  },
+  {
+    "id": "단답8",
+    "lines": [
+      407,
+      407
+    ],
+    "stem": "[ 단답형8 ] (나)의 구간 ㉠ ~ ㉣ 중 (가)의 구간 Ⅰ 에 해당하는 것의 기호를 쓰시오. [2 점 ]",
+    "page": "p08.png",
+    "score": 2.0,
+    "type": "NEW-생태계평형먹이망",
+    "given": "같은곡선구간I와위상평면",
+    "action": "두변수증감→사분면구간 대응",
+    "solution": "I에서A/B모두감소;위상도포식x↓피식y↓인우하㉢",
+    "trap": "시간축을위상도의x축으로",
+    "thought": "두표현사이상태변환형",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p08.png"
+  },
+  {
+    "id": "단답9",
+    "lines": [
+      408,
+      412
+    ],
+    "stem": "[ 단답형9 ] 그림은 평상시 태평양 저위도 해역에서 부는 바람을 나타낸 것이다. 이 바람의 이름을 정확히 쓰시오. [3 점 ]",
+    "page": "p08.png",
+    "score": 3.0,
+    "type": "NEW-대기대순환자료",
+    "given": "열대태평양북동/남동바람지도",
+    "action": "풍향명 정확명명",
+    "solution": "양반구적도향서진→무역풍;북동·남동둘다써도인정",
+    "trap": "이동방향명과불어오는방향명혼동",
+    "thought": "20242F대기형의지도용어회수",
+    "status": "candidate",
+    "tier": "▲ blocked — 승인 기준 two-key 미완",
+    "page_path": "corpus/_images/EX-science-20252F/p08.png"
+  }
+]

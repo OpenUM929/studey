@@ -1,0 +1,32 @@
+[
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 84,
+    "text": "| M4 | 루트 「스무년 고1-2.pdf」 → **origin_data/SUP-math2-2026/** | 2026-2M 부교재(93문항) | PDF스캔(부교재) | 분석완료(현위치 확정) | 260822 | 루트 방치돼 있던 위 #37 행의 원본. 코퍼스ID 폴더 신설로 귀속 완료(F5) |"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 2,
+    "text": "260825\tSUP-math2-2026\tSM2-01~SM2-33\t-\tWK-01(E5) 보강\t93문항 전사본 유실; 별도 세션 재판독\t소급 등록(구 EXTRACTION_LOG #37) — ID v2 명명 적용(SUP-M2-2026→SUP-math2-2026)"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 39,
+    "text": "260901\tSUP-math2-2026\t-\t-\t-\t-\tgenerated_answer: 47제 1차 풀이 추가 (DOC_LOCATION §3-1, answer_key=generated_answer.md, output/260901 사본)"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 40,
+    "text": "260901\tSUP-math2-2026\t—\t—\t—\t0\t1차 분류 완료: 93문항 전건 SM2-01~33 배정 (G1 15+G2 8+G3 15+G4 9+G5 9+G6 6+G7 8+G8 23), pNN 100%, BLOCKED 0, v3 정본(5BD44C6) 대조 — output/260901/260901_02 (3D32EE4) 외부 type-proposer 회람 대기"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 41,
+    "text": "260901\tSUP-math2-2026\t—\t—\t—\t—\t[폐기] 260901_02 카탈로그 빈도 재인용 초안 폐기 — transcript 독립 미충족"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 42,
+    "text": "260901\tSUP-math2-2026\t—\t—\t—\t0\t[TRUE] 1차 분류 TRUE: 93문항 transcript 독립 배정 SM2-01~33 전건(15+23+32+23), pNN 100%, BLOCKED 0, v3(5BD44C6) 대조, output/260901_03 — 외부 type-proposer 재회람 대기"
+  }
+]

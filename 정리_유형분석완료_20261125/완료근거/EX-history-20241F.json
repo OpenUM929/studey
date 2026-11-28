@@ -1,0 +1,12 @@
+[
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 14,
+    "text": "260825\tEX-history-20241F\t-\t-\t-\t-\t〃"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 106,
+    "text": "261011\tEX-history-20241F\tNEW-HI-Ea(영역)\thistory:F 번호 기재,NEW-HI-2(9·12·17·18),NEW-HI-3(7),NEW-HI-5(13)\t-\tpending_ID_curriculum_Tier\tcatalog_apply:261011_04 §1·§2;accepted_astra_analysis(D1 261011);opus_reconsolidated;not_independent_audit;ID_unissued"
+  }
+]

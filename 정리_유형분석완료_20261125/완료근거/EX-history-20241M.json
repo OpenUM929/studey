@@ -1,0 +1,17 @@
+[
+  {
+    "document": "analysis/EXTRACTION_LOG.md",
+    "line": 156,
+    "text": "- EX-history-20241M·20251M·20241F·20251F 114/114문항: Astra 분석(261008_14~_17) 수용(D1), Opus 재정리 output/261011/261011_04 → 사용자 승인(E-HI1~3) → history.md append. F 유형 출제 빈도 번호 기재, 조선 후기 영역 후보 NEW-HI-Ea, E-6 근거 목록 전건 배정, 후보 NEW-HI-1·2·3·5 보강."
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 8,
+    "text": "260825\tEX-history-20241M\t-\t-\t-\t-\t〃"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 104,
+    "text": "261011\tEX-history-20241M\t-\thistory:F-01~F-08 번호 기재,NEW-HI-3(25)\t-\tpending_ID_curriculum_Tier\tcatalog_apply:261011_04 §1;accepted_astra_analysis(D1 261011);opus_reconsolidated;not_independent_audit;ID_unissued"
+  }
+]

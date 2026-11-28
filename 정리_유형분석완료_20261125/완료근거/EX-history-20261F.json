@@ -1,0 +1,12 @@
+[
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 36,
+    "text": "260825\tEX-history-20261F\t-\t-\t〃\t〃\t〃"
+  },
+  {
+    "document": "corpus/HARVEST_LOG.tsv",
+    "line": 94,
+    "text": "261008\tEX-history-20261F\tNEW-HI-1,NEW-HI-2,NEW-HI-3,NEW-HI-4\thistory:F-01,F-02,F-03,F-04,F-05,F-07,F-08\t-\tpending_ID_curriculum_Tier\tcatalog_apply:261006_09;accepted_historical_analysis;not_new_classification;not_independent_audit;freq_field_is_supplement_scope_not_item_counts"
+  }
+]

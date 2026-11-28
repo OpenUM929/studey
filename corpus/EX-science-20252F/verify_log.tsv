@@ -1,0 +1,38 @@
+date	step	target	decision	evidence	reason	confidence	actor
+2026-08-27	transcribe	전체 문항(선택형 24·서술형 9)	transcribed	원본 표지 선언+변환 텍스트+배점 표식 33건	문항수 24+9=33 일치; 정답·유형 판단을 추가하지 않음	medium	Codex/OMX
+2026-08-27	transcribe	이미지 참조 35회/30건	transcribed	원문 marker와 bindata 30파일	고유 참조와 bindata 파일을 대조; 이미지 내용 판단은 보류	medium	Codex/OMX
+2026-08-27	transcribe	수식 EQED 75건	transcribed	HWP ViewText/Section1 제어 레코드	수식 문자열 0건을 원문 순서 부록에 보존	medium	Codex/OMX
+2026-10-08	transcribe	33ID/8면/75수식	transcribed	transcript.md 261008보완; p01~08.png	사용자 직접정제 우선지시; 기존본문보존, 표·축·식·공유자료 보완; Codex/OMX gpt-6-astra	high	main-loop
+2026-10-08	classify	선택1	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p02.png	NEW-SC-g; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택2	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p02.png	NEW-SC-g; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택3	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p02.png	NEW-SC-g; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택4	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p02.png	NEW-SC-f; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택5	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p03.png	NEW-태양전지광전변환; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택6	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p03.png	NEW-연료전지반응방향; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택7	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p03.png	NEW-흡열발열사례; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택8	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p03.png	NEW-흡열발열사례; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택9	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p04.png	NEW-산염기정성추론; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택10	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p04.png	NEW-중화이온정량; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택11	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p04.png	NEW-중화이온정량; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택12	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p04.png	NEW-중화이온정량; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택13	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p04.png	NEW-생태계평형먹이망; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택14	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p05.png	NEW-생태계에너지수지; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택15	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p05.png	NEW-생태계평형먹이망; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택16	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p05.png	NEW-감염병진단원리; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택17	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p05.png	NEW-감염병진단원리; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택18	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p06.png	NEW-SC-j; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택19	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p06.png	NEW-지구복사수지; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택20	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p06.png	NEW-온난화기체기여; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택21	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p06.png	NEW-ENSO해양대기연계; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택22	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p07.png	NEW-ENSO해양대기연계; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택23	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p07.png	NEW-온난화추세영향; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	선택24	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p07.png	NEW-SC-j; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	단답1	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p07.png	NEW-중화이온정량; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	단답2	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p07.png	NEW-중화이온정량; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	단답3	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p07.png	NEW-중화이온정량; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	단답4	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p08.png	NEW-SC-f; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	단답5	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p08.png	NEW-SC-f; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	단답6	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p08.png	NEW-SC-j; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	단답7	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p08.png	NEW-생태계평형먹이망; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	단답8	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p08.png	NEW-생태계평형먹이망; author-selfcheck, independent review not run	medium	main-loop
+2026-10-08	classify	단답9	proposal	output/261008/261008_12_type_analysis_EX-science-20252F.md; corpus/_images/EX-science-20252F/p08.png	NEW-대기대순환자료; author-selfcheck, independent review not run	medium	main-loop

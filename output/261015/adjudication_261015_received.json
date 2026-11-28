@@ -1,0 +1,342 @@
+[
+  {
+    "id": "EX-info-20262M-p02-L75",
+    "text": "print(\"\\\\\\\\\\\"Hello\\\"\")   [⚠️ 바이트 미확정 — 역슬래시 개수 vision 판독, 이미지 대조 요망]",
+    "verdict": "fix"
+  },
+  {
+    "id": "EX-info-20262M-p02-L76",
+    "text": "① \"Hello\" ② \\\"Hello\" ③ \\\\\\\\\\\"Hello\\\" ④ \"\\\"Hello\\\"\" ⑤ \\\\\"Hello\"   [⚠️ 바이트 미확정]",
+    "verdict": "fix"
+  },
+  {
+    "id": "EX-english-20262M-p02-L33",
+    "text": "- 구조 사실: 1면 분량 연속 영문 산문. 첫 어구(OCR) \"It turns out that the rules of the competitive race\" / 마지막 어구(OCR) \"brought directly on ships by European colonists.\" 밑줄 (가)(나)(다) 포함. 단락 수·어휘 수 ⚠️미확인.",
+    "verdict": "ok"
+  },
+  {
+    "id": "EX-english-20262M-p02-L38",
+    "text": "[선택지 — OCR 영문 파편: (가) domestication … six parts of the world / (나) speed … latitudes … environment / (다) development of agriculture … settlement … advances / (라) By the time Africa's native plants … thousands years / (마) oil palm, yams … southern Africa's climate … — 번호 대응 미확정, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-english-20262M-p02-L40",
+    "text": "[필기: ①②③⑥에 ○표 — 선택지 번호 OCR 미복원으로 대응 미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-english-20262M-p02-L43",
+    "text": "[선택지 — OCR 첫 행 \"Not many wild plants and animals are suitable for …\" 외 나머지는 p03 지문과 뒤섞여 귀속 미확정 — ⚠️미확정, 이미지 대조 요망]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-english-20262M-p02-L49",
+    "text": "② [OCR \"견)d하하니匕/t, ,하(ⅱ다`\" — 조건 ②·③ 판독불가, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-english-20262M-p04-L78",
+    "text": "- 지시문: `[5-?] 다음 글을 읽고, 물음에 답하시오. [OCR \"[5-기\" — 번호 미확정]`",
+    "verdict": ""
+  },
+  {
+    "id": "EX-english-20262M-p06-L133",
+    "text": "[(나) helps explain how the geographical conditions described in (가) can (가). Africa's geographical constraints may affect producers' access to wider markets, and this effect may in turn … thereby affecting an important basis of productivity. — OCR 파편에서 복원, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-english-20262M-p06-L134",
+    "text": "(가) ① hinder Africa's economic progress / ② facilitate Africa's technological development / ③ restrict …'s economic growth / ④ promote Africa's social progress / ⑤ leave Africa's economic progress unaffected [OCR 파편, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-english-20262M-p06-L135",
+    "text": "(나) ① reduce the extent of division of labor / ② reduce the extent of division of labor / ③ increase the extent of division of labor / ④ increase the extent of division labor / ⑤ reduce the extent of division of labor [OCR 파편 — ①②⑤ 동일 표기는 OCR 오인 포함 가능, ⚠️미확정, 이미지 대조 요망]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-english-20262M-p08-L170",
+    "text": "[밑줄 ㉠~㉮ 5건 + 선택지 5건 — OCR \"㉦: / ㉭: / ㉢. / ㉭ ㉭\" 파편으로 미복원 — ⚠️미확정, 이미지 대조 요망]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-english-20262M-p10-L199",
+    "text": "[필기: ②에 ○표 추정 — 필기 식별 한계, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-science-20262M-p02-L35",
+    "text": "ㄱ. [열은 서로 전환될 수 없다 — OCR \"이기 열은\", 추정, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-science-20262M-p02-L40",
+    "text": "(가) ²₁H + ³₁H → ⁴₂He + ¹₀n + 에너지 [OCR \"纏十31H -수 {He 十b/'V\" — vision 미대조, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-science-20262M-p02-L41",
+    "text": "(나) ¹₁H + ¹₁H → [OCR \"fH十fH - 4He +21n\" — vision 미대조, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-science-20262M-p02-L58",
+    "text": "[실험 결과 표: 과정 (나) / 유도 전류의 세기 A / 방향 B — OCR \"실험 과정 / 유도 전류의 세기 / 유도 전류의 방향 / (나) / A / B / C\", 귀속 미확정 ⚠️]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-science-20262M-p02-L64",
+    "text": "ㄷ. θ=[ … — OCR \"9=13유를\", 원문 확정 불가]를 지나는 동안 자석이 만드는 자기장이 코일면을 통과하는 양의 크기는 감소한다. [OCR \"감소呑 다\" — 감소한다 추정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-science-20262M-p05-L205",
+    "text": "[표: 구분 | A | B | C | D | E — Ⅰ: 0/62/19/21/56, Ⅱ: 0/24/64/0/0, Ⅲ: 19/21/23/25/79 — vision 판독, 일부 OCR \"19/21/23/25/79\" 교차 확인. Ⅲ E \"79\" 판독 — ⚠️미확정, 이미지 대조 요망]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-science-20262M-p06-L219",
+    "text": "16. 다음은 인공지능 A의 문제 풀이에 대한 설명이다. [OCR \"[33점]\" — 3.3점 추정, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-science-20262M-p06-L228",
+    "text": "ㄴ. [ … — OCR \"기. 。제 1은 ㉢이다\", 원문 확정 불가, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-science-20262M-p06-L229",
+    "text": "[선택지 OCR 미복원 — ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-science-20262M-p06-L244",
+    "text": "ㄱ. [ … — OCR \"11天 1- A를 구성하는 개체가 개체군 B도 구성할 수 있다\", 원문 확정 불가, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-science-20262M-p08-L277",
+    "text": "㉣ 손난로를 흔들면 손난로 속에 있[는 — OCR \"있u-\", 추정] ㉣ [ … — OCR 파편, 원문 확정 불가, ⚠️미확정] 하면서 손난로가 따뜻해진다.",
+    "verdict": ""
+  },
+  {
+    "id": "EX-science-20262M-p08-L294",
+    "text": "최초로 광합성을 하는 생물(남세균) 출현 / ( ㉠ )동물군과 같은 다세포 생물 출현 [OCR \"( ㉠ )동물군과 같은 다세포 생물 출현\" — 순서 미확정, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-history-20262M-p02-L33",
+    "text": "[그래프: 쌀의 일본 이출량·생산량 꺾은선(1920~1930) — vision 판독불가, 이미지로 대체. OCR 수치 파편: 20,000 / 15,000 / 10,000 / 5,000 / 0 / 1920 1922 1924 1926 1928(년) … 귀속 미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-history-20262M-p02-L39",
+    "text": "① ㄱ, ㄴ ② ㄱ, ㄷ ③ ㄴ, ㄷ ④ ㄴ, ㄹ ⑤ ㄷ, ㄹ [OCR 파편 \"기 근 ㉭ L, c @ L, 근 ㉭\"에서 복원, 확정 아님 — ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-history-20262M-p02-L49",
+    "text": "[Q2 자료 2건(서당 습격·태형 기사)은 위 '이 법' 문항과 같은 면에 인쇄된 별개 지문으로 보이나 귀속 미확정 — ⚠️미확정: \"순사들의 장검이 … 서당을 습격\", \"김영문 35세 … 태형 10대\"]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-history-20262M-p02-L51",
+    "text": "3. 다음 [자료 — OCR \"u.孑음 상황\", 원문 확정 불가]에 나타난 시기의 일제의 통치 정책으로 옳은 것만을 <보기>에서 모두 고른 것은? [3점]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-history-20262M-p04-L139",
+    "text": "[선택지 OCR 미복원 — ⚠️미확정, 이미지 대조 요망]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-history-20262M-p04-L147",
+    "text": "ㄷ. [ … — OCR \"국내 민족유일당 운동에 영향을 주었다\" 파편의 번호 미확정] 국내 민족유일당 운동에 영향을 주었다.",
+    "verdict": ""
+  },
+  {
+    "id": "EX-history-20262M-p05-L200",
+    "text": "④ '경향' 잡지를 발행하여 사회 계몽 활동을 전개하였다. [OCR \"경향\" — \"『동광\" 또는 \"『조선지광\" 오판 가능, ⚠️미확정 — 이미지 대조 요망]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-history-20262M-p06-L213",
+    "text": "① 조만평사가 주도하였다. [OCR \"0 조八 평사\" — \"조만식\" 추정, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-history-20262M-p06-L217",
+    "text": "[선택지 ⑤·발문 앞부분 OCR 미복원 — ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-history-20262M-p06-L222",
+    "text": "[선택지 OCR 미복원 — ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-history-20262M-p06-L231",
+    "text": "[선택지 번호 OCR 파편 — ①②③④ 추정, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-history-20262M-p07-L254",
+    "text": "[필기: ②③에 ○표 추정 — 필기 식별 한계, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-history-20262M-p08-L293",
+    "text": "일제는 1934년 지주의 자의적인 소작권 이동을 막고 작물에 따라 소작 기간을 3~7년으로 하는 내용의 [조선 농지령 — OCR \"口二㉮〔二畺/를\", 추정, ⚠️미확정]를 제정하여 농촌 경제를 안정시키려고 하였다. ……",
+    "verdict": ""
+  },
+  {
+    "id": "EX-history-20262M-p08-L295",
+    "text": "중국 상하이에서 김규식, 여운형, 신규식 등은 [신한청년당 — OCR \"「二〔흐뙤二쁜/는\", 추정, ⚠️미확정]를 결성하였다. …… 파리 강화회의에 민족 대표로 김규식을 파견하였다.",
+    "verdict": ""
+  },
+  {
+    "id": "EX-history-20262M-p08-L297",
+    "text": "미주지역 한인들은 1910년 대한인 국민회를 조직하고 …… [공채 — OCR \"口〔匣二畺/를\", 추정, ⚠️미확정]를 구매하여 대한민국 임시 정부의 활동을 지원하였다. 1983년 대한민국 정부는 상환에 관한 특별 조치법을 시행하였다.",
+    "verdict": ""
+  },
+  {
+    "id": "EX-history-20262M-p08-L303",
+    "text": "1921년 방정환을 중심으로 [천도교 소년회 — OCR \"口〔고비二최/가\", 추정, ⚠️미확정]가 만들어지면서 운동은 본격화 되었다. …… 이후 ……는 다른 단체들과 함께 5월 1일을 어린이날로 정하였다.",
+    "verdict": ""
+  },
+  {
+    "id": "EX-history-20262M-p08-L305",
+    "text": "1930년대에 들어 민족주의 사학은 정인보, 안재홍, 문일평 등으로 계승되었고, 이들은 [조선학 운동 — OCR \"〔二㉮二二휻/를\", 추정, ⚠️미확정]를 전개하였다. ……",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20262M-p04-L78",
+    "text": "② 백성들의 비참한 현실을 고발하는 사회 비판적 메시지를 직설적인 우리말로 … [OCR \"「남아니1어\", 원문 확정 불가, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20262M-p04-L79",
+    "text": "③ 향가의 표기 방식을 발전적으로 계승하여 국어의 소리와 의미를 완벽하게 일치시키는 언어적 [ … — OCR \"「경대 최고 수준\", 원문 확정 불가, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20262M-p04-L81",
+    "text": "⑤ 유교 경전의 핵심 사상을 [우리말로 — OCR \"위말로\", 추정] 자연스럽게 번역하여 … [OCR \"보찮으로써, 딩대 … 서민층으로 획대\", 추정, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20262M-p06-L163",
+    "text": "③ '울고불고할 이 작은 찾은 [→ \"찾은\" OCR 오인, 원문 확정 불가 ⚠️] 화자의 배려를 거부하는 거미의 공격적인 본성을 부각한다.",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20262M-p06-L165",
+    "text": "⑤ 3연의 문법은 화자가 거미를 보호하기 위해 마련한 안식처로, 따스한 평화가 유지되는 공간이다. [OCR \"3연의 문법\" — 원문 확정 불가, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20262M-p06-L168",
+    "text": "①~⑤ [OCR 55~68행 파편 다수 — 이미지 대조 요망, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20262M-p06-L171",
+    "text": "①~⑤ [OCR 77~88행 파편 다수 — 이미지 대조 요망, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20262M-p08-L192",
+    "text": "③ 특정 인물에 대한 관찰자의 시선을 중심으로 서술하되, … [OCR \"괸질馱1의 서술을 -통해서 '나의 위선에 대한 작기의 비판적 인식도 「님이니1고 있다\" — 원문 확정 불가, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20262M-p08-L193",
+    "text": "④ 사건의 전개와 장면의 흐름에 따라 서술자가 바뀌고 있으며 … [OCR \"6斟의 사건에 대한 서로 다른 관점을 디Q。하게 전에는\", 원문 확정 불가, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20262M-p08-L198",
+    "text": "③ [원장이 … — OCR 85~91행 뒤섞임, 이미지 대조 요망, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20262M-p11-L244",
+    "text": "④ '나'는 '권 씨'에게 적극적으로 물질적인 도움을 주려 했으나, '나'의 의를 … [OCR \"己쬬히\" — vision 판독불가, ⚠️미확정] 파악한 '권 씨'의 자격지심 때문에 소통이 차단되고 말았다.",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20262M-p11-L254",
+    "text": "② '권 씨'는 '나'에게 자신의 정체를 드러내지 않을 수 있었기 때문에, … [OCR \"…\" 파편 — 이미지 대조 요망, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20261F-p02-L47",
+    "text": "⑤ '놓아[노아]'는 … [OCR \"\\우다히내다치다]'는 '한과 '구이 만나 '大'으로\" — 원문 확정 불가, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20261F-p02-L57",
+    "text": "③ [쫓다 — OCR \"\\%다내닥따]\", 추정]: 겹받침 'ㅈ' 중 … [OCR \"'규중 기'하나가\", 원문 확정 불가 ⚠️] 탈락이 일어났고, 음운 개수에 변화가 있군.",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20261F-p02-L71",
+    "text": "⑤ '얇게'는 어간의 겹받침 'ㄺ'이 자음 앞이므로 원칙에 따라 [ … — OCR \"[리로 발음되어 [알께]\", 원문 확정 불가 ⚠️]가 되겠군.",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20261F-p04-L154",
+    "text": "① 가, 나 ② 나, 다 ③ 가, 다, 라 ④ 나, 다, 라 [OCR \"㉭ 가, 다, 라 / ㉭ 나, 다깐( / ㉭ 가, 다, 라\" — ③④ 추정, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20261F-p06-L256",
+    "text": "① ㉠은 … [OCR \"㉠은 고건돈步의 서술어이며, ㉣과 서술어 자릿수가 서로 같다\" — 원문 확정 불가 ⚠️]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20261F-p06-L257",
+    "text": "② ㉡은 피동문의 서술어이며, ㉠과 서술어 자릿수가 서로 다르다. … [OCR 파편, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20261F-p08-L308",
+    "text": "①~⑤ [OCR 71~86행 파편 다수 — 이미지 대조 요망, ⚠️미확정]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20261F-p12-L349",
+    "text": "④ '반대 1'은 '찬성 2'의 입론이 끝난 직후 진행된 반대 신문에서, 찬성이 제시한 '아프가니스탄 특별 기여자'의 사례가 지닌 특수성을 지적하며 … [OCR \"산성 국 1 일빈화의 오류\", 원문 확정 불가 ⚠️]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20261F-p12-L350",
+    "text": "⑤ '찬성 2'는 '반대 2'의 입론 중간에 … [OCR 29~32행 뒤섞임, 이미지 대조 요망 ⚠️]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20261F-p12-L368",
+    "text": "○ 새로운 쇼핑 시스템의 시장에 성공적으로 … [OCR \"새로운 2몕1 시스템의 시장1에 성공적으로-협\", 원문 확정 불가 ⚠️]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20261F-p12-L369",
+    "text": "○ 성대 팀 관중들도 우리 선수들에게 … [OCR \"성대 팀 괸중들도 유괴 선수들에게 ㉤~인 박수\", 원문 확정 불가 ⚠️]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20261F-p12-L370",
+    "text": "① 윗글의 ㉦는 … [OCR 71~73행, 이미지 대조 요망 ⚠️]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20261F-p12-L372",
+    "text": "③ 윗글의 ㉢는 … vs <보기>의 ㉢은 … [OCR 77~78행 절단, 이미지 대조 요망 ⚠️]",
+    "verdict": ""
+  },
+  {
+    "id": "EX-korean-20261F-p12-L377",
+    "text": "토론의 주체를 논제라고 한다. 사실의 진위를 다루는 논제는 사실 논제, 가치관의 차이를 따지는 논제는 가치 논제, 어떤 문제를 해결하는 … [OCR \"어떤 문제를 해결하는 Ec。모뻐나 … (기거; )는제라고 한다\" — \"어떤 문제를 해결하는 방법이나 … (정책) 논제\", 추정, ⚠️미확정]",
+    "verdict": ""
+  }
+]

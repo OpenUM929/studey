@@ -1,0 +1,14 @@
+[
+  {
+    "mapping": [
+      "G",
+      "A",
+      "T",
+      "C"
+    ],
+    "mode": "template",
+    "rna": "AGCCUCUGU",
+    "dna": "TCGGAGACA",
+    "X": "b"
+  }
+]
